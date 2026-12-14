@@ -231,8 +231,7 @@ def on_page(canvas, doc):
     canvas.saveState()
     canvas.setFont("Helvetica", 7.8)
     canvas.setFillColor(GREY)
-    canvas.drawString(18 * mm, 10 * mm, "Bangladesh Home-Care BI  |  synthetic data")
-    canvas.drawRightString(A4[0] - 18 * mm, 10 * mm, f"Page {doc.page + PAGE_OFFSET}")
+    canvas.drawRightString(A4[0] - 18 * mm, 10 * mm, f"{doc.page + PAGE_OFFSET}")
     canvas.restoreState()
 
 
