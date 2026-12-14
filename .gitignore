@@ -1,3 +1,6 @@
 __pycache__/
 .DS_Store
 *.pyc
+
+# submission copy with the student cover page (personal details): kept local
+report/*_with_cover.pdf

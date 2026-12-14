@@ -5,6 +5,7 @@
 from __future__ import annotations
 
 import json
+import sys
 import re
 from pathlib import Path
 from xml.sax.saxutils import escape
@@ -20,6 +21,7 @@ from reportlab.platypus import (Image, KeepTogether, PageBreak, Paragraph, Prefo
                                 Table, TableStyle)
 
 ROOT = Path(__file__).resolve().parents[1]
+PAGE_OFFSET = 0  # 1 when a cover page is put in front
 OUT = ROOT / "report" / "Bangladesh_Home_Care_BI_Report.pdf"
 LIVE = "https://mdebneysabit.github.io/bd-home-care-dashboard/"
 REPO = "https://github.com/mdebneysabit/bd-home-care-dashboard"
@@ -213,15 +215,15 @@ Q = {  # question, reading
 }
 
 TOPICS = [
-    ("Lesson 3: data quality and preprocessing", "A1-A3, sql/02_etl.sql"),
-    ("Lessons 5-6: statistical modelling (mean, median, mode, SD, CV, IQR, outliers, skewness, correlation, regression)", "E1-E4"),
-    ("Lessons 7-8: data warehouse, ETL, star schema, OLTP vs OLAP, OLAP operations", "sql/03_warehouse.sql, F1-F4"),
-    ("Lesson 9: performance measurement, KPIs, business reporting", "B1-B3, D1-D4"),
-    ("Lesson 10: visualisation and dashboard design", "The public dashboard (section 4)"),
-    ("Lessons 13-14: data mining, segmentation, outlier analysis", "G1, E2"),
-    ("Lessons 15-16: text mining, sentiment analysis", "H1-H3"),
-    ("Lessons 2, 17-19: predictive and prescriptive analytics, what-if and sensitivity analysis", "I1, I2"),
-    ("Lesson 23: privacy and responsible use", "J1, synthetic data, pseudonymous IDs"),
+    ("Data quality and preprocessing (profiling, standardisation, de-duplication)", "A1-A3, sql/02_etl.sql"),
+    ("Statistical analysis (mean, median, mode, SD, CV, IQR, outliers, skewness, correlation, regression)", "E1-E4"),
+    ("Data warehouse, ETL, star schema, OLAP operations (roll-up, cube, slice and dice, pivot)", "sql/03_warehouse.sql, F1-F4"),
+    ("Performance measurement, KPIs and business reporting", "B1-B3, D1-D4"),
+    ("Visualisation and dashboard design", "The public dashboard (section 5)"),
+    ("Data mining: segmentation and outlier analysis", "G1, E2"),
+    ("Text mining and sentiment analysis", "H1-H3"),
+    ("Predictive and prescriptive analytics: forecast, what-if and sensitivity analysis", "I1, I2"),
+    ("Privacy and responsible use of data", "J1, synthetic data, pseudonymous IDs"),
 ]
 
 
@@ -229,8 +231,8 @@ def on_page(canvas, doc):
     canvas.saveState()
     canvas.setFont("Helvetica", 7.8)
     canvas.setFillColor(GREY)
-    canvas.drawString(18 * mm, 10 * mm, "Bangladesh Home-Care BI  |  CSE 438 Business Intelligence  |  synthetic data")
-    canvas.drawRightString(A4[0] - 18 * mm, 10 * mm, f"Page {doc.page}")
+    canvas.drawString(18 * mm, 10 * mm, "Bangladesh Home-Care BI  |  synthetic data")
+    canvas.drawRightString(A4[0] - 18 * mm, 10 * mm, f"Page {doc.page + PAGE_OFFSET}")
     canvas.restoreState()
 
 
@@ -244,13 +246,15 @@ def img(path, max_h):
 
 
 def main():
+    global PAGE_OFFSET
+    cover = Path(sys.argv[1]).expanduser() if len(sys.argv) > 1 else None
+    PAGE_OFFSET = 1 if cover else 0
     res = json.loads((ROOT / "results" / "results.json").read_text())
     sql = sql_blocks()
     story = []
 
     story += [P("Business Intelligence for a Bangladeshi Home-Care Agency", "title"),
-              P("SQL analysis, data warehouse and interactive dashboard &middot; CSE 438 Business Intelligence &middot; "
-                "Daffodil International University", "subtitle")]
+              P("SQL analysis, data warehouse and interactive dashboard", "subtitle")]
     box = Table([[P("<b>Public dashboard (opens in any browser, no login):</b>")],
                  [Paragraph(link(LIVE), S["link"])],
                  [P(f"SQL files, data and code: {link(REPO)}")]], colWidths=[W])
@@ -258,8 +262,7 @@ def main():
                              ("ALIGN", (0, 0), (-1, -1), "CENTER"), ("TOPPADDING", (0, 0), (-1, -1), 5),
                              ("BOTTOMPADDING", (0, 0), (-1, -1), 5)]))
     story += [box, Spacer(1, 6)]
-    story += [grid([[P("<b>Prepared by</b>", "cell"), P("Md Ebney Sabit", "cell"), P("<b>Date</b>", "cell"), P("14 December 2026", "cell")],
-                    [P("<b>Tools</b>", "cell"), P("PostgreSQL 16, Python, HTML/SVG/JavaScript, GitHub Pages", "cell"),
+    story += [grid([[P("<b>Tools</b>", "cell"), P("PostgreSQL 16, Python, HTML/SVG/JavaScript, GitHub Pages", "cell"),
                      P("<b>Data period</b>", "cell"), P("1 Dec 2025 to 30 Nov 2026", "cell")]],
                    [24 * mm, 78 * mm, 24 * mm, W - 126 * mm], header=False, zebra=False)]
 
@@ -268,13 +271,13 @@ def main():
                 "Chattogram, Sylhet and Khulna. Families, corporate health plans and private insurers pay the agency (in taka) for care attendants "
                 "and nurses who visit elderly and recovering patients at home and check in with a GPS phone app. Messy registration data is cleaned "
                 "by a SQL ETL step, loaded into PostgreSQL, reshaped into a star-schema data warehouse with a Bangladesh calendar, analysed with 31 "
-                "queries that follow the CSE 438 course topics, and presented on an interactive dashboard at the public link above."),
+                "queries covering the main business-intelligence techniques, and presented on an interactive dashboard at the public link above."),
               P("<b>Important:</b> every row is synthetic, generated by " + code("data/generate.py") + " with a fixed seed and patterns planted on "
                 "purpose (for example caregivers going home for Eid). The SQL and the dashboard find and measure those patterns; the numbers say "
                 "nothing about any real organisation. Eid dates are approximate.")]
 
-    story += [P("2. Course topics covered", "h1"),
-              grid([["CSE 438 topic (course outline)", "Where it is applied"]] + [[P(a, "cell"), P(b, "cell")] for a, b in TOPICS],
+    story += [P("2. Techniques covered", "h1"),
+              grid([["Business-intelligence technique", "Where it is applied"]] + [[P(a, "cell"), P(b, "cell")] for a, b in TOPICS],
                    [W * 0.68, W * 0.32], font=8.2)]
 
     story += [P("3. Data and pipeline", "h1")]
@@ -331,7 +334,7 @@ def main():
         r = res[qid]
         if r["section"] != section:
             section = r["section"]
-            story.append(P(escape(section), "sec"))
+            story.append(P(escape(re.sub(r"\s*\(Lessons? [^)]*\)", "", section)), "sec"))
             if section.startswith("A."):
                 story += [P("<b>The ETL step</b> (" + code("sql/02_etl.sql") + "): validate, standardise, de-duplicate, load.", "h2"),
                           code_box((ROOT / "sql" / "02_etl.sql").read_text().strip())]
@@ -378,9 +381,26 @@ def main():
 
     doc = SimpleDocTemplate(str(OUT), pagesize=A4, leftMargin=18 * mm, rightMargin=18 * mm, topMargin=15 * mm, bottomMargin=17 * mm,
                             title="Business Intelligence for a Bangladeshi Home-Care Agency", author="Md Ebney Sabit",
-                            subject="CSE 438 Business Intelligence: SQL, data warehouse and dashboard (synthetic data)")
+                            subject="SQL, data warehouse and dashboard (synthetic data)")
     doc.build(story, onFirstPage=on_page, onLaterPages=on_page)
     print("wrote", OUT)
+    if cover:  # full-page cover image as page 1, then the report
+        from pypdf import PdfReader, PdfWriter
+        from reportlab.pdfgen import canvas as rl_canvas
+        cover_pdf = OUT.with_name("cover.pdf")
+        c = rl_canvas.Canvas(str(cover_pdf), pagesize=A4)
+        c.drawImage(str(cover), 0, 0, width=A4[0], height=A4[1])
+        c.showPage(); c.save()
+        out = PdfWriter()
+        for f in (cover_pdf, OUT):
+            for page in PdfReader(str(f)).pages:
+                out.add_page(page)
+        out.add_metadata({"/Title": "Business Intelligence for a Bangladeshi Home-Care Agency", "/Author": "Md Ebney Sabit"})
+        final = OUT.with_name(OUT.stem + "_with_cover.pdf")
+        with open(final, "wb") as fh:
+            out.write(fh)
+        cover_pdf.unlink()
+        print("wrote", final)
 
 
 if __name__ == "__main__":
