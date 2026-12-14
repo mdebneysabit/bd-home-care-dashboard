@@ -1,0 +1,17 @@
+city,care_type,payer_type,clients,action
+Khulna,Post-hospital care,Health insurance,2,Suppress or merge before publishing
+Sylhet,Post-hospital care,Health insurance,2,Suppress or merge before publishing
+Sylhet,Home nursing,Health insurance,2,Suppress or merge before publishing
+Chattogram,Post-hospital care,Corporate plan,3,Suppress or merge before publishing
+Khulna,Post-hospital care,Corporate plan,4,Suppress or merge before publishing
+Khulna,Home nursing,Health insurance,5,Safe to publish
+Khulna,Home nursing,Corporate plan,5,Safe to publish
+Sylhet,Post-hospital care,Corporate plan,5,Safe to publish
+Sylhet,Home nursing,Corporate plan,6,Safe to publish
+Dhaka,Post-hospital care,Health insurance,8,Safe to publish
+Khulna,Elderly attendant care,Health insurance,8,Safe to publish
+Sylhet,Elderly attendant care,Health insurance,8,Safe to publish
+Chattogram,Post-hospital care,Health insurance,9,Safe to publish
+Chattogram,Home nursing,Health insurance,9,Safe to publish
+Sylhet,Post-hospital care,Self-pay,9,Safe to publish
+Sylhet,Elderly attendant care,Corporate plan,9,Safe to publish

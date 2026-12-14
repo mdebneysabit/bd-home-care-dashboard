@@ -1,0 +1,11 @@
+caregiver_id,city,visits,missed,missed_rate_pct,rank_overall,rank_in_city
+CG0238,Chattogram,128,14,10.9,1,1
+CG0053,Chattogram,157,12,7.6,2,2
+CG0205,Chattogram,367,27,7.4,3,3
+CG0313,Dhaka,125,9,7.2,4,1
+CG0240,Chattogram,202,14,6.9,5,4
+CG0070,Chattogram,725,49,6.8,6,5
+CG0163,Chattogram,198,13,6.6,7,6
+CG0343,Chattogram,428,28,6.5,8,7
+CG0168,Chattogram,186,12,6.5,9,8
+CG0138,Chattogram,164,10,6.1,10,9

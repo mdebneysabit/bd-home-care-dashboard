@@ -1,0 +1,6 @@
+segment,clients,avg_recency_days,avg_visits,avg_paid_bdt,share_of_revenue_pct
+1 Champions,122,0.0,203.0,378756.0,34.7
+2 Loyal,223,1.0,158.0,194141.0,32.5
+3 New or light users,66,0.0,71.0,77945.0,3.9
+4 At risk (were active),87,54.0,144.0,232441.0,15.2
+5 Lost or inactive,222,95.0,59.0,82094.0,13.7

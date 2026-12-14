@@ -1,0 +1,2408 @@
+feedback_id,client_id,submitted_date,rating,comment
+1,CL0001,2026-01-02,3,No comments.
+2,CL0001,2026-04-06,4,My father is happy with the nurse. Thank you.
+3,CL0002,2026-06-02,3,Too many changes of caregiver this month.
+4,CL0002,2026-07-01,3,"Please make sure the nurse comes on time, she is often late."
+5,CL0003,2026-01-05,3,The caregiver is very caring and kind with my mother. The new attendant does not know my mother's routine.
+6,CL0003,2026-03-03,3,No comments.
+7,CL0003,2026-05-03,4,The nurse is skilled and polite. We recommend this service.
+8,CL0003,2026-06-07,2,The caregiver comes late almost every day because of traffic. Too many changes of caregiver this month.
+9,CL0003,2026-11-01,4,Always on time and very professional.
+10,CL0004,2026-02-06,5,The caregiver is very caring and kind with my mother.
+11,CL0004,2026-08-02,4,"Please make sure the nurse comes on time, she is often late."
+12,CL0005,2026-04-01,3,During Eid nobody came for three days.
+13,CL0006,2026-04-01,3,Service is okay.
+14,CL0006,2026-05-05,4,Billing is confusing and the amount was wrong.
+15,CL0006,2026-06-04,3,My father is happy with the nurse. Thank you. During Eid nobody came for three days.
+16,CL0006,2026-07-01,4,"Good service, the attendant is helpful. The caregiver comes late almost every day because of traffic."
+17,CL0006,2026-09-01,3,No comments.
+18,CL0006,2026-10-05,3,Too many changes of caregiver this month.
+19,CL0006,2026-11-07,5,Excellent care after the operation.
+20,CL0007,2026-01-02,5,The caregiver is very caring and kind with my mother.
+21,CL0007,2026-04-01,4,The caregiver comes late almost every day because of traffic.
+22,CL0007,2026-05-03,3,Billing is confusing and the amount was wrong.
+23,CL0008,2026-03-04,5,Always on time and very professional.
+24,CL0008,2026-05-01,5,"Good service, the attendant is helpful."
+25,CL0008,2026-06-06,4,My father is happy with the nurse. Thank you. The caregiver comes late almost every day because of traffic.
+26,CL0008,2026-10-01,3,Billing is confusing and the amount was wrong.
+27,CL0009,2026-01-01,3,The new attendant does not know my mother's routine.
+28,CL0009,2026-02-05,5,The nurse is skilled and polite. We recommend this service.
+29,CL0009,2026-03-05,5,"Good service, the attendant is helpful."
+30,CL0009,2026-04-05,3,Service is okay.
+31,CL0009,2026-07-01,3,"Please make sure the nurse comes on time, she is often late. Too many changes of caregiver this month."
+32,CL0009,2026-08-04,3,Average experience this month.
+33,CL0009,2026-12-02,5,Excellent care after the operation.
+34,CL0010,2026-01-07,3,The caregiver is very caring and kind with my mother. Too many changes of caregiver this month.
+35,CL0010,2026-04-03,5,The nurse is skilled and polite. We recommend this service.
+36,CL0010,2026-05-07,5,Excellent care after the operation.
+37,CL0010,2026-08-01,3,"Please make sure the nurse comes on time, she is often late."
+38,CL0010,2026-09-05,3,"The nurse is skilled and polite. We recommend this service. Please make sure the nurse comes on time, she is often late."
+39,CL0011,2026-02-04,3,"The nurse is skilled and polite. We recommend this service. Please make sure the nurse comes on time, she is often late."
+40,CL0011,2026-08-04,2,The attendant arrived one hour late again. Too many changes of caregiver this month.
+41,CL0011,2026-09-01,5,My father is happy with the nurse. Thank you.
+42,CL0011,2026-12-03,3,Too many changes of caregiver this month.
+43,CL0012,2026-05-02,3,Too many changes of caregiver this month.
+44,CL0012,2026-07-07,5,Excellent care after the operation.
+45,CL0012,2026-09-02,5,"Good service, the attendant is helpful."
+46,CL0012,2026-11-04,3,"Good service, the attendant is helpful. The new attendant does not know my mother's routine."
+47,CL0012,2026-12-02,2,The attendant arrived one hour late again. The new attendant does not know my mother's routine.
+48,CL0013,2026-01-05,2,The caregiver did not come and we had to stay home from work. The new attendant does not know my mother's routine.
+49,CL0013,2026-04-07,4,The caregiver is very caring and kind with my mother.
+50,CL0013,2026-06-05,5,Excellent care after the operation.
+51,CL0013,2026-08-01,2,The caregiver comes late almost every day because of traffic. The new attendant does not know my mother's routine.
+52,CL0013,2026-10-06,3,The new attendant does not know my mother's routine.
+53,CL0014,2026-05-03,4,The nurse is skilled and polite. We recommend this service.
+54,CL0015,2026-01-07,2,The caregiver comes late almost every day because of traffic. The new attendant does not know my mother's routine.
+55,CL0015,2026-02-04,4,The attendant arrived one hour late again.
+56,CL0015,2026-04-01,4,The caregiver went home for Eid and no replacement came.
+57,CL0015,2026-05-04,5,Always on time and very professional.
+58,CL0015,2026-06-02,3,The caregiver comes late almost every day because of traffic.
+59,CL0015,2026-11-06,1,The caregiver is very caring and kind with my mother. The attendant arrived one hour late again. Too many changes of caregiver this month. The invoice had wrong hours.
+60,CL0016,2026-01-03,3,Too many changes of caregiver this month.
+61,CL0016,2026-02-02,5,The caregiver is very caring and kind with my mother.
+62,CL0016,2026-04-05,3,The new attendant does not know my mother's routine.
+63,CL0016,2026-10-04,5,The caregiver is very caring and kind with my mother.
+64,CL0017,2026-09-01,5,"Good service, the attendant is helpful."
+65,CL0017,2026-10-04,4,Too many changes of caregiver this month.
+66,CL0018,2026-04-02,4,"Good service, the attendant is helpful."
+67,CL0018,2026-07-02,4,The nurse is skilled and polite. We recommend this service. The attendant arrived one hour late again.
+68,CL0018,2026-08-05,3,Service is okay.
+69,CL0018,2026-09-06,4,The caregiver is very caring and kind with my mother.
+70,CL0018,2026-11-07,3,Nobody came on two days and no one informed us.
+71,CL0019,2026-05-05,5,The caregiver is very caring and kind with my mother.
+72,CL0019,2026-07-03,3,The caregiver comes late almost every day because of traffic.
+73,CL0019,2026-08-03,4,Excellent care after the operation. Too many changes of caregiver this month.
+74,CL0019,2026-09-02,4,"Good service, the attendant is helpful. The attendant arrived one hour late again."
+75,CL0020,2026-05-05,4,The attendant arrived one hour late again.
+76,CL0020,2026-07-03,5,"Good service, the attendant is helpful."
+77,CL0020,2026-09-02,3,Always on time and very professional. The caregiver comes late almost every day because of traffic.
+78,CL0020,2026-11-07,5,Always on time and very professional.
+79,CL0021,2026-07-01,3,Too many changes of caregiver this month.
+80,CL0021,2026-09-05,3,Average experience this month.
+81,CL0022,2026-01-04,4,The new attendant does not know my mother's routine.
+82,CL0022,2026-02-04,4,"Good service, the attendant is helpful."
+83,CL0022,2026-03-05,5,My father is happy with the nurse. Thank you.
+84,CL0022,2026-05-02,3,Service is okay.
+85,CL0023,2026-01-01,5,The caregiver is very caring and kind with my mother.
+86,CL0023,2026-02-03,5,My father is happy with the nurse. Thank you.
+87,CL0023,2026-06-05,2,The caregiver went home for Eid and no replacement came. The new attendant does not know my mother's routine.
+88,CL0023,2026-08-06,3,The attendant arrived one hour late again.
+89,CL0024,2026-04-06,5,The caregiver is very caring and kind with my mother.
+90,CL0024,2026-07-03,5,The nurse is skilled and polite. We recommend this service.
+91,CL0024,2026-12-01,5,"Good service, the attendant is helpful."
+92,CL0025,2026-02-07,4,The nurse is skilled and polite. We recommend this service.
+93,CL0025,2026-07-02,3,The invoice had wrong hours.
+94,CL0025,2026-11-04,4,"Good service, the attendant is helpful."
+95,CL0026,2026-01-07,4,Too many changes of caregiver this month.
+96,CL0026,2026-02-01,5,The caregiver is very caring and kind with my mother.
+97,CL0026,2026-03-07,4,The caregiver is very caring and kind with my mother.
+98,CL0026,2026-04-03,4,Excellent care after the operation.
+99,CL0026,2026-05-03,3,The new attendant does not know my mother's routine.
+100,CL0026,2026-11-02,3,Average experience this month.
+101,CL0027,2026-01-05,3,"Please make sure the nurse comes on time, she is often late. Too many changes of caregiver this month."
+102,CL0027,2026-06-01,3,The caregiver went home for Eid and no replacement came.
+103,CL0027,2026-07-01,3,The caregiver is very caring and kind with my mother. The caregiver comes late almost every day because of traffic.
+104,CL0027,2026-10-01,3,The caregiver comes late almost every day because of traffic.
+105,CL0027,2026-11-02,4,The caregiver is very caring and kind with my mother.
+106,CL0028,2026-03-03,5,The nurse is skilled and polite. We recommend this service.
+107,CL0028,2026-04-06,2,During Eid nobody came for three days. Too many changes of caregiver this month.
+108,CL0029,2026-06-01,5,During Eid nobody came for three days.
+109,CL0030,2026-02-02,5,"Good service, the attendant is helpful."
+110,CL0030,2026-03-01,1,Nobody came on two days and no one informed us. The new attendant does not know my mother's routine.
+111,CL0030,2026-05-06,5,"Good service, the attendant is helpful."
+112,CL0030,2026-09-07,3,No comments.
+113,CL0030,2026-11-07,3,Too many changes of caregiver this month.
+114,CL0030,2026-12-06,3,The attendant was absent without notice.
+115,CL0031,2026-01-07,5,My father is happy with the nurse. Thank you.
+116,CL0031,2026-12-04,4,The new attendant does not know my mother's routine.
+117,CL0032,2026-04-03,4,The caregiver went home for Eid and no replacement came.
+118,CL0032,2026-06-05,3,Too many changes of caregiver this month.
+119,CL0032,2026-08-01,5,The caregiver is very caring and kind with my mother.
+120,CL0032,2026-11-07,3,No comments.
+121,CL0033,2026-01-01,4,My father is happy with the nurse. Thank you.
+122,CL0033,2026-03-01,5,The caregiver is very caring and kind with my mother.
+123,CL0033,2026-08-05,5,The caregiver is very caring and kind with my mother.
+124,CL0034,2026-01-01,5,The nurse is skilled and polite. We recommend this service.
+125,CL0035,2026-01-06,4,"Always on time and very professional. Please make sure the nurse comes on time, she is often late."
+126,CL0035,2026-02-01,5,Always on time and very professional.
+127,CL0036,2026-02-01,5,The nurse is skilled and polite. We recommend this service.
+128,CL0036,2026-03-04,3,Too many changes of caregiver this month.
+129,CL0036,2026-08-01,3,Service is okay.
+130,CL0037,2026-02-04,3,Too many changes of caregiver this month.
+131,CL0037,2026-07-02,3,Service is okay.
+132,CL0037,2026-08-03,3,"Please make sure the nurse comes on time, she is often late."
+133,CL0037,2026-09-07,5,The caregiver is very caring and kind with my mother.
+134,CL0038,2026-03-05,3,The new attendant does not know my mother's routine.
+135,CL0038,2026-06-04,3,The attendant arrived one hour late again.
+136,CL0038,2026-07-03,5,The nurse is skilled and polite. We recommend this service.
+137,CL0038,2026-10-07,5,"Good service, the attendant is helpful."
+138,CL0039,2026-03-04,5,Always on time and very professional.
+139,CL0039,2026-07-04,4,Excellent care after the operation.
+140,CL0039,2026-08-05,4,"Good service, the attendant is helpful."
+141,CL0039,2026-10-02,3,My father is happy with the nurse. Thank you. The caregiver comes late almost every day because of traffic.
+142,CL0039,2026-11-02,2,"Please make sure the nurse comes on time, she is often late. Billing is confusing and the amount was wrong."
+143,CL0040,2026-02-01,1,"The caregiver is very caring and kind with my mother. Please make sure the nurse comes on time, she is often late. Too many changes of caregiver this month."
+144,CL0040,2026-05-02,3,No comments.
+145,CL0040,2026-07-02,2,The attendant arrived one hour late again. Billing is confusing and the amount was wrong.
+146,CL0040,2026-10-05,2,The caregiver comes late almost every day because of traffic. Too many changes of caregiver this month.
+147,CL0041,2026-01-04,3,The attendant was absent without notice. Too many changes of caregiver this month.
+148,CL0041,2026-02-02,4,The new attendant does not know my mother's routine.
+149,CL0041,2026-03-03,4,My father is happy with the nurse. Thank you. The attendant arrived one hour late again.
+150,CL0041,2026-08-03,2,The caregiver did not come and we had to stay home from work. Too many changes of caregiver this month.
+151,CL0042,2026-01-03,4,Excellent care after the operation.
+152,CL0042,2026-04-02,3,Excellent care after the operation. During Eid nobody came for three days.
+153,CL0042,2026-06-01,3,My father is happy with the nurse. Thank you. The attendant arrived one hour late again.
+154,CL0042,2026-07-03,3,"Always on time and very professional. Please make sure the nurse comes on time, she is often late. Too many changes of caregiver this month."
+155,CL0042,2026-09-06,5,"Good service, the attendant is helpful."
+156,CL0042,2026-11-07,4,The caregiver comes late almost every day because of traffic.
+157,CL0042,2026-12-05,3,Nobody came on two days and no one informed us.
+158,CL0043,2026-06-04,5,"Good service, the attendant is helpful."
+159,CL0043,2026-07-04,5,The caregiver is very caring and kind with my mother.
+160,CL0043,2026-08-07,4,My father is happy with the nurse. Thank you.
+161,CL0043,2026-10-07,5,My father is happy with the nurse. Thank you.
+162,CL0043,2026-12-05,4,The new attendant does not know my mother's routine.
+163,CL0044,2026-01-02,3,Too many changes of caregiver this month.
+164,CL0044,2026-05-07,4,The nurse is skilled and polite. We recommend this service.
+165,CL0044,2026-07-04,2,The caregiver comes late almost every day because of traffic. The new attendant does not know my mother's routine.
+166,CL0044,2026-08-01,5,"Good service, the attendant is helpful."
+167,CL0044,2026-09-07,4,"Please make sure the nurse comes on time, she is often late."
+168,CL0044,2026-10-04,4,Excellent care after the operation.
+169,CL0044,2026-11-03,5,My father is happy with the nurse. Thank you.
+170,CL0045,2026-01-05,1,Nobody came on two days and no one informed us. The new attendant does not know my mother's routine.
+171,CL0045,2026-02-05,5,"Good service, the attendant is helpful."
+172,CL0045,2026-06-04,3,The new attendant does not know my mother's routine.
+173,CL0045,2026-08-01,2,Excellent care after the operation. The attendant was absent without notice. Too many changes of caregiver this month.
+174,CL0045,2026-10-06,1,Always on time and very professional. The attendant arrived one hour late again. The new attendant does not know my mother's routine. The invoice had wrong hours.
+175,CL0045,2026-11-04,4,"Good service, the attendant is helpful."
+176,CL0046,2026-02-05,4,"Please make sure the nurse comes on time, she is often late."
+177,CL0046,2026-03-03,5,My father is happy with the nurse. Thank you.
+178,CL0047,2026-05-03,3,No comments.
+179,CL0047,2026-06-05,3,The caregiver went home for Eid and no replacement came.
+180,CL0047,2026-07-06,5,The caregiver is very caring and kind with my mother.
+181,CL0048,2026-01-07,4,Billing is confusing and the amount was wrong.
+182,CL0048,2026-03-06,5,"Good service, the attendant is helpful."
+183,CL0048,2026-08-06,3,The attendant arrived one hour late again.
+184,CL0048,2026-09-01,4,The nurse is skilled and polite. We recommend this service.
+185,CL0048,2026-10-01,5,Always on time and very professional.
+186,CL0048,2026-12-02,5,"Good service, the attendant is helpful."
+187,CL0049,2026-01-02,3,The caregiver comes late almost every day because of traffic.
+188,CL0049,2026-02-06,5,The caregiver is very caring and kind with my mother.
+189,CL0049,2026-03-02,3,Service is okay.
+190,CL0049,2026-06-07,1,"The nurse is skilled and polite. We recommend this service. The caregiver went home for Eid and no replacement came. Please make sure the nurse comes on time, she is often late. Too many changes of caregiver this month."
+191,CL0049,2026-09-05,4,The attendant arrived one hour late again.
+192,CL0050,2026-01-03,5,The nurse is skilled and polite. We recommend this service.
+193,CL0050,2026-03-07,5,My father is happy with the nurse. Thank you.
+194,CL0050,2026-06-06,3,Service is okay.
+195,CL0050,2026-09-02,5,The caregiver is very caring and kind with my mother.
+196,CL0051,2026-01-07,3,No comments.
+197,CL0051,2026-02-07,3,Service is okay.
+198,CL0051,2026-06-01,4,The nurse is skilled and polite. We recommend this service. During Eid nobody came for three days.
+199,CL0051,2026-08-03,5,The nurse is skilled and polite. We recommend this service.
+200,CL0052,2026-02-05,5,Always on time and very professional.
+201,CL0052,2026-06-03,4,The nurse is skilled and polite. We recommend this service.
+202,CL0052,2026-10-05,5,The nurse is skilled and polite. We recommend this service.
+203,CL0052,2026-11-07,3,Too many changes of caregiver this month.
+204,CL0052,2026-12-04,5,The caregiver is very caring and kind with my mother.
+205,CL0053,2026-05-03,4,The new attendant does not know my mother's routine.
+206,CL0054,2026-03-06,5,Always on time and very professional.
+207,CL0054,2026-05-05,3,No comments.
+208,CL0054,2026-06-07,3,During Eid nobody came for three days.
+209,CL0054,2026-08-02,3,"Excellent care after the operation. Please make sure the nurse comes on time, she is often late."
+210,CL0054,2026-10-03,5,The caregiver is very caring and kind with my mother.
+211,CL0054,2026-11-02,5,The nurse is skilled and polite. We recommend this service.
+212,CL0055,2026-01-06,5,"Good service, the attendant is helpful."
+213,CL0055,2026-02-03,4,"Good service, the attendant is helpful."
+214,CL0055,2026-05-04,5,Excellent care after the operation.
+215,CL0055,2026-06-01,3,Average experience this month.
+216,CL0055,2026-12-07,4,Excellent care after the operation. Billing is confusing and the amount was wrong.
+217,CL0056,2026-01-03,4,"Good service, the attendant is helpful."
+218,CL0057,2026-01-06,3,The attendant was absent without notice.
+219,CL0057,2026-06-02,2,Excellent care after the operation. The caregiver went home for Eid and no replacement came. The new attendant does not know my mother's routine.
+220,CL0057,2026-08-03,3,Too many changes of caregiver this month.
+221,CL0057,2026-09-04,3,The caregiver is very caring and kind with my mother. The caregiver comes late almost every day because of traffic.
+222,CL0057,2026-11-05,3,Billing is confusing and the amount was wrong.
+223,CL0058,2026-02-06,5,The caregiver is very caring and kind with my mother.
+224,CL0058,2026-03-04,3,Service is okay.
+225,CL0058,2026-05-01,5,The nurse is skilled and polite. We recommend this service.
+226,CL0059,2026-01-03,5,The caregiver is very caring and kind with my mother.
+227,CL0059,2026-03-07,4,Always on time and very professional.
+228,CL0059,2026-05-06,5,My father is happy with the nurse. Thank you.
+229,CL0059,2026-06-01,5,Excellent care after the operation.
+230,CL0059,2026-07-02,3,Nobody came on two days and no one informed us.
+231,CL0059,2026-08-01,4,The new attendant does not know my mother's routine.
+232,CL0059,2026-09-06,5,Excellent care after the operation.
+233,CL0060,2026-01-02,3,The new attendant does not know my mother's routine.
+234,CL0060,2026-03-02,5,Excellent care after the operation.
+235,CL0060,2026-04-01,3,Service is okay.
+236,CL0060,2026-06-03,4,The nurse is skilled and polite. We recommend this service.
+237,CL0060,2026-07-04,5,The caregiver is very caring and kind with my mother.
+238,CL0061,2026-01-01,5,Excellent care after the operation.
+239,CL0061,2026-03-05,5,"Good service, the attendant is helpful."
+240,CL0061,2026-04-01,3,My father is happy with the nurse. Thank you. During Eid nobody came for three days.
+241,CL0061,2026-05-04,5,"Good service, the attendant is helpful."
+242,CL0061,2026-08-04,4,My father is happy with the nurse. Thank you. The caregiver comes late almost every day because of traffic.
+243,CL0064,2026-01-01,5,Always on time and very professional.
+244,CL0064,2026-03-01,5,The nurse is skilled and polite. We recommend this service.
+245,CL0064,2026-04-03,5,"Good service, the attendant is helpful."
+246,CL0064,2026-08-02,3,The caregiver is very caring and kind with my mother. Too many changes of caregiver this month.
+247,CL0064,2026-10-02,5,The nurse is skilled and polite. We recommend this service.
+248,CL0064,2026-11-03,4,My father is happy with the nurse. Thank you.
+249,CL0065,2026-01-07,5,The nurse is skilled and polite. We recommend this service.
+250,CL0065,2026-02-03,4,Too many changes of caregiver this month.
+251,CL0066,2026-02-07,4,The caregiver comes late almost every day because of traffic.
+252,CL0066,2026-03-07,1,"Please make sure the nurse comes on time, she is often late. The new attendant does not know my mother's routine."
+253,CL0066,2026-11-04,4,"Please make sure the nurse comes on time, she is often late."
+254,CL0066,2026-12-02,4,Too many changes of caregiver this month.
+255,CL0067,2026-03-06,5,The nurse is skilled and polite. We recommend this service.
+256,CL0067,2026-04-05,4,Excellent care after the operation.
+257,CL0067,2026-07-06,3,Average experience this month.
+258,CL0067,2026-08-04,3,Too many changes of caregiver this month.
+259,CL0067,2026-09-07,3,No comments.
+260,CL0067,2026-12-04,3,No comments.
+261,CL0068,2026-04-05,4,My father is happy with the nurse. Thank you. The caregiver went home for Eid and no replacement came.
+262,CL0068,2026-05-05,2,The attendant arrived one hour late again. Too many changes of caregiver this month.
+263,CL0068,2026-10-05,4,My father is happy with the nurse. Thank you.
+264,CL0068,2026-11-06,3,Average experience this month.
+265,CL0069,2026-03-03,4,My father is happy with the nurse. Thank you.
+266,CL0069,2026-06-03,2,Always on time and very professional. The caregiver went home for Eid and no replacement came. Too many changes of caregiver this month.
+267,CL0069,2026-12-03,3,Too many changes of caregiver this month.
+268,CL0070,2026-03-03,4,Too many changes of caregiver this month.
+269,CL0070,2026-04-01,3,The caregiver went home for Eid and no replacement came.
+270,CL0070,2026-08-07,5,The caregiver is very caring and kind with my mother.
+271,CL0070,2026-12-07,4,"Excellent care after the operation. Please make sure the nurse comes on time, she is often late."
+272,CL0071,2026-03-06,4,Excellent care after the operation.
+273,CL0071,2026-04-01,5,The nurse is skilled and polite. We recommend this service.
+274,CL0071,2026-06-01,3,Service is okay.
+275,CL0071,2026-10-05,5,My father is happy with the nurse. Thank you.
+276,CL0072,2026-03-03,5,Always on time and very professional.
+277,CL0072,2026-04-07,4,Always on time and very professional. The caregiver went home for Eid and no replacement came.
+278,CL0072,2026-07-03,5,"Good service, the attendant is helpful."
+279,CL0072,2026-09-01,3,Average experience this month.
+280,CL0073,2026-01-05,5,The nurse is skilled and polite. We recommend this service.
+281,CL0073,2026-05-06,5,My father is happy with the nurse. Thank you.
+282,CL0073,2026-08-05,5,My father is happy with the nurse. Thank you.
+283,CL0073,2026-10-04,4,Always on time and very professional.
+284,CL0073,2026-12-04,3,Average experience this month.
+285,CL0074,2026-03-02,3,Average experience this month.
+286,CL0075,2026-02-02,5,Excellent care after the operation.
+287,CL0075,2026-11-04,4,The caregiver is very caring and kind with my mother.
+288,CL0076,2026-02-07,5,The nurse is skilled and polite. We recommend this service.
+289,CL0076,2026-03-03,3,The nurse is skilled and polite. We recommend this service. The new attendant does not know my mother's routine.
+290,CL0076,2026-10-04,3,Too many changes of caregiver this month.
+291,CL0076,2026-12-07,4,My father is happy with the nurse. Thank you.
+292,CL0077,2026-03-02,5,The nurse is skilled and polite. We recommend this service.
+293,CL0077,2026-04-07,4,My father is happy with the nurse. Thank you. The caregiver went home for Eid and no replacement came.
+294,CL0077,2026-06-05,4,"Good service, the attendant is helpful."
+295,CL0077,2026-09-07,5,The caregiver is very caring and kind with my mother.
+296,CL0078,2026-03-02,5,My father is happy with the nurse. Thank you.
+297,CL0078,2026-08-07,5,"Good service, the attendant is helpful."
+298,CL0079,2026-01-01,4,Excellent care after the operation.
+299,CL0079,2026-03-05,3,"Good service, the attendant is helpful. Too many changes of caregiver this month."
+300,CL0079,2026-04-05,3,"Good service, the attendant is helpful. During Eid nobody came for three days."
+301,CL0079,2026-08-03,4,Always on time and very professional.
+302,CL0079,2026-09-01,4,"Good service, the attendant is helpful."
+303,CL0079,2026-11-03,2,The caregiver comes late almost every day because of traffic. The invoice had wrong hours.
+304,CL0079,2026-12-01,5,My father is happy with the nurse. Thank you.
+305,CL0080,2026-09-06,4,The nurse is skilled and polite. We recommend this service.
+306,CL0080,2026-11-04,3,"Good service, the attendant is helpful. Too many changes of caregiver this month."
+307,CL0082,2026-03-02,3,"Please make sure the nurse comes on time, she is often late."
+308,CL0082,2026-06-07,1,"Good service, the attendant is helpful. The caregiver comes late almost every day because of traffic. The new attendant does not know my mother's routine."
+309,CL0083,2026-05-02,5,"Good service, the attendant is helpful."
+310,CL0084,2026-07-01,3,The attendant arrived one hour late again.
+311,CL0084,2026-08-02,5,Always on time and very professional.
+312,CL0084,2026-09-01,5,The nurse is skilled and polite. We recommend this service.
+313,CL0084,2026-11-06,5,The caregiver is very caring and kind with my mother.
+314,CL0085,2026-01-02,5,Excellent care after the operation.
+315,CL0085,2026-03-02,3,Service is okay.
+316,CL0085,2026-08-07,4,The attendant arrived one hour late again.
+317,CL0085,2026-09-03,3,"The nurse is skilled and polite. We recommend this service. Please make sure the nurse comes on time, she is often late."
+318,CL0085,2026-12-02,5,The nurse is skilled and polite. We recommend this service.
+319,CL0086,2026-01-05,5,The nurse is skilled and polite. We recommend this service.
+320,CL0086,2026-08-02,3,"Please make sure the nurse comes on time, she is often late."
+321,CL0087,2026-01-02,5,My father is happy with the nurse. Thank you.
+322,CL0087,2026-02-02,5,"Good service, the attendant is helpful."
+323,CL0087,2026-05-02,3,No comments.
+324,CL0088,2026-02-06,4,The caregiver is very caring and kind with my mother.
+325,CL0088,2026-03-04,3,No comments.
+326,CL0089,2026-01-05,5,The caregiver is very caring and kind with my mother.
+327,CL0089,2026-11-06,5,"Good service, the attendant is helpful."
+328,CL0089,2026-12-03,4,The nurse is skilled and polite. We recommend this service.
+329,CL0090,2026-12-05,5,My father is happy with the nurse. Thank you.
+330,CL0091,2026-01-02,3,Too many changes of caregiver this month.
+331,CL0091,2026-04-04,3,Average experience this month.
+332,CL0091,2026-05-07,3,The caregiver comes late almost every day because of traffic.
+333,CL0092,2026-05-03,5,Always on time and very professional.
+334,CL0092,2026-07-05,3,"Please make sure the nurse comes on time, she is often late."
+335,CL0092,2026-08-02,5,My father is happy with the nurse. Thank you.
+336,CL0092,2026-11-01,3,Average experience this month.
+337,CL0093,2026-02-02,3,"Good service, the attendant is helpful. The caregiver comes late almost every day because of traffic."
+338,CL0093,2026-07-05,4,The caregiver is very caring and kind with my mother. Too many changes of caregiver this month.
+339,CL0093,2026-09-07,5,The caregiver is very caring and kind with my mother.
+340,CL0093,2026-11-05,5,My father is happy with the nurse. Thank you.
+341,CL0094,2026-01-04,3,The nurse is skilled and polite. We recommend this service. The new attendant does not know my mother's routine.
+342,CL0094,2026-02-01,3,The attendant arrived one hour late again.
+343,CL0094,2026-04-04,2,During Eid nobody came for three days. The new attendant does not know my mother's routine.
+344,CL0094,2026-06-06,2,During Eid nobody came for three days. The caregiver comes late almost every day because of traffic.
+345,CL0094,2026-07-06,3,The attendant arrived one hour late again.
+346,CL0094,2026-12-02,3,Always on time and very professional. The caregiver comes late almost every day because of traffic. The new attendant does not know my mother's routine.
+347,CL0095,2026-01-06,3,The invoice had wrong hours.
+348,CL0095,2026-06-07,4,Excellent care after the operation. The new attendant does not know my mother's routine.
+349,CL0095,2026-08-06,5,"Good service, the attendant is helpful."
+350,CL0095,2026-11-02,3,Too many changes of caregiver this month.
+351,CL0096,2026-08-03,4,The nurse is skilled and polite. We recommend this service.
+352,CL0096,2026-09-05,5,The nurse is skilled and polite. We recommend this service.
+353,CL0096,2026-10-05,5,"Good service, the attendant is helpful."
+354,CL0097,2026-02-03,5,The caregiver is very caring and kind with my mother.
+355,CL0097,2026-08-02,3,The attendant arrived one hour late again.
+356,CL0097,2026-09-02,5,The caregiver is very caring and kind with my mother.
+357,CL0097,2026-12-03,5,Excellent care after the operation.
+358,CL0098,2026-04-06,5,The nurse is skilled and polite. We recommend this service.
+359,CL0098,2026-07-03,5,Excellent care after the operation.
+360,CL0098,2026-09-01,4,The attendant arrived one hour late again.
+361,CL0098,2026-10-03,3,The new attendant does not know my mother's routine.
+362,CL0098,2026-11-03,5,"Good service, the attendant is helpful."
+363,CL0099,2026-05-07,4,The invoice had wrong hours.
+364,CL0099,2026-07-03,5,Excellent care after the operation.
+365,CL0100,2026-01-05,3,Too many changes of caregiver this month.
+366,CL0100,2026-04-05,4,The attendant arrived one hour late again.
+367,CL0100,2026-08-05,5,Excellent care after the operation.
+368,CL0101,2026-01-02,5,"Good service, the attendant is helpful."
+369,CL0101,2026-05-05,5,"Good service, the attendant is helpful."
+370,CL0101,2026-08-01,4,My father is happy with the nurse. Thank you.
+371,CL0102,2026-02-04,5,The caregiver is very caring and kind with my mother.
+372,CL0102,2026-08-06,4,The caregiver comes late almost every day because of traffic.
+373,CL0102,2026-10-03,5,"Good service, the attendant is helpful."
+374,CL0102,2026-11-06,2,"Please make sure the nurse comes on time, she is often late. Too many changes of caregiver this month."
+375,CL0103,2026-03-06,5,My father is happy with the nurse. Thank you.
+376,CL0104,2026-01-07,5,Excellent care after the operation.
+377,CL0104,2026-02-05,3,My father is happy with the nurse. Thank you. Too many changes of caregiver this month.
+378,CL0104,2026-03-03,5,"Good service, the attendant is helpful."
+379,CL0104,2026-08-07,3,Excellent care after the operation. The new attendant does not know my mother's routine.
+380,CL0105,2026-01-03,5,The caregiver is very caring and kind with my mother.
+381,CL0105,2026-02-01,4,"Good service, the attendant is helpful."
+382,CL0105,2026-05-02,5,Always on time and very professional.
+383,CL0105,2026-06-01,3,Too many changes of caregiver this month.
+384,CL0105,2026-07-01,5,The caregiver is very caring and kind with my mother.
+385,CL0105,2026-08-03,4,Excellent care after the operation.
+386,CL0105,2026-10-01,4,The caregiver is very caring and kind with my mother.
+387,CL0105,2026-12-05,4,Excellent care after the operation.
+388,CL0106,2026-01-02,2,"Good service, the attendant is helpful. The new attendant does not know my mother's routine."
+389,CL0107,2026-04-05,4,The nurse is skilled and polite. We recommend this service.
+390,CL0107,2026-05-04,2,The caregiver comes late almost every day because of traffic. The new attendant does not know my mother's routine.
+391,CL0107,2026-06-01,5,The caregiver is very caring and kind with my mother.
+392,CL0107,2026-07-05,4,Too many changes of caregiver this month.
+393,CL0107,2026-09-07,5,Excellent care after the operation.
+394,CL0107,2026-10-02,3,"Please make sure the nurse comes on time, she is often late."
+395,CL0107,2026-12-02,3,"Good service, the attendant is helpful. The caregiver comes late almost every day because of traffic."
+396,CL0108,2026-02-02,4,The invoice had wrong hours.
+397,CL0108,2026-03-02,4,My father is happy with the nurse. Thank you. The attendant was absent without notice.
+398,CL0108,2026-05-01,4,The new attendant does not know my mother's routine.
+399,CL0108,2026-11-04,5,Excellent care after the operation.
+400,CL0109,2026-01-07,5,Always on time and very professional.
+401,CL0109,2026-09-06,4,Too many changes of caregiver this month.
+402,CL0110,2026-02-05,5,Always on time and very professional.
+403,CL0111,2026-03-07,5,My father is happy with the nurse. Thank you.
+404,CL0111,2026-04-05,3,The nurse is skilled and polite. We recommend this service. During Eid nobody came for three days.
+405,CL0111,2026-08-06,3,"Good service, the attendant is helpful. The caregiver comes late almost every day because of traffic."
+406,CL0111,2026-12-04,5,My father is happy with the nurse. Thank you.
+407,CL0112,2026-04-04,1,The caregiver is very caring and kind with my mother. During Eid nobody came for three days. The caregiver comes late almost every day because of traffic. Too many changes of caregiver this month.
+408,CL0112,2026-05-03,3,Billing is confusing and the amount was wrong.
+409,CL0112,2026-09-04,5,The caregiver is very caring and kind with my mother.
+410,CL0112,2026-10-06,4,My father is happy with the nurse. Thank you.
+411,CL0112,2026-11-07,3,No comments.
+412,CL0113,2026-03-05,5,"Good service, the attendant is helpful."
+413,CL0113,2026-05-06,5,Always on time and very professional.
+414,CL0113,2026-08-03,1,"Please make sure the nurse comes on time, she is often late. The new attendant does not know my mother's routine. Billing is confusing and the amount was wrong."
+415,CL0113,2026-09-04,4,Excellent care after the operation. The attendant arrived one hour late again.
+416,CL0113,2026-10-07,3,Excellent care after the operation. The attendant was absent without notice.
+417,CL0113,2026-11-05,5,My father is happy with the nurse. Thank you.
+418,CL0114,2026-07-02,5,The caregiver is very caring and kind with my mother.
+419,CL0114,2026-09-03,5,Always on time and very professional.
+420,CL0114,2026-10-03,3,Excellent care after the operation. The new attendant does not know my mother's routine.
+421,CL0115,2026-05-05,5,"Good service, the attendant is helpful."
+422,CL0115,2026-07-02,2,Excellent care after the operation. The attendant was absent without notice. The new attendant does not know my mother's routine.
+423,CL0115,2026-09-02,5,Always on time and very professional.
+424,CL0116,2026-02-03,3,The caregiver comes late almost every day because of traffic.
+425,CL0116,2026-03-03,4,Too many changes of caregiver this month.
+426,CL0116,2026-04-06,4,Excellent care after the operation. The new attendant does not know my mother's routine.
+427,CL0116,2026-06-02,2,During Eid nobody came for three days. Too many changes of caregiver this month.
+428,CL0116,2026-07-05,5,"Good service, the attendant is helpful."
+429,CL0116,2026-09-03,3,"Please make sure the nurse comes on time, she is often late."
+430,CL0116,2026-11-07,3,The new attendant does not know my mother's routine.
+431,CL0116,2026-12-04,4,The caregiver is very caring and kind with my mother.
+432,CL0117,2026-04-03,3,During Eid nobody came for three days.
+433,CL0117,2026-07-01,5,My father is happy with the nurse. Thank you.
+434,CL0117,2026-08-06,4,"Please make sure the nurse comes on time, she is often late."
+435,CL0117,2026-09-05,3,The new attendant does not know my mother's routine.
+436,CL0118,2026-01-03,4,Excellent care after the operation.
+437,CL0118,2026-02-07,3,Excellent care after the operation.
+438,CL0118,2026-03-06,5,"Good service, the attendant is helpful."
+439,CL0118,2026-07-04,5,"Good service, the attendant is helpful."
+440,CL0118,2026-11-07,5,The caregiver is very caring and kind with my mother.
+441,CL0119,2026-03-03,5,Always on time and very professional.
+442,CL0119,2026-04-03,3,The caregiver went home for Eid and no replacement came.
+443,CL0120,2026-12-02,5,Always on time and very professional.
+444,CL0121,2026-01-03,5,The caregiver is very caring and kind with my mother.
+445,CL0121,2026-03-02,4,Excellent care after the operation.
+446,CL0121,2026-04-03,3,Service is okay.
+447,CL0121,2026-06-04,4,The caregiver went home for Eid and no replacement came.
+448,CL0121,2026-07-04,4,"Good service, the attendant is helpful."
+449,CL0121,2026-08-01,4,The caregiver comes late almost every day because of traffic.
+450,CL0121,2026-10-07,3,The new attendant does not know my mother's routine.
+451,CL0121,2026-11-06,5,"Good service, the attendant is helpful."
+452,CL0122,2026-03-07,3,My father is happy with the nurse. Thank you. The new attendant does not know my mother's routine.
+453,CL0122,2026-06-03,5,The caregiver is very caring and kind with my mother.
+454,CL0122,2026-08-06,3,Average experience this month.
+455,CL0122,2026-10-02,4,Always on time and very professional.
+456,CL0122,2026-12-03,5,"Good service, the attendant is helpful."
+457,CL0123,2026-06-07,4,During Eid nobody came for three days.
+458,CL0123,2026-07-04,3,The new attendant does not know my mother's routine.
+459,CL0123,2026-08-04,4,My father is happy with the nurse. Thank you.
+460,CL0123,2026-10-04,3,The new attendant does not know my mother's routine.
+461,CL0123,2026-12-01,4,Excellent care after the operation.
+462,CL0124,2026-01-07,3,Always on time and very professional. Too many changes of caregiver this month.
+463,CL0124,2026-03-06,4,Excellent care after the operation.
+464,CL0124,2026-05-07,5,Always on time and very professional.
+465,CL0124,2026-06-02,3,The caregiver went home for Eid and no replacement came.
+466,CL0125,2026-01-03,2,The new attendant does not know my mother's routine.
+467,CL0125,2026-03-04,3,The caregiver is very caring and kind with my mother. The attendant arrived one hour late again.
+468,CL0125,2026-05-05,2,"Good service, the attendant is helpful. The caregiver did not come and we had to stay home from work. The new attendant does not know my mother's routine."
+469,CL0125,2026-06-03,1,The attendant was absent without notice. The caregiver comes late almost every day because of traffic. The invoice had wrong hours.
+470,CL0125,2026-08-03,5,My father is happy with the nurse. Thank you.
+471,CL0125,2026-10-07,4,My father is happy with the nurse. Thank you.
+472,CL0125,2026-11-07,4,Excellent care after the operation. Too many changes of caregiver this month.
+473,CL0126,2026-01-06,5,Always on time and very professional.
+474,CL0126,2026-03-02,3,Average experience this month.
+475,CL0126,2026-05-04,4,Excellent care after the operation.
+476,CL0126,2026-09-05,3,Always on time and very professional. Too many changes of caregiver this month.
+477,CL0126,2026-11-02,2,The new attendant does not know my mother's routine.
+478,CL0126,2026-12-02,2,Too many changes of caregiver this month. Billing is confusing and the amount was wrong.
+479,CL0127,2026-03-05,5,Excellent care after the operation.
+480,CL0128,2026-01-02,3,Service is okay.
+481,CL0128,2026-06-06,3,The caregiver went home for Eid and no replacement came.
+482,CL0129,2026-04-06,3,Excellent care after the operation. During Eid nobody came for three days.
+483,CL0129,2026-05-02,3,Billing is confusing and the amount was wrong.
+484,CL0129,2026-06-06,3,The caregiver comes late almost every day because of traffic.
+485,CL0129,2026-10-03,3,"Good service, the attendant is helpful. The attendant was absent without notice."
+486,CL0130,2026-03-02,3,The nurse is skilled and polite. We recommend this service. Too many changes of caregiver this month.
+487,CL0130,2026-08-04,4,"Good service, the attendant is helpful."
+488,CL0131,2026-01-01,4,The invoice had wrong hours.
+489,CL0131,2026-03-07,5,Excellent care after the operation.
+490,CL0131,2026-05-01,5,Always on time and very professional.
+491,CL0131,2026-10-07,4,Billing is confusing and the amount was wrong.
+492,CL0131,2026-11-03,1,The nurse is skilled and polite. We recommend this service. The attendant arrived one hour late again. The new attendant does not know my mother's routine.
+493,CL0132,2026-03-01,5,The caregiver is very caring and kind with my mother.
+494,CL0132,2026-08-03,5,Excellent care after the operation.
+495,CL0133,2026-01-06,5,Always on time and very professional.
+496,CL0133,2026-02-01,2,"Please make sure the nurse comes on time, she is often late. The new attendant does not know my mother's routine."
+497,CL0135,2026-01-06,5,Always on time and very professional.
+498,CL0135,2026-02-01,5,Excellent care after the operation.
+499,CL0135,2026-05-07,5,The caregiver is very caring and kind with my mother.
+500,CL0135,2026-06-01,4,Excellent care after the operation.
+501,CL0135,2026-07-01,3,"Good service, the attendant is helpful. Billing is confusing and the amount was wrong."
+502,CL0136,2026-01-07,4,Too many changes of caregiver this month.
+503,CL0136,2026-03-01,3,No comments.
+504,CL0136,2026-04-04,1,The nurse is skilled and polite. We recommend this service. The caregiver went home for Eid and no replacement came. The caregiver comes late almost every day because of traffic. The new attendant does not know my mother's routine.
+505,CL0136,2026-11-04,3,Too many changes of caregiver this month.
+506,CL0137,2026-01-06,5,The nurse is skilled and polite. We recommend this service.
+507,CL0137,2026-02-01,5,Excellent care after the operation.
+508,CL0137,2026-07-07,4,The caregiver is very caring and kind with my mother.
+509,CL0137,2026-09-04,3,The nurse is skilled and polite. We recommend this service.
+510,CL0137,2026-11-02,5,My father is happy with the nurse. Thank you.
+511,CL0138,2026-02-01,5,The nurse is skilled and polite. We recommend this service. The caregiver did not come and we had to stay home from work.
+512,CL0138,2026-06-07,4,Excellent care after the operation.
+513,CL0138,2026-08-05,3,Too many changes of caregiver this month.
+514,CL0138,2026-11-04,5,"Good service, the attendant is helpful."
+515,CL0139,2026-01-06,4,My father is happy with the nurse. Thank you.
+516,CL0139,2026-02-03,3,No comments.
+517,CL0139,2026-04-01,4,Billing is confusing and the amount was wrong.
+518,CL0140,2026-01-06,5,The caregiver is very caring and kind with my mother.
+519,CL0140,2026-03-01,4,My father is happy with the nurse. Thank you.
+520,CL0140,2026-06-06,2,Excellent care after the operation. The attendant arrived one hour late again. The new attendant does not know my mother's routine.
+521,CL0141,2026-01-03,3,Excellent care after the operation. Too many changes of caregiver this month.
+522,CL0141,2026-04-02,4,Nobody came on two days and no one informed us.
+523,CL0141,2026-10-05,4,The new attendant does not know my mother's routine.
+524,CL0142,2026-08-02,5,My father is happy with the nurse. Thank you.
+525,CL0142,2026-09-06,5,The new attendant does not know my mother's routine.
+526,CL0143,2026-02-06,3,Too many changes of caregiver this month.
+527,CL0143,2026-03-04,3,No comments.
+528,CL0143,2026-04-02,4,The nurse is skilled and polite. We recommend this service.
+529,CL0143,2026-07-03,4,The nurse is skilled and polite. We recommend this service.
+530,CL0143,2026-10-03,4,The new attendant does not know my mother's routine.
+531,CL0144,2026-02-07,5,The nurse is skilled and polite. We recommend this service.
+532,CL0144,2026-03-02,3,"Please make sure the nurse comes on time, she is often late."
+533,CL0144,2026-07-02,4,The nurse is skilled and polite. We recommend this service.
+534,CL0144,2026-08-04,5,The caregiver is very caring and kind with my mother.
+535,CL0144,2026-09-03,5,The caregiver is very caring and kind with my mother.
+536,CL0144,2026-10-04,3,Service is okay.
+537,CL0145,2026-02-04,4,Excellent care after the operation.
+538,CL0146,2026-04-04,2,Nobody came on two days and no one informed us. Too many changes of caregiver this month.
+539,CL0146,2026-06-07,5,Always on time and very professional.
+540,CL0146,2026-08-05,5,The nurse is skilled and polite. We recommend this service.
+541,CL0147,2026-01-04,5,The caregiver is very caring and kind with my mother.
+542,CL0147,2026-02-07,4,Excellent care after the operation.
+543,CL0147,2026-03-04,5,Always on time and very professional.
+544,CL0148,2026-03-05,2,The caregiver is very caring and kind with my mother. The caregiver comes late almost every day because of traffic. Too many changes of caregiver this month.
+545,CL0148,2026-04-06,4,Always on time and very professional. The new attendant does not know my mother's routine.
+546,CL0149,2026-01-05,3,"Please make sure the nurse comes on time, she is often late."
+547,CL0149,2026-04-07,5,The new attendant does not know my mother's routine.
+548,CL0150,2026-02-05,3,No comments.
+549,CL0150,2026-03-01,4,"Good service, the attendant is helpful. The new attendant does not know my mother's routine."
+550,CL0150,2026-04-06,4,The caregiver is very caring and kind with my mother. The caregiver did not come and we had to stay home from work.
+551,CL0150,2026-06-07,3,During Eid nobody came for three days.
+552,CL0150,2026-07-06,4,The invoice had wrong hours.
+553,CL0150,2026-08-04,5,Always on time and very professional.
+554,CL0150,2026-10-06,4,"Good service, the attendant is helpful."
+555,CL0151,2026-08-04,5,"Good service, the attendant is helpful."
+556,CL0151,2026-09-02,3,My father is happy with the nurse. Thank you. The caregiver comes late almost every day because of traffic. Billing is confusing and the amount was wrong.
+557,CL0152,2026-05-06,5,The nurse is skilled and polite. We recommend this service.
+558,CL0152,2026-09-06,5,The caregiver is very caring and kind with my mother.
+559,CL0153,2026-11-02,5,The caregiver is very caring and kind with my mother.
+560,CL0153,2026-12-07,3,The caregiver is very caring and kind with my mother. The new attendant does not know my mother's routine.
+561,CL0154,2026-01-03,3,Always on time and very professional. The new attendant does not know my mother's routine.
+562,CL0154,2026-03-04,4,Always on time and very professional.
+563,CL0154,2026-07-05,3,Average experience this month.
+564,CL0154,2026-10-01,5,My father is happy with the nurse. Thank you.
+565,CL0156,2026-02-03,3,Service is okay.
+566,CL0156,2026-04-02,5,Always on time and very professional.
+567,CL0156,2026-10-07,4,My father is happy with the nurse. Thank you.
+568,CL0156,2026-11-02,5,Always on time and very professional.
+569,CL0157,2026-01-05,5,My father is happy with the nurse. Thank you.
+570,CL0157,2026-06-07,3,No comments.
+571,CL0157,2026-07-03,4,The new attendant does not know my mother's routine.
+572,CL0157,2026-12-07,4,Excellent care after the operation.
+573,CL0158,2026-02-03,5,My father is happy with the nurse. Thank you.
+574,CL0158,2026-04-07,4,The new attendant does not know my mother's routine.
+575,CL0158,2026-07-04,5,The nurse is skilled and polite. We recommend this service.
+576,CL0158,2026-09-01,4,Always on time and very professional. The new attendant does not know my mother's routine.
+577,CL0158,2026-10-02,4,The caregiver comes late almost every day because of traffic.
+578,CL0158,2026-12-01,3,Average experience this month.
+579,CL0159,2026-01-07,3,Average experience this month.
+580,CL0159,2026-03-07,3,The new attendant does not know my mother's routine.
+581,CL0159,2026-05-04,4,My father is happy with the nurse. Thank you. The attendant was absent without notice.
+582,CL0159,2026-08-03,4,My father is happy with the nurse. Thank you.
+583,CL0159,2026-09-01,3,The attendant was absent without notice.
+584,CL0159,2026-11-06,5,The nurse is skilled and polite. We recommend this service.
+585,CL0160,2026-01-07,3,The nurse is skilled and polite. We recommend this service. The new attendant does not know my mother's routine.
+586,CL0160,2026-03-02,4,The nurse is skilled and polite. We recommend this service.
+587,CL0160,2026-04-03,5,Excellent care after the operation.
+588,CL0160,2026-05-04,4,My father is happy with the nurse. Thank you. The new attendant does not know my mother's routine.
+589,CL0160,2026-10-06,3,Always on time and very professional. The invoice had wrong hours.
+590,CL0161,2026-02-07,5,The nurse is skilled and polite. We recommend this service.
+591,CL0161,2026-03-06,4,"Please make sure the nurse comes on time, she is often late."
+592,CL0161,2026-04-07,4,The caregiver is very caring and kind with my mother.
+593,CL0161,2026-09-05,5,The caregiver is very caring and kind with my mother.
+594,CL0161,2026-11-06,5,Excellent care after the operation.
+595,CL0161,2026-12-07,3,Too many changes of caregiver this month.
+596,CL0162,2026-02-06,4,Always on time and very professional.
+597,CL0162,2026-07-05,3,The caregiver is very caring and kind with my mother. The new attendant does not know my mother's routine.
+598,CL0162,2026-08-01,3,No comments.
+599,CL0162,2026-10-02,4,The nurse is skilled and polite. We recommend this service.
+600,CL0163,2026-01-03,5,Excellent care after the operation.
+601,CL0163,2026-02-03,5,The caregiver is very caring and kind with my mother.
+602,CL0164,2026-01-07,5,"Good service, the attendant is helpful."
+603,CL0164,2026-02-04,5,Excellent care after the operation.
+604,CL0164,2026-03-07,4,The nurse is skilled and polite. We recommend this service.
+605,CL0164,2026-05-02,5,My father is happy with the nurse. Thank you.
+606,CL0164,2026-07-05,5,My father is happy with the nurse. Thank you.
+607,CL0164,2026-08-01,4,The caregiver comes late almost every day because of traffic.
+608,CL0164,2026-10-04,3,The attendant arrived one hour late again.
+609,CL0165,2026-01-06,3,Always on time and very professional. Too many changes of caregiver this month.
+610,CL0165,2026-04-04,4,The nurse is skilled and polite. We recommend this service.
+611,CL0165,2026-09-06,3,"Please make sure the nurse comes on time, she is often late."
+612,CL0165,2026-12-01,3,"Good service, the attendant is helpful. Please make sure the nurse comes on time, she is often late."
+613,CL0166,2026-01-06,3,The new attendant does not know my mother's routine.
+614,CL0166,2026-05-01,5,Always on time and very professional.
+615,CL0166,2026-08-06,5,My father is happy with the nurse. Thank you.
+616,CL0167,2026-12-07,5,The nurse is skilled and polite. We recommend this service.
+617,CL0168,2026-05-07,4,"Good service, the attendant is helpful."
+618,CL0168,2026-07-05,4,"Good service, the attendant is helpful."
+619,CL0168,2026-08-05,5,My father is happy with the nurse. Thank you.
+620,CL0169,2026-03-03,4,The caregiver comes late almost every day because of traffic.
+621,CL0169,2026-05-03,1,The attendant was absent without notice. The new attendant does not know my mother's routine.
+622,CL0169,2026-07-06,3,The attendant arrived one hour late again.
+623,CL0170,2026-02-02,5,Excellent care after the operation.
+624,CL0170,2026-03-02,4,Billing is confusing and the amount was wrong.
+625,CL0170,2026-04-05,4,The new attendant does not know my mother's routine.
+626,CL0170,2026-10-03,3,Average experience this month.
+627,CL0170,2026-11-06,2,The new attendant does not know my mother's routine. The invoice had wrong hours.
+628,CL0170,2026-12-05,4,The caregiver is very caring and kind with my mother.
+629,CL0171,2026-03-04,5,The caregiver is very caring and kind with my mother.
+630,CL0171,2026-07-07,5,My father is happy with the nurse. Thank you.
+631,CL0171,2026-09-03,3,The attendant arrived one hour late again. The new attendant does not know my mother's routine.
+632,CL0172,2026-01-06,3,Service is okay.
+633,CL0172,2026-02-04,4,The new attendant does not know my mother's routine.
+634,CL0172,2026-04-04,5,Excellent care after the operation.
+635,CL0172,2026-05-07,5,The nurse is skilled and polite. We recommend this service.
+636,CL0172,2026-06-05,4,During Eid nobody came for three days.
+637,CL0172,2026-11-07,5,Excellent care after the operation.
+638,CL0173,2026-02-04,5,Excellent care after the operation.
+639,CL0173,2026-03-03,3,No comments.
+640,CL0173,2026-04-01,5,Excellent care after the operation.
+641,CL0173,2026-06-01,5,The caregiver is very caring and kind with my mother.
+642,CL0174,2026-03-04,2,Nobody came on two days and no one informed us. The new attendant does not know my mother's routine.
+643,CL0174,2026-04-03,2,The caregiver is very caring and kind with my mother. The attendant was absent without notice. The invoice had wrong hours.
+644,CL0174,2026-09-04,4,"Good service, the attendant is helpful. Please make sure the nurse comes on time, she is often late."
+645,CL0174,2026-11-03,3,Average experience this month.
+646,CL0175,2026-05-01,2,The attendant was absent without notice. The invoice had wrong hours.
+647,CL0175,2026-06-06,2,During Eid nobody came for three days. The attendant arrived one hour late again. The new attendant does not know my mother's routine.
+648,CL0175,2026-09-07,3,The new attendant does not know my mother's routine.
+649,CL0175,2026-10-03,3,The caregiver is very caring and kind with my mother. Too many changes of caregiver this month.
+650,CL0176,2026-02-07,4,My father is happy with the nurse. Thank you.
+651,CL0176,2026-03-06,4,The caregiver is very caring and kind with my mother. The new attendant does not know my mother's routine.
+652,CL0176,2026-04-05,5,The new attendant does not know my mother's routine.
+653,CL0176,2026-05-02,3,No comments.
+654,CL0176,2026-06-03,5,Excellent care after the operation.
+655,CL0176,2026-07-06,1,The attendant was absent without notice. Too many changes of caregiver this month. The invoice had wrong hours.
+656,CL0176,2026-08-03,5,Always on time and very professional.
+657,CL0176,2026-09-07,3,The new attendant does not know my mother's routine.
+658,CL0176,2026-10-05,1,The caregiver is very caring and kind with my mother. Nobody came on two days and no one informed us. The caregiver comes late almost every day because of traffic. Too many changes of caregiver this month.
+659,CL0177,2026-01-01,3,Always on time and very professional. The new attendant does not know my mother's routine.
+660,CL0177,2026-05-03,5,Always on time and very professional.
+661,CL0177,2026-06-07,3,"Please make sure the nurse comes on time, she is often late. Too many changes of caregiver this month."
+662,CL0177,2026-12-07,4,"Good service, the attendant is helpful."
+663,CL0178,2026-05-02,3,The caregiver is very caring and kind with my mother. The caregiver comes late almost every day because of traffic.
+664,CL0178,2026-12-07,4,Always on time and very professional.
+665,CL0179,2026-03-02,3,No comments.
+666,CL0179,2026-08-06,5,Excellent care after the operation.
+667,CL0179,2026-11-01,3,No comments.
+668,CL0180,2026-05-05,5,The caregiver is very caring and kind with my mother.
+669,CL0180,2026-06-07,2,During Eid nobody came for three days.
+670,CL0180,2026-09-03,3,The caregiver comes late almost every day because of traffic.
+671,CL0181,2026-04-06,4,Too many changes of caregiver this month.
+672,CL0181,2026-09-02,2,"Please make sure the nurse comes on time, she is often late. The new attendant does not know my mother's routine."
+673,CL0181,2026-11-04,4,Too many changes of caregiver this month.
+674,CL0182,2026-01-07,5,Excellent care after the operation.
+675,CL0182,2026-02-04,4,Excellent care after the operation.
+676,CL0182,2026-04-03,4,Always on time and very professional.
+677,CL0182,2026-09-06,5,The caregiver is very caring and kind with my mother.
+678,CL0182,2026-10-07,5,My father is happy with the nurse. Thank you.
+679,CL0182,2026-11-02,5,My father is happy with the nurse. Thank you.
+680,CL0183,2026-04-04,5,"Good service, the attendant is helpful."
+681,CL0183,2026-05-03,4,"Please make sure the nurse comes on time, she is often late."
+682,CL0183,2026-07-03,3,No comments.
+683,CL0184,2026-02-01,3,Too many changes of caregiver this month.
+684,CL0184,2026-03-04,4,The nurse is skilled and polite. We recommend this service. The new attendant does not know my mother's routine.
+685,CL0184,2026-10-02,3,Nobody came on two days and no one informed us.
+686,CL0184,2026-11-05,4,The nurse is skilled and polite. We recommend this service.
+687,CL0185,2026-01-04,5,The caregiver is very caring and kind with my mother.
+688,CL0185,2026-03-01,5,"Good service, the attendant is helpful."
+689,CL0185,2026-05-05,5,The caregiver is very caring and kind with my mother.
+690,CL0185,2026-07-04,4,My father is happy with the nurse. Thank you.
+691,CL0185,2026-08-02,3,Service is okay.
+692,CL0185,2026-09-02,3,The caregiver did not come and we had to stay home from work.
+693,CL0186,2026-01-01,4,"Please make sure the nurse comes on time, she is often late."
+694,CL0186,2026-02-03,3,The new attendant does not know my mother's routine.
+695,CL0186,2026-04-03,4,The caregiver went home for Eid and no replacement came.
+696,CL0186,2026-05-01,3,The caregiver is very caring and kind with my mother. Too many changes of caregiver this month.
+697,CL0186,2026-09-03,3,The caregiver is very caring and kind with my mother. The caregiver comes late almost every day because of traffic.
+698,CL0187,2026-03-03,4,"Good service, the attendant is helpful."
+699,CL0187,2026-04-02,3,The caregiver went home for Eid and no replacement came.
+700,CL0187,2026-05-02,4,"Good service, the attendant is helpful."
+701,CL0187,2026-07-06,3,The caregiver is very caring and kind with my mother. Too many changes of caregiver this month.
+702,CL0187,2026-09-05,5,Always on time and very professional.
+703,CL0187,2026-10-02,3,The new attendant does not know my mother's routine.
+704,CL0187,2026-12-03,3,My father is happy with the nurse. Thank you. The caregiver comes late almost every day because of traffic.
+705,CL0188,2026-01-03,5,My father is happy with the nurse. Thank you.
+706,CL0188,2026-03-01,3,Excellent care after the operation. The new attendant does not know my mother's routine.
+707,CL0188,2026-04-07,5,"Good service, the attendant is helpful."
+708,CL0188,2026-07-05,4,Always on time and very professional. The new attendant does not know my mother's routine.
+709,CL0188,2026-08-06,4,My father is happy with the nurse. Thank you.
+710,CL0188,2026-09-06,5,My father is happy with the nurse. Thank you.
+711,CL0188,2026-12-02,3,The new attendant does not know my mother's routine.
+712,CL0189,2026-02-02,3,Service is okay.
+713,CL0189,2026-06-04,3,The caregiver went home for Eid and no replacement came.
+714,CL0189,2026-07-06,1,"The caregiver is very caring and kind with my mother. Please make sure the nurse comes on time, she is often late. The new attendant does not know my mother's routine."
+715,CL0189,2026-09-07,3,Average experience this month.
+716,CL0189,2026-10-06,3,"Please make sure the nurse comes on time, she is often late."
+717,CL0189,2026-11-06,4,The caregiver is very caring and kind with my mother.
+718,CL0190,2026-06-05,4,The caregiver went home for Eid and no replacement came.
+719,CL0191,2026-07-06,3,"Please make sure the nurse comes on time, she is often late."
+720,CL0191,2026-08-02,3,Too many changes of caregiver this month.
+721,CL0191,2026-09-06,3,"Please make sure the nurse comes on time, she is often late."
+722,CL0192,2026-03-01,5,The caregiver is very caring and kind with my mother.
+723,CL0192,2026-08-07,3,Average experience this month.
+724,CL0192,2026-09-01,5,The caregiver is very caring and kind with my mother.
+725,CL0192,2026-11-01,4,The caregiver is very caring and kind with my mother.
+726,CL0193,2026-02-05,5,"Good service, the attendant is helpful."
+727,CL0193,2026-06-03,3,The attendant arrived one hour late again.
+728,CL0193,2026-09-03,5,The nurse is skilled and polite. We recommend this service.
+729,CL0194,2026-02-06,5,The nurse is skilled and polite. We recommend this service.
+730,CL0194,2026-12-01,5,The caregiver is very caring and kind with my mother.
+731,CL0195,2026-01-05,3,"Please make sure the nurse comes on time, she is often late."
+732,CL0195,2026-07-05,2,"My father is happy with the nurse. Thank you. The attendant was absent without notice. Please make sure the nurse comes on time, she is often late."
+733,CL0195,2026-08-01,3,The caregiver is very caring and kind with my mother. The caregiver comes late almost every day because of traffic.
+734,CL0196,2026-01-01,5,The nurse is skilled and polite. We recommend this service.
+735,CL0196,2026-03-02,4,The nurse is skilled and polite. We recommend this service.
+736,CL0196,2026-04-06,5,My father is happy with the nurse. Thank you.
+737,CL0196,2026-06-06,2,The caregiver went home for Eid and no replacement came. The new attendant does not know my mother's routine.
+738,CL0196,2026-08-03,3,The new attendant does not know my mother's routine.
+739,CL0196,2026-09-02,3,"Good service, the attendant is helpful. The attendant arrived one hour late again. Too many changes of caregiver this month."
+740,CL0196,2026-10-06,2,Excellent care after the operation. Nobody came on two days and no one informed us. Too many changes of caregiver this month.
+741,CL0197,2026-04-02,3,The caregiver is very caring and kind with my mother.
+742,CL0197,2026-06-01,5,The caregiver is very caring and kind with my mother.
+743,CL0197,2026-08-07,3,Average experience this month.
+744,CL0198,2026-01-04,4,Excellent care after the operation.
+745,CL0198,2026-06-06,3,Average experience this month.
+746,CL0198,2026-08-07,3,The new attendant does not know my mother's routine.
+747,CL0199,2026-01-05,5,Always on time and very professional.
+748,CL0199,2026-07-05,3,No comments.
+749,CL0199,2026-10-06,4,Too many changes of caregiver this month.
+750,CL0199,2026-11-04,4,"Good service, the attendant is helpful. Too many changes of caregiver this month."
+751,CL0199,2026-12-04,5,The caregiver is very caring and kind with my mother.
+752,CL0201,2026-01-01,5,Excellent care after the operation.
+753,CL0201,2026-03-05,3,Always on time and very professional. Billing is confusing and the amount was wrong.
+754,CL0201,2026-07-05,5,The caregiver is very caring and kind with my mother.
+755,CL0201,2026-10-01,5,"Good service, the attendant is helpful."
+756,CL0201,2026-11-03,3,The attendant arrived one hour late again.
+757,CL0202,2026-01-02,5,The caregiver is very caring and kind with my mother.
+758,CL0202,2026-02-04,5,The nurse is skilled and polite. We recommend this service.
+759,CL0203,2026-02-07,3,The caregiver comes late almost every day because of traffic.
+760,CL0203,2026-10-05,5,The caregiver is very caring and kind with my mother.
+761,CL0204,2026-03-07,5,Always on time and very professional.
+762,CL0204,2026-04-02,4,"Good service, the attendant is helpful. The caregiver comes late almost every day because of traffic."
+763,CL0205,2026-08-01,5,The caregiver is very caring and kind with my mother.
+764,CL0205,2026-09-04,3,No comments.
+765,CL0205,2026-10-04,5,Always on time and very professional.
+766,CL0205,2026-11-06,3,Too many changes of caregiver this month.
+767,CL0205,2026-12-04,5,The caregiver is very caring and kind with my mother.
+768,CL0206,2026-04-03,4,The caregiver went home for Eid and no replacement came.
+769,CL0206,2026-06-03,4,The caregiver went home for Eid and no replacement came.
+770,CL0206,2026-09-01,4,The invoice had wrong hours.
+771,CL0206,2026-10-04,4,My father is happy with the nurse. Thank you. The new attendant does not know my mother's routine.
+772,CL0207,2026-03-04,5,Excellent care after the operation.
+773,CL0207,2026-06-03,3,No comments.
+774,CL0207,2026-11-06,4,Excellent care after the operation.
+775,CL0208,2026-02-02,3,Too many changes of caregiver this month.
+776,CL0208,2026-03-02,4,"Good service, the attendant is helpful."
+777,CL0208,2026-07-03,4,Billing is confusing and the amount was wrong.
+778,CL0208,2026-10-06,4,Too many changes of caregiver this month.
+779,CL0208,2026-12-06,4,Excellent care after the operation.
+780,CL0209,2026-04-05,3,Service is okay.
+781,CL0209,2026-11-02,3,Service is okay.
+782,CL0210,2026-03-07,4,Always on time and very professional.
+783,CL0210,2026-04-07,3,"Please make sure the nurse comes on time, she is often late."
+784,CL0210,2026-08-02,3,The caregiver comes late almost every day because of traffic.
+785,CL0210,2026-11-03,3,The caregiver is very caring and kind with my mother. The new attendant does not know my mother's routine.
+786,CL0211,2026-04-02,4,During Eid nobody came for three days.
+787,CL0211,2026-05-03,5,The nurse is skilled and polite. We recommend this service.
+788,CL0211,2026-06-02,4,"Good service, the attendant is helpful. The caregiver did not come and we had to stay home from work."
+789,CL0211,2026-07-04,1,The caregiver comes late almost every day because of traffic. The new attendant does not know my mother's routine.
+790,CL0212,2026-02-07,5,The nurse is skilled and polite. We recommend this service.
+791,CL0212,2026-03-02,4,Excellent care after the operation.
+792,CL0212,2026-10-03,5,The caregiver is very caring and kind with my mother.
+793,CL0212,2026-12-01,5,Always on time and very professional.
+794,CL0213,2026-02-03,3,Too many changes of caregiver this month.
+795,CL0213,2026-03-05,5,"Good service, the attendant is helpful."
+796,CL0213,2026-04-02,4,The nurse is skilled and polite. We recommend this service.
+797,CL0213,2026-07-06,3,The caregiver comes late almost every day because of traffic.
+798,CL0213,2026-08-03,3,"Please make sure the nurse comes on time, she is often late."
+799,CL0213,2026-12-07,5,The caregiver is very caring and kind with my mother.
+800,CL0214,2026-02-01,4,Too many changes of caregiver this month.
+801,CL0215,2026-05-03,2,"Please make sure the nurse comes on time, she is often late. The new attendant does not know my mother's routine."
+802,CL0215,2026-10-03,5,"Good service, the attendant is helpful."
+803,CL0215,2026-12-05,3,The new attendant does not know my mother's routine.
+804,CL0216,2026-01-03,5,Always on time and very professional.
+805,CL0216,2026-04-05,3,Too many changes of caregiver this month.
+806,CL0216,2026-08-05,3,Average experience this month.
+807,CL0217,2026-01-07,3,The attendant arrived one hour late again.
+808,CL0217,2026-06-04,2,Always on time and very professional. The caregiver went home for Eid and no replacement came.
+809,CL0217,2026-10-01,4,Always on time and very professional. The attendant arrived one hour late again.
+810,CL0217,2026-12-07,5,Excellent care after the operation.
+811,CL0218,2026-01-02,5,Excellent care after the operation.
+812,CL0218,2026-03-02,4,"Good service, the attendant is helpful."
+813,CL0219,2026-10-01,3,Service is okay.
+814,CL0219,2026-11-06,4,Always on time and very professional. The new attendant does not know my mother's routine.
+815,CL0220,2026-02-06,3,The nurse is skilled and polite. We recommend this service. The new attendant does not know my mother's routine. Billing is confusing and the amount was wrong.
+816,CL0220,2026-05-03,4,The nurse is skilled and polite. We recommend this service.
+817,CL0220,2026-07-04,1,"Good service, the attendant is helpful. The attendant arrived one hour late again. The new attendant does not know my mother's routine. The invoice had wrong hours."
+818,CL0221,2026-03-04,3,"Please make sure the nurse comes on time, she is often late. Too many changes of caregiver this month."
+819,CL0221,2026-04-07,3,The new attendant does not know my mother's routine.
+820,CL0221,2026-08-02,4,The new attendant does not know my mother's routine.
+821,CL0221,2026-09-01,4,The caregiver is very caring and kind with my mother.
+822,CL0221,2026-10-06,5,The nurse is skilled and polite. We recommend this service.
+823,CL0221,2026-12-04,5,The caregiver is very caring and kind with my mother.
+824,CL0222,2026-03-05,4,Too many changes of caregiver this month.
+825,CL0222,2026-06-05,4,The caregiver went home for Eid and no replacement came.
+826,CL0222,2026-09-03,4,"Good service, the attendant is helpful."
+827,CL0222,2026-10-05,4,The new attendant does not know my mother's routine.
+828,CL0222,2026-11-07,4,"Good service, the attendant is helpful."
+829,CL0223,2026-01-03,4,The nurse is skilled and polite. We recommend this service.
+830,CL0223,2026-02-03,5,"Good service, the attendant is helpful."
+831,CL0223,2026-05-05,4,The nurse is skilled and polite. We recommend this service.
+832,CL0223,2026-07-06,5,My father is happy with the nurse. Thank you.
+833,CL0223,2026-09-05,3,Service is okay.
+834,CL0223,2026-10-02,5,Excellent care after the operation.
+835,CL0223,2026-12-02,3,Average experience this month.
+836,CL0224,2026-06-06,5,Excellent care after the operation.
+837,CL0224,2026-07-07,4,Excellent care after the operation.
+838,CL0224,2026-08-06,3,The invoice had wrong hours.
+839,CL0225,2026-03-01,4,The new attendant does not know my mother's routine.
+840,CL0225,2026-04-02,4,The caregiver is very caring and kind with my mother.
+841,CL0225,2026-05-03,4,Always on time and very professional.
+842,CL0226,2026-03-04,5,The nurse is skilled and polite. We recommend this service.
+843,CL0226,2026-06-05,3,Service is okay.
+844,CL0227,2026-01-06,4,The caregiver comes late almost every day because of traffic.
+845,CL0227,2026-03-06,3,"Good service, the attendant is helpful. Please make sure the nurse comes on time, she is often late. Too many changes of caregiver this month."
+846,CL0228,2026-01-02,3,The caregiver is very caring and kind with my mother. Too many changes of caregiver this month.
+847,CL0228,2026-03-02,5,Always on time and very professional.
+848,CL0228,2026-04-01,3,Service is okay.
+849,CL0228,2026-05-05,4,"Good service, the attendant is helpful."
+850,CL0228,2026-06-06,5,The nurse is skilled and polite. We recommend this service.
+851,CL0229,2026-02-03,5,The nurse is skilled and polite. We recommend this service.
+852,CL0229,2026-05-06,4,Too many changes of caregiver this month.
+853,CL0229,2026-06-03,5,The nurse is skilled and polite. We recommend this service.
+854,CL0229,2026-07-02,3,Nobody came on two days and no one informed us. The invoice had wrong hours.
+855,CL0229,2026-08-02,4,"Please make sure the nurse comes on time, she is often late."
+856,CL0229,2026-12-01,4,My father is happy with the nurse. Thank you.
+857,CL0230,2026-02-07,5,Excellent care after the operation.
+858,CL0230,2026-03-07,3,No comments.
+859,CL0230,2026-11-05,4,Excellent care after the operation.
+860,CL0231,2026-07-02,3,The new attendant does not know my mother's routine.
+861,CL0231,2026-08-03,5,The nurse is skilled and polite. We recommend this service.
+862,CL0231,2026-09-02,3,Service is okay.
+863,CL0231,2026-11-03,4,Nobody came on two days and no one informed us.
+864,CL0231,2026-12-06,5,The nurse is skilled and polite. We recommend this service.
+865,CL0233,2026-05-04,4,The caregiver is very caring and kind with my mother.
+866,CL0233,2026-06-03,5,Excellent care after the operation.
+867,CL0234,2026-03-07,4,"Good service, the attendant is helpful. The new attendant does not know my mother's routine."
+868,CL0234,2026-04-04,4,My father is happy with the nurse. Thank you.
+869,CL0234,2026-11-02,4,The caregiver comes late almost every day because of traffic.
+870,CL0235,2026-03-01,4,The caregiver is very caring and kind with my mother.
+871,CL0235,2026-04-03,2,During Eid nobody came for three days. The caregiver comes late almost every day because of traffic.
+872,CL0235,2026-05-06,5,"Good service, the attendant is helpful."
+873,CL0235,2026-06-03,5,Always on time and very professional.
+874,CL0235,2026-09-06,5,The caregiver is very caring and kind with my mother.
+875,CL0235,2026-10-03,3,Average experience this month.
+876,CL0236,2026-02-07,4,The nurse is skilled and polite. We recommend this service. The new attendant does not know my mother's routine.
+877,CL0236,2026-04-07,3,The caregiver went home for Eid and no replacement came.
+878,CL0236,2026-07-03,2,"The caregiver did not come and we had to stay home from work. Please make sure the nurse comes on time, she is often late."
+879,CL0236,2026-11-02,3,Too many changes of caregiver this month.
+880,CL0236,2026-12-07,3,The caregiver comes late almost every day because of traffic.
+881,CL0237,2026-03-01,5,The nurse is skilled and polite. We recommend this service.
+882,CL0237,2026-04-04,2,The caregiver is very caring and kind with my mother. During Eid nobody came for three days.
+883,CL0237,2026-07-02,3,Average experience this month.
+884,CL0237,2026-09-07,5,Always on time and very professional.
+885,CL0238,2026-01-04,5,"Good service, the attendant is helpful."
+886,CL0238,2026-04-05,5,"Good service, the attendant is helpful."
+887,CL0238,2026-08-03,4,Excellent care after the operation.
+888,CL0238,2026-09-05,4,My father is happy with the nurse. Thank you.
+889,CL0238,2026-10-01,4,My father is happy with the nurse. Thank you.
+890,CL0238,2026-12-01,5,The caregiver is very caring and kind with my mother.
+891,CL0239,2026-04-03,5,The caregiver is very caring and kind with my mother.
+892,CL0239,2026-09-07,5,"Good service, the attendant is helpful."
+893,CL0239,2026-12-04,4,The caregiver is very caring and kind with my mother.
+894,CL0240,2026-06-01,4,"Good service, the attendant is helpful."
+895,CL0240,2026-09-05,4,The nurse is skilled and polite. We recommend this service.
+896,CL0241,2026-02-03,4,"Good service, the attendant is helpful."
+897,CL0241,2026-04-03,3,Always on time and very professional. The caregiver went home for Eid and no replacement came.
+898,CL0242,2026-02-02,3,Always on time and very professional. The attendant arrived one hour late again.
+899,CL0242,2026-05-02,5,The nurse is skilled and polite. We recommend this service.
+900,CL0242,2026-06-06,2,During Eid nobody came for three days. Too many changes of caregiver this month.
+901,CL0242,2026-09-06,4,The nurse is skilled and polite. We recommend this service.
+902,CL0243,2026-02-07,2,The caregiver comes late almost every day because of traffic. Too many changes of caregiver this month.
+903,CL0243,2026-05-04,5,My father is happy with the nurse. Thank you.
+904,CL0243,2026-07-06,2,"Good service, the attendant is helpful. Too many changes of caregiver this month. The invoice had wrong hours."
+905,CL0243,2026-10-05,3,Service is okay.
+906,CL0244,2026-02-04,5,Excellent care after the operation.
+907,CL0244,2026-04-03,3,Service is okay.
+908,CL0244,2026-05-02,4,Billing is confusing and the amount was wrong.
+909,CL0244,2026-10-06,5,My father is happy with the nurse. Thank you.
+910,CL0244,2026-11-04,2,"Please make sure the nurse comes on time, she is often late. Too many changes of caregiver this month. The invoice had wrong hours."
+911,CL0245,2026-02-02,2,"Please make sure the nurse comes on time, she is often late. The new attendant does not know my mother's routine."
+912,CL0245,2026-05-07,5,Always on time and very professional.
+913,CL0245,2026-10-03,3,"Please make sure the nurse comes on time, she is often late."
+914,CL0245,2026-11-05,4,The new attendant does not know my mother's routine.
+915,CL0246,2026-06-01,4,The caregiver is very caring and kind with my mother.
+916,CL0246,2026-07-05,4,"Good service, the attendant is helpful. Too many changes of caregiver this month."
+917,CL0247,2026-02-04,5,Excellent care after the operation.
+918,CL0247,2026-08-06,1,The caregiver did not come and we had to stay home from work. Too many changes of caregiver this month.
+919,CL0247,2026-09-03,5,My father is happy with the nurse. Thank you.
+920,CL0247,2026-10-07,5,The nurse is skilled and polite. We recommend this service.
+921,CL0247,2026-11-02,5,Excellent care after the operation.
+922,CL0248,2026-06-05,4,Billing is confusing and the amount was wrong.
+923,CL0248,2026-09-05,4,The caregiver is very caring and kind with my mother.
+924,CL0248,2026-11-01,4,"Good service, the attendant is helpful."
+925,CL0249,2026-03-06,3,Average experience this month.
+926,CL0249,2026-04-05,4,The nurse is skilled and polite. We recommend this service.
+927,CL0249,2026-05-01,4,Too many changes of caregiver this month.
+928,CL0249,2026-08-02,5,Excellent care after the operation.
+929,CL0249,2026-12-02,4,Billing is confusing and the amount was wrong.
+930,CL0250,2026-03-06,3,"Good service, the attendant is helpful. The new attendant does not know my mother's routine."
+931,CL0250,2026-07-05,3,"Please make sure the nurse comes on time, she is often late. Too many changes of caregiver this month."
+932,CL0250,2026-08-06,5,The caregiver is very caring and kind with my mother.
+933,CL0250,2026-12-04,3,"Please make sure the nurse comes on time, she is often late."
+934,CL0251,2026-04-05,4,The new attendant does not know my mother's routine.
+935,CL0251,2026-06-07,3,No comments.
+936,CL0251,2026-11-06,3,"Please make sure the nurse comes on time, she is often late."
+937,CL0252,2026-05-03,4,Too many changes of caregiver this month.
+938,CL0252,2026-11-07,4,Always on time and very professional. The new attendant does not know my mother's routine.
+939,CL0253,2026-03-03,3,The new attendant does not know my mother's routine.
+940,CL0253,2026-04-02,2,Excellent care after the operation. The caregiver went home for Eid and no replacement came. The new attendant does not know my mother's routine.
+941,CL0253,2026-07-03,1,Excellent care after the operation. The caregiver comes late almost every day because of traffic. The new attendant does not know my mother's routine.
+942,CL0253,2026-10-04,3,Too many changes of caregiver this month.
+943,CL0253,2026-12-01,3,Nobody came on two days and no one informed us.
+944,CL0254,2026-06-02,3,Too many changes of caregiver this month.
+945,CL0254,2026-07-02,3,The nurse is skilled and polite. We recommend this service. The attendant arrived one hour late again.
+946,CL0254,2026-12-03,5,The caregiver is very caring and kind with my mother.
+947,CL0255,2026-01-01,3,No comments.
+948,CL0255,2026-03-04,4,Always on time and very professional.
+949,CL0255,2026-05-06,5,Excellent care after the operation.
+950,CL0255,2026-07-02,4,"Good service, the attendant is helpful."
+951,CL0255,2026-09-05,5,"Good service, the attendant is helpful."
+952,CL0255,2026-12-03,4,Always on time and very professional. Too many changes of caregiver this month.
+953,CL0256,2026-04-05,5,My father is happy with the nurse. Thank you.
+954,CL0256,2026-06-07,3,During Eid nobody came for three days.
+955,CL0256,2026-07-04,4,The new attendant does not know my mother's routine.
+956,CL0256,2026-09-04,3,The caregiver did not come and we had to stay home from work. Too many changes of caregiver this month.
+957,CL0257,2026-04-01,4,The new attendant does not know my mother's routine.
+958,CL0257,2026-06-03,4,The attendant arrived one hour late again.
+959,CL0257,2026-09-07,3,The caregiver comes late almost every day because of traffic.
+960,CL0258,2026-01-05,3,Always on time and very professional. Too many changes of caregiver this month.
+961,CL0258,2026-03-06,3,The attendant arrived one hour late again.
+962,CL0258,2026-09-02,2,The attendant arrived one hour late again. Too many changes of caregiver this month.
+963,CL0258,2026-11-07,5,Always on time and very professional.
+964,CL0259,2026-02-05,4,The nurse is skilled and polite. We recommend this service.
+965,CL0259,2026-03-03,4,The caregiver is very caring and kind with my mother.
+966,CL0260,2026-03-02,3,No comments.
+967,CL0260,2026-06-04,5,"Good service, the attendant is helpful."
+968,CL0260,2026-07-01,4,The caregiver comes late almost every day because of traffic.
+969,CL0260,2026-08-02,5,My father is happy with the nurse. Thank you.
+970,CL0262,2026-01-03,5,The caregiver comes late almost every day because of traffic.
+971,CL0262,2026-02-02,3,No comments.
+972,CL0262,2026-05-06,3,The new attendant does not know my mother's routine. Billing is confusing and the amount was wrong.
+973,CL0262,2026-06-03,2,Always on time and very professional. The caregiver comes late almost every day because of traffic. Too many changes of caregiver this month.
+974,CL0263,2026-01-07,5,Excellent care after the operation.
+975,CL0263,2026-06-05,4,My father is happy with the nurse. Thank you.
+976,CL0263,2026-11-03,5,The nurse is skilled and polite. We recommend this service.
+977,CL0264,2026-01-07,5,The nurse is skilled and polite. We recommend this service.
+978,CL0264,2026-05-02,2,The nurse is skilled and polite. We recommend this service. The attendant arrived one hour late again.
+979,CL0265,2026-01-02,5,The caregiver is very caring and kind with my mother.
+980,CL0265,2026-03-03,5,My father is happy with the nurse. Thank you.
+981,CL0265,2026-06-01,5,"Good service, the attendant is helpful."
+982,CL0266,2026-02-03,4,The nurse is skilled and polite. We recommend this service.
+983,CL0266,2026-03-02,4,Excellent care after the operation.
+984,CL0266,2026-05-05,5,The nurse is skilled and polite. We recommend this service.
+985,CL0266,2026-06-04,5,The nurse is skilled and polite. We recommend this service.
+986,CL0266,2026-07-07,5,The nurse is skilled and polite. We recommend this service.
+987,CL0266,2026-08-03,5,Always on time and very professional.
+988,CL0266,2026-10-03,5,My father is happy with the nurse. Thank you.
+989,CL0267,2026-09-03,5,The caregiver is very caring and kind with my mother.
+990,CL0268,2026-02-02,5,Always on time and very professional.
+991,CL0268,2026-03-05,4,"Good service, the attendant is helpful."
+992,CL0268,2026-04-05,4,Always on time and very professional.
+993,CL0268,2026-05-06,4,My father is happy with the nurse. Thank you.
+994,CL0268,2026-09-05,4,My father is happy with the nurse. Thank you.
+995,CL0268,2026-11-04,5,Always on time and very professional.
+996,CL0269,2026-01-02,5,Excellent care after the operation.
+997,CL0269,2026-03-03,5,"Good service, the attendant is helpful."
+998,CL0269,2026-04-04,3,Service is okay.
+999,CL0269,2026-06-03,5,My father is happy with the nurse. Thank you.
+1000,CL0270,2026-01-05,5,My father is happy with the nurse. Thank you.
+1001,CL0270,2026-02-06,5,The caregiver is very caring and kind with my mother.
+1002,CL0270,2026-03-02,4,Always on time and very professional.
+1003,CL0270,2026-04-03,5,Excellent care after the operation.
+1004,CL0270,2026-05-06,3,Average experience this month.
+1005,CL0270,2026-06-02,4,Always on time and very professional.
+1006,CL0271,2026-01-04,4,"Please make sure the nurse comes on time, she is often late."
+1007,CL0272,2026-03-01,5,Always on time and very professional.
+1008,CL0272,2026-07-02,4,Excellent care after the operation. The caregiver comes late almost every day because of traffic.
+1009,CL0272,2026-08-02,5,"Good service, the attendant is helpful."
+1010,CL0272,2026-10-02,4,Always on time and very professional.
+1011,CL0273,2026-04-04,4,My father is happy with the nurse. Thank you.
+1012,CL0273,2026-07-02,5,My father is happy with the nurse. Thank you.
+1013,CL0273,2026-11-06,5,"Good service, the attendant is helpful."
+1014,CL0274,2026-03-03,5,The caregiver is very caring and kind with my mother.
+1015,CL0274,2026-04-04,4,Too many changes of caregiver this month.
+1016,CL0274,2026-08-05,4,The attendant arrived one hour late again.
+1017,CL0274,2026-11-03,3,The new attendant does not know my mother's routine.
+1018,CL0274,2026-12-07,4,Excellent care after the operation.
+1019,CL0275,2026-06-03,4,Excellent care after the operation.
+1020,CL0275,2026-11-05,4,Excellent care after the operation.
+1021,CL0275,2026-12-06,4,My father is happy with the nurse. Thank you.
+1022,CL0276,2026-01-07,3,Excellent care after the operation. The caregiver did not come and we had to stay home from work.
+1023,CL0276,2026-04-07,4,The caregiver is very caring and kind with my mother.
+1024,CL0276,2026-07-02,4,Excellent care after the operation.
+1025,CL0276,2026-08-07,3,The caregiver comes late almost every day because of traffic.
+1026,CL0277,2026-01-04,5,Excellent care after the operation.
+1027,CL0277,2026-03-01,4,"Good service, the attendant is helpful."
+1028,CL0277,2026-05-03,5,Excellent care after the operation.
+1029,CL0277,2026-06-07,4,The caregiver comes late almost every day because of traffic.
+1030,CL0277,2026-09-04,3,The caregiver comes late almost every day because of traffic.
+1031,CL0277,2026-12-02,5,The nurse is skilled and polite. We recommend this service.
+1032,CL0278,2026-05-01,5,Excellent care after the operation.
+1033,CL0278,2026-08-04,4,"Please make sure the nurse comes on time, she is often late."
+1034,CL0278,2026-09-04,4,The caregiver is very caring and kind with my mother. Too many changes of caregiver this month.
+1035,CL0278,2026-10-06,2,The caregiver comes late almost every day because of traffic. Too many changes of caregiver this month.
+1036,CL0279,2026-01-04,3,Excellent care after the operation. Too many changes of caregiver this month.
+1037,CL0279,2026-05-03,4,The attendant arrived one hour late again.
+1038,CL0279,2026-08-04,3,Service is okay.
+1039,CL0279,2026-09-01,4,The nurse is skilled and polite. We recommend this service. Too many changes of caregiver this month.
+1040,CL0279,2026-11-05,2,The attendant was absent without notice. The new attendant does not know my mother's routine.
+1041,CL0279,2026-12-03,3,"Please make sure the nurse comes on time, she is often late."
+1042,CL0280,2026-08-02,4,"Please make sure the nurse comes on time, she is often late."
+1043,CL0280,2026-09-03,3,"Excellent care after the operation. Please make sure the nurse comes on time, she is often late."
+1044,CL0281,2026-02-05,2,Nobody came on two days and no one informed us. Too many changes of caregiver this month.
+1045,CL0281,2026-04-02,2,The nurse is skilled and polite. We recommend this service. During Eid nobody came for three days. Too many changes of caregiver this month.
+1046,CL0282,2026-01-05,5,Excellent care after the operation.
+1047,CL0282,2026-03-02,5,The caregiver is very caring and kind with my mother.
+1048,CL0282,2026-06-01,3,The caregiver went home for Eid and no replacement came.
+1049,CL0282,2026-10-07,5,My father is happy with the nurse. Thank you.
+1050,CL0283,2026-01-03,5,Always on time and very professional.
+1051,CL0283,2026-02-03,5,Always on time and very professional.
+1052,CL0283,2026-03-04,3,Average experience this month.
+1053,CL0284,2026-03-04,4,The nurse is skilled and polite. We recommend this service.
+1054,CL0284,2026-07-07,4,"Good service, the attendant is helpful."
+1055,CL0284,2026-08-07,4,The nurse is skilled and polite. We recommend this service.
+1056,CL0285,2026-01-03,3,The nurse is skilled and polite. We recommend this service. The attendant arrived one hour late again.
+1057,CL0285,2026-05-03,4,Excellent care after the operation.
+1058,CL0286,2026-01-04,5,Always on time and very professional.
+1059,CL0288,2026-02-01,2,The caregiver did not come and we had to stay home from work. The new attendant does not know my mother's routine.
+1060,CL0288,2026-03-03,5,The nurse is skilled and polite. We recommend this service.
+1061,CL0288,2026-07-01,2,The caregiver is very caring and kind with my mother. The caregiver comes late almost every day because of traffic. The new attendant does not know my mother's routine.
+1062,CL0288,2026-08-03,4,Always on time and very professional.
+1063,CL0290,2026-07-01,3,Too many changes of caregiver this month.
+1064,CL0290,2026-09-01,4,The caregiver is very caring and kind with my mother.
+1065,CL0291,2026-02-05,5,The caregiver is very caring and kind with my mother.
+1066,CL0291,2026-07-05,5,The nurse is skilled and polite. We recommend this service.
+1067,CL0291,2026-08-07,4,Always on time and very professional.
+1068,CL0291,2026-10-04,3,Excellent care after the operation. Too many changes of caregiver this month.
+1069,CL0292,2026-01-07,4,The caregiver is very caring and kind with my mother.
+1070,CL0292,2026-02-07,3,The nurse is skilled and polite. We recommend this service.
+1071,CL0292,2026-07-07,5,Excellent care after the operation.
+1072,CL0292,2026-12-07,5,Always on time and very professional.
+1073,CL0293,2026-01-01,1,The attendant arrived one hour late again. The new attendant does not know my mother's routine.
+1074,CL0293,2026-02-05,2,Excellent care after the operation. The attendant was absent without notice. Too many changes of caregiver this month.
+1075,CL0293,2026-03-04,2,"Nobody came on two days and no one informed us. Please make sure the nurse comes on time, she is often late."
+1076,CL0293,2026-04-01,4,Nobody came on two days and no one informed us.
+1077,CL0293,2026-08-06,3,The caregiver is very caring and kind with my mother. Nobody came on two days and no one informed us. The attendant arrived one hour late again.
+1078,CL0294,2026-01-05,5,The nurse is skilled and polite. We recommend this service.
+1079,CL0294,2026-03-06,5,My father is happy with the nurse. Thank you.
+1080,CL0294,2026-06-02,4,The attendant arrived one hour late again.
+1081,CL0294,2026-09-01,2,The caregiver comes late almost every day because of traffic. The new attendant does not know my mother's routine.
+1082,CL0294,2026-11-01,5,"Good service, the attendant is helpful."
+1083,CL0295,2026-01-07,3,Too many changes of caregiver this month.
+1084,CL0295,2026-04-07,5,"Good service, the attendant is helpful."
+1085,CL0295,2026-07-02,4,Excellent care after the operation.
+1086,CL0295,2026-09-02,2,Too many changes of caregiver this month. The invoice had wrong hours.
+1087,CL0295,2026-10-06,5,Always on time and very professional.
+1088,CL0295,2026-11-03,3,Service is okay.
+1089,CL0296,2026-01-07,4,Excellent care after the operation.
+1090,CL0296,2026-06-05,4,The nurse is skilled and polite. We recommend this service.
+1091,CL0296,2026-10-02,4,My father is happy with the nurse. Thank you. The attendant arrived one hour late again.
+1092,CL0296,2026-12-06,4,The new attendant does not know my mother's routine.
+1093,CL0297,2026-01-05,5,Excellent care after the operation.
+1094,CL0297,2026-03-05,3,The nurse is skilled and polite. We recommend this service. Too many changes of caregiver this month.
+1095,CL0297,2026-06-03,3,Service is okay.
+1096,CL0297,2026-09-07,5,Always on time and very professional.
+1097,CL0297,2026-11-03,5,The caregiver is very caring and kind with my mother.
+1098,CL0298,2026-04-04,3,The new attendant does not know my mother's routine.
+1099,CL0298,2026-05-07,5,Excellent care after the operation.
+1100,CL0298,2026-08-04,4,Excellent care after the operation. The caregiver comes late almost every day because of traffic.
+1101,CL0298,2026-12-05,5,Excellent care after the operation.
+1102,CL0299,2026-03-01,2,Always on time and very professional. The caregiver comes late almost every day because of traffic. Too many changes of caregiver this month.
+1103,CL0299,2026-04-01,2,My father is happy with the nurse. Thank you. Too many changes of caregiver this month. The invoice had wrong hours.
+1104,CL0299,2026-05-07,4,The caregiver comes late almost every day because of traffic.
+1105,CL0299,2026-06-01,4,Always on time and very professional.
+1106,CL0299,2026-07-01,2,My father is happy with the nurse. Thank you. The caregiver comes late almost every day because of traffic. Too many changes of caregiver this month.
+1107,CL0299,2026-08-02,4,The nurse is skilled and polite. We recommend this service. Too many changes of caregiver this month.
+1108,CL0299,2026-12-05,3,The caregiver did not come and we had to stay home from work.
+1109,CL0300,2026-01-04,4,Excellent care after the operation.
+1110,CL0300,2026-02-01,5,The caregiver is very caring and kind with my mother.
+1111,CL0301,2026-01-02,5,The nurse is skilled and polite. We recommend this service.
+1112,CL0301,2026-02-05,5,Excellent care after the operation.
+1113,CL0303,2026-02-06,4,Always on time and very professional. Too many changes of caregiver this month.
+1114,CL0303,2026-05-05,4,Always on time and very professional.
+1115,CL0303,2026-11-01,5,The nurse is skilled and polite. We recommend this service.
+1116,CL0304,2026-01-07,3,No comments.
+1117,CL0304,2026-09-02,5,"Good service, the attendant is helpful."
+1118,CL0304,2026-12-04,3,Average experience this month.
+1119,CL0305,2026-01-01,5,My father is happy with the nurse. Thank you.
+1120,CL0306,2026-01-02,2,The attendant was absent without notice. The caregiver comes late almost every day because of traffic.
+1121,CL0306,2026-02-03,4,The caregiver is very caring and kind with my mother. Too many changes of caregiver this month.
+1122,CL0306,2026-03-05,2,The attendant arrived one hour late again. The new attendant does not know my mother's routine.
+1123,CL0306,2026-07-05,1,"Please make sure the nurse comes on time, she is often late. Too many changes of caregiver this month."
+1124,CL0306,2026-10-01,1,The caregiver comes late almost every day because of traffic. Too many changes of caregiver this month.
+1125,CL0306,2026-11-03,3,The attendant arrived one hour late again.
+1126,CL0306,2026-12-04,3,"Good service, the attendant is helpful. Too many changes of caregiver this month."
+1127,CL0309,2026-02-03,3,The new attendant does not know my mother's routine.
+1128,CL0309,2026-09-05,5,Always on time and very professional.
+1129,CL0309,2026-10-01,3,Too many changes of caregiver this month.
+1130,CL0309,2026-12-07,5,"Good service, the attendant is helpful."
+1131,CL0310,2026-01-05,5,My father is happy with the nurse. Thank you.
+1132,CL0310,2026-04-05,3,Always on time and very professional. The caregiver went home for Eid and no replacement came.
+1133,CL0310,2026-07-07,4,The caregiver is very caring and kind with my mother.
+1134,CL0311,2026-04-07,3,"During Eid nobody came for three days. Please make sure the nurse comes on time, she is often late."
+1135,CL0312,2026-05-07,3,Service is okay.
+1136,CL0312,2026-09-05,3,Service is okay.
+1137,CL0312,2026-10-05,5,The nurse is skilled and polite. We recommend this service.
+1138,CL0313,2026-01-03,5,My father is happy with the nurse. Thank you.
+1139,CL0313,2026-02-03,3,Average experience this month.
+1140,CL0313,2026-03-06,4,"Good service, the attendant is helpful."
+1141,CL0313,2026-06-06,5,Excellent care after the operation.
+1142,CL0313,2026-07-07,3,Average experience this month.
+1143,CL0313,2026-09-06,3,The nurse is skilled and polite. We recommend this service. The attendant arrived one hour late again.
+1144,CL0313,2026-10-04,3,"Good service, the attendant is helpful. Billing is confusing and the amount was wrong."
+1145,CL0313,2026-11-04,5,My father is happy with the nurse. Thank you.
+1146,CL0314,2026-07-06,3,"The caregiver is very caring and kind with my mother. Please make sure the nurse comes on time, she is often late."
+1147,CL0314,2026-08-07,2,"Please make sure the nurse comes on time, she is often late. Too many changes of caregiver this month."
+1148,CL0314,2026-10-02,4,The nurse is skilled and polite. We recommend this service.
+1149,CL0314,2026-11-03,4,The nurse is skilled and polite. We recommend this service.
+1150,CL0315,2026-02-03,5,The caregiver is very caring and kind with my mother.
+1151,CL0315,2026-03-03,4,Excellent care after the operation.
+1152,CL0315,2026-05-07,5,The caregiver is very caring and kind with my mother.
+1153,CL0315,2026-06-03,5,Excellent care after the operation.
+1154,CL0315,2026-07-03,4,The new attendant does not know my mother's routine.
+1155,CL0315,2026-09-04,5,Always on time and very professional.
+1156,CL0315,2026-11-04,3,Average experience this month.
+1157,CL0316,2026-01-07,4,Excellent care after the operation. The attendant was absent without notice.
+1158,CL0316,2026-03-02,2,"Please make sure the nurse comes on time, she is often late. The new attendant does not know my mother's routine."
+1159,CL0316,2026-08-06,4,The caregiver comes late almost every day because of traffic.
+1160,CL0316,2026-10-07,3,"Please make sure the nurse comes on time, she is often late."
+1161,CL0316,2026-11-05,2,The attendant was absent without notice. The attendant arrived one hour late again. Too many changes of caregiver this month.
+1162,CL0316,2026-12-05,3,"Please make sure the nurse comes on time, she is often late."
+1163,CL0317,2026-03-01,4,My father is happy with the nurse. Thank you.
+1164,CL0318,2026-02-05,3,The caregiver comes late almost every day because of traffic.
+1165,CL0318,2026-04-05,3,The caregiver is very caring and kind with my mother. Too many changes of caregiver this month.
+1166,CL0318,2026-05-03,3,Average experience this month.
+1167,CL0318,2026-08-02,4,Excellent care after the operation.
+1168,CL0318,2026-11-05,5,The nurse is skilled and polite. We recommend this service.
+1169,CL0318,2026-12-04,5,Excellent care after the operation.
+1170,CL0319,2026-01-06,4,"Good service, the attendant is helpful."
+1171,CL0319,2026-04-03,5,Always on time and very professional.
+1172,CL0319,2026-06-07,5,Always on time and very professional.
+1173,CL0319,2026-07-06,5,My father is happy with the nurse. Thank you.
+1174,CL0319,2026-08-07,5,"Good service, the attendant is helpful."
+1175,CL0319,2026-11-01,5,My father is happy with the nurse. Thank you.
+1176,CL0320,2026-02-06,4,Always on time and very professional. The new attendant does not know my mother's routine.
+1177,CL0320,2026-03-06,2,The caregiver comes late almost every day because of traffic. The new attendant does not know my mother's routine.
+1178,CL0320,2026-04-07,4,My father is happy with the nurse. Thank you. The caregiver went home for Eid and no replacement came.
+1179,CL0320,2026-06-02,3,The caregiver went home for Eid and no replacement came.
+1180,CL0320,2026-11-07,4,The caregiver is very caring and kind with my mother.
+1181,CL0321,2026-01-03,4,Always on time and very professional.
+1182,CL0321,2026-03-07,4,My father is happy with the nurse. Thank you. Billing is confusing and the amount was wrong.
+1183,CL0321,2026-05-05,3,Average experience this month.
+1184,CL0321,2026-06-04,2,"The caregiver went home for Eid and no replacement came. Please make sure the nurse comes on time, she is often late."
+1185,CL0321,2026-08-01,4,The new attendant does not know my mother's routine.
+1186,CL0321,2026-09-02,4,The nurse is skilled and polite. We recommend this service.
+1187,CL0322,2026-01-05,4,Excellent care after the operation.
+1188,CL0322,2026-03-04,5,The caregiver is very caring and kind with my mother.
+1189,CL0322,2026-06-01,4,The new attendant does not know my mother's routine.
+1190,CL0322,2026-09-04,4,The caregiver is very caring and kind with my mother.
+1191,CL0322,2026-10-05,3,Billing is confusing and the amount was wrong.
+1192,CL0322,2026-11-01,5,My father is happy with the nurse. Thank you.
+1193,CL0323,2026-01-01,5,"Good service, the attendant is helpful."
+1194,CL0323,2026-02-01,4,Too many changes of caregiver this month.
+1195,CL0323,2026-04-04,5,My father is happy with the nurse. Thank you.
+1196,CL0323,2026-07-05,3,Average experience this month.
+1197,CL0323,2026-10-05,3,The caregiver comes late almost every day because of traffic.
+1198,CL0323,2026-12-06,4,Too many changes of caregiver this month.
+1199,CL0324,2026-03-06,4,The nurse is skilled and polite. We recommend this service.
+1200,CL0324,2026-04-04,3,The caregiver is very caring and kind with my mother. The attendant was absent without notice.
+1201,CL0324,2026-08-03,5,Excellent care after the operation.
+1202,CL0324,2026-09-02,1,The attendant arrived one hour late again. Too many changes of caregiver this month.
+1203,CL0324,2026-12-06,5,Always on time and very professional.
+1204,CL0325,2026-09-06,4,Too many changes of caregiver this month.
+1205,CL0325,2026-10-02,3,The caregiver comes late almost every day because of traffic.
+1206,CL0326,2026-03-06,3,The new attendant does not know my mother's routine.
+1207,CL0326,2026-04-04,3,Average experience this month.
+1208,CL0326,2026-06-03,3,My father is happy with the nurse. Thank you. The caregiver went home for Eid and no replacement came. The new attendant does not know my mother's routine.
+1209,CL0326,2026-07-05,3,Too many changes of caregiver this month.
+1210,CL0326,2026-08-04,3,"Please make sure the nurse comes on time, she is often late."
+1211,CL0326,2026-09-04,5,The caregiver is very caring and kind with my mother.
+1212,CL0327,2026-05-05,3,Excellent care after the operation.
+1213,CL0327,2026-06-07,3,Excellent care after the operation. Too many changes of caregiver this month.
+1214,CL0327,2026-08-04,2,Nobody came on two days and no one informed us. The new attendant does not know my mother's routine.
+1215,CL0327,2026-10-02,5,The nurse is skilled and polite. We recommend this service.
+1216,CL0328,2026-03-04,5,"Good service, the attendant is helpful."
+1217,CL0328,2026-04-01,4,During Eid nobody came for three days.
+1218,CL0328,2026-05-03,4,The nurse is skilled and polite. We recommend this service. Billing is confusing and the amount was wrong.
+1219,CL0328,2026-07-05,3,No comments.
+1220,CL0328,2026-08-03,3,The new attendant does not know my mother's routine.
+1221,CL0329,2026-05-07,5,"Good service, the attendant is helpful."
+1222,CL0329,2026-06-06,3,No comments.
+1223,CL0329,2026-09-01,5,The nurse is skilled and polite. We recommend this service.
+1224,CL0329,2026-10-06,4,The caregiver is very caring and kind with my mother.
+1225,CL0330,2026-01-07,3,Too many changes of caregiver this month.
+1226,CL0330,2026-06-05,4,"Good service, the attendant is helpful."
+1227,CL0330,2026-07-05,3,The nurse is skilled and polite. We recommend this service. The caregiver comes late almost every day because of traffic.
+1228,CL0331,2026-01-04,4,The caregiver is very caring and kind with my mother. The caregiver comes late almost every day because of traffic.
+1229,CL0331,2026-02-05,4,The nurse is skilled and polite. We recommend this service.
+1230,CL0331,2026-05-01,3,Too many changes of caregiver this month.
+1231,CL0332,2026-03-03,4,My father is happy with the nurse. Thank you. The new attendant does not know my mother's routine.
+1232,CL0332,2026-05-07,4,The nurse is skilled and polite. We recommend this service.
+1233,CL0332,2026-09-06,3,The new attendant does not know my mother's routine. The invoice had wrong hours.
+1234,CL0333,2026-03-01,3,No comments.
+1235,CL0334,2026-03-03,2,The caregiver comes late almost every day because of traffic. Too many changes of caregiver this month.
+1236,CL0334,2026-09-01,5,My father is happy with the nurse. Thank you.
+1237,CL0335,2026-02-02,4,The new attendant does not know my mother's routine.
+1238,CL0335,2026-03-04,5,Always on time and very professional.
+1239,CL0335,2026-08-06,4,Always on time and very professional.
+1240,CL0336,2026-03-03,5,The nurse is skilled and polite. We recommend this service.
+1241,CL0336,2026-04-01,5,My father is happy with the nurse. Thank you.
+1242,CL0336,2026-07-03,4,My father is happy with the nurse. Thank you.
+1243,CL0336,2026-09-04,4,My father is happy with the nurse. Thank you. The invoice had wrong hours.
+1244,CL0336,2026-10-04,2,The caregiver comes late almost every day because of traffic.
+1245,CL0337,2026-01-03,4,My father is happy with the nurse. Thank you.
+1246,CL0338,2026-01-03,3,The new attendant does not know my mother's routine.
+1247,CL0338,2026-02-01,5,The caregiver is very caring and kind with my mother.
+1248,CL0338,2026-06-06,3,Too many changes of caregiver this month.
+1249,CL0338,2026-09-03,4,Excellent care after the operation.
+1250,CL0338,2026-12-07,1,Always on time and very professional. Nobody came on two days and no one informed us. The caregiver comes late almost every day because of traffic.
+1251,CL0339,2026-03-07,3,Too many changes of caregiver this month.
+1252,CL0339,2026-04-04,4,During Eid nobody came for three days.
+1253,CL0339,2026-06-05,3,Too many changes of caregiver this month.
+1254,CL0339,2026-07-05,5,The nurse is skilled and polite. We recommend this service.
+1255,CL0339,2026-09-03,3,Service is okay.
+1256,CL0339,2026-12-07,5,Excellent care after the operation.
+1257,CL0340,2026-03-01,5,The nurse is skilled and polite. We recommend this service.
+1258,CL0340,2026-04-06,2,The caregiver went home for Eid and no replacement came. The new attendant does not know my mother's routine.
+1259,CL0340,2026-05-01,4,The caregiver is very caring and kind with my mother.
+1260,CL0340,2026-06-02,4,The caregiver went home for Eid and no replacement came.
+1261,CL0340,2026-11-04,5,My father is happy with the nurse. Thank you.
+1262,CL0341,2026-01-06,2,"Please make sure the nurse comes on time, she is often late. The new attendant does not know my mother's routine."
+1263,CL0341,2026-03-06,5,"Good service, the attendant is helpful."
+1264,CL0341,2026-05-03,3,The caregiver comes late almost every day because of traffic.
+1265,CL0341,2026-07-03,5,My father is happy with the nurse. Thank you.
+1266,CL0342,2026-04-01,5,Always on time and very professional.
+1267,CL0342,2026-05-01,3,Always on time and very professional. Too many changes of caregiver this month.
+1268,CL0342,2026-06-05,3,No comments.
+1269,CL0343,2026-02-06,3,Service is okay.
+1270,CL0343,2026-03-01,5,The caregiver is very caring and kind with my mother.
+1271,CL0344,2026-03-07,5,"Good service, the attendant is helpful."
+1272,CL0344,2026-06-03,4,The invoice had wrong hours.
+1273,CL0344,2026-09-01,4,My father is happy with the nurse. Thank you.
+1274,CL0344,2026-10-05,5,The nurse is skilled and polite. We recommend this service.
+1275,CL0344,2026-11-02,5,Always on time and very professional.
+1276,CL0345,2026-03-01,5,"Good service, the attendant is helpful."
+1277,CL0346,2026-02-03,5,Always on time and very professional.
+1278,CL0347,2026-06-05,4,The caregiver went home for Eid and no replacement came.
+1279,CL0347,2026-08-06,3,The caregiver is very caring and kind with my mother. The attendant arrived one hour late again. The new attendant does not know my mother's routine.
+1280,CL0348,2026-01-02,3,"Always on time and very professional. Please make sure the nurse comes on time, she is often late. The new attendant does not know my mother's routine."
+1281,CL0348,2026-02-07,4,The caregiver comes late almost every day because of traffic.
+1282,CL0348,2026-03-07,4,Always on time and very professional.
+1283,CL0348,2026-04-01,3,"Good service, the attendant is helpful. The caregiver did not come and we had to stay home from work."
+1284,CL0348,2026-06-04,2,The caregiver comes late almost every day because of traffic.
+1285,CL0348,2026-07-03,4,My father is happy with the nurse. Thank you. The caregiver comes late almost every day because of traffic.
+1286,CL0348,2026-10-05,4,The new attendant does not know my mother's routine.
+1287,CL0348,2026-12-01,5,My father is happy with the nurse. Thank you.
+1288,CL0349,2026-02-04,5,Excellent care after the operation.
+1289,CL0350,2026-01-02,4,The nurse is skilled and polite. We recommend this service.
+1290,CL0350,2026-07-07,4,Excellent care after the operation.
+1291,CL0350,2026-09-03,3,Average experience this month.
+1292,CL0350,2026-10-03,3,No comments.
+1293,CL0351,2026-02-03,5,The nurse is skilled and polite. We recommend this service.
+1294,CL0351,2026-04-01,3,Service is okay.
+1295,CL0351,2026-05-07,4,"Good service, the attendant is helpful."
+1296,CL0351,2026-07-07,2,Excellent care after the operation. The caregiver comes late almost every day because of traffic. The new attendant does not know my mother's routine.
+1297,CL0351,2026-11-03,5,The nurse is skilled and polite. We recommend this service.
+1298,CL0352,2026-07-01,3,Average experience this month.
+1299,CL0352,2026-12-04,3,Service is okay.
+1300,CL0353,2026-01-02,3,The caregiver did not come and we had to stay home from work.
+1301,CL0353,2026-02-06,5,The caregiver is very caring and kind with my mother.
+1302,CL0353,2026-03-04,3,Too many changes of caregiver this month.
+1303,CL0353,2026-06-05,4,The caregiver went home for Eid and no replacement came.
+1304,CL0353,2026-07-06,5,The nurse is skilled and polite. We recommend this service.
+1305,CL0353,2026-08-01,4,The caregiver is very caring and kind with my mother.
+1306,CL0353,2026-11-03,4,The nurse is skilled and polite. We recommend this service.
+1307,CL0354,2026-05-03,3,The caregiver comes late almost every day because of traffic. Too many changes of caregiver this month.
+1308,CL0354,2026-06-06,3,During Eid nobody came for three days.
+1309,CL0354,2026-09-07,5,The caregiver is very caring and kind with my mother.
+1310,CL0354,2026-12-02,3,Service is okay.
+1311,CL0355,2026-01-02,4,My father is happy with the nurse. Thank you.
+1312,CL0355,2026-03-05,5,The caregiver is very caring and kind with my mother.
+1313,CL0355,2026-04-04,3,The caregiver went home for Eid and no replacement came.
+1314,CL0355,2026-06-02,4,During Eid nobody came for three days.
+1315,CL0355,2026-07-02,4,"Please make sure the nurse comes on time, she is often late."
+1316,CL0355,2026-11-02,4,The attendant was absent without notice.
+1317,CL0356,2026-02-07,2,"Please make sure the nurse comes on time, she is often late. Too many changes of caregiver this month."
+1318,CL0356,2026-03-06,4,Excellent care after the operation.
+1319,CL0356,2026-08-04,4,The caregiver comes late almost every day because of traffic.
+1320,CL0357,2026-01-05,3,Always on time and very professional. Billing is confusing and the amount was wrong.
+1321,CL0357,2026-05-03,3,Too many changes of caregiver this month.
+1322,CL0357,2026-06-02,4,During Eid nobody came for three days.
+1323,CL0357,2026-11-03,1,The caregiver comes late almost every day because of traffic. The new attendant does not know my mother's routine.
+1324,CL0359,2026-06-03,4,Always on time and very professional.
+1325,CL0359,2026-07-07,3,Service is okay.
+1326,CL0359,2026-08-06,4,Excellent care after the operation.
+1327,CL0359,2026-09-06,5,"Good service, the attendant is helpful."
+1328,CL0359,2026-10-06,5,The nurse is skilled and polite. We recommend this service.
+1329,CL0359,2026-11-07,5,My father is happy with the nurse. Thank you.
+1330,CL0360,2026-02-01,4,Excellent care after the operation.
+1331,CL0360,2026-03-05,5,Always on time and very professional.
+1332,CL0360,2026-05-06,5,"Good service, the attendant is helpful."
+1333,CL0360,2026-08-05,4,The nurse is skilled and polite. We recommend this service.
+1334,CL0360,2026-10-07,3,The caregiver is very caring and kind with my mother.
+1335,CL0361,2026-07-04,2,"Please make sure the nurse comes on time, she is often late. The invoice had wrong hours."
+1336,CL0361,2026-11-01,4,Always on time and very professional. Too many changes of caregiver this month.
+1337,CL0362,2026-03-07,3,Always on time and very professional. Too many changes of caregiver this month.
+1338,CL0362,2026-04-06,2,The caregiver did not come and we had to stay home from work.
+1339,CL0362,2026-06-07,4,The new attendant does not know my mother's routine.
+1340,CL0362,2026-07-03,2,My father is happy with the nurse. Thank you. The attendant arrived one hour late again. Too many changes of caregiver this month.
+1341,CL0362,2026-12-04,3,Service is okay.
+1342,CL0363,2026-01-05,5,Excellent care after the operation.
+1343,CL0363,2026-02-01,4,The nurse is skilled and polite. We recommend this service.
+1344,CL0363,2026-05-04,4,The caregiver is very caring and kind with my mother.
+1345,CL0363,2026-09-05,5,The nurse is skilled and polite. We recommend this service.
+1346,CL0363,2026-11-03,4,The caregiver is very caring and kind with my mother.
+1347,CL0364,2026-02-07,4,Nobody came on two days and no one informed us.
+1348,CL0364,2026-05-03,5,The nurse is skilled and polite. We recommend this service.
+1349,CL0364,2026-07-05,3,Service is okay.
+1350,CL0364,2026-09-05,4,Always on time and very professional.
+1351,CL0365,2026-03-03,3,Excellent care after the operation. The caregiver comes late almost every day because of traffic.
+1352,CL0365,2026-09-05,5,The caregiver is very caring and kind with my mother.
+1353,CL0365,2026-11-02,3,No comments.
+1354,CL0365,2026-12-02,5,"Good service, the attendant is helpful."
+1355,CL0366,2026-01-01,5,Excellent care after the operation.
+1356,CL0366,2026-04-07,2,"During Eid nobody came for three days. Please make sure the nurse comes on time, she is often late."
+1357,CL0366,2026-05-06,5,The caregiver is very caring and kind with my mother.
+1358,CL0366,2026-08-04,5,The caregiver is very caring and kind with my mother.
+1359,CL0366,2026-12-07,4,My father is happy with the nurse. Thank you.
+1360,CL0367,2026-01-07,5,Always on time and very professional.
+1361,CL0367,2026-04-03,3,Service is okay.
+1362,CL0367,2026-05-02,2,Nobody came on two days and no one informed us. The new attendant does not know my mother's routine.
+1363,CL0367,2026-07-05,5,"Good service, the attendant is helpful."
+1364,CL0368,2026-01-01,5,Always on time and very professional.
+1365,CL0368,2026-02-05,3,The caregiver comes late almost every day because of traffic.
+1366,CL0368,2026-05-01,4,The new attendant does not know my mother's routine.
+1367,CL0368,2026-10-06,5,My father is happy with the nurse. Thank you.
+1368,CL0368,2026-11-05,4,Too many changes of caregiver this month.
+1369,CL0369,2026-11-01,2,Excellent care after the operation. The caregiver comes late almost every day because of traffic. Too many changes of caregiver this month.
+1370,CL0369,2026-12-05,5,"Good service, the attendant is helpful."
+1371,CL0370,2026-01-04,3,The attendant arrived one hour late again.
+1372,CL0370,2026-04-05,3,Service is okay.
+1373,CL0370,2026-07-04,5,Excellent care after the operation.
+1374,CL0370,2026-08-07,4,"Good service, the attendant is helpful."
+1375,CL0370,2026-11-05,4,Excellent care after the operation. The attendant arrived one hour late again.
+1376,CL0371,2026-02-07,2,The caregiver comes late almost every day because of traffic. Too many changes of caregiver this month.
+1377,CL0371,2026-05-02,3,Too many changes of caregiver this month.
+1378,CL0371,2026-07-01,2,Always on time and very professional. The caregiver comes late almost every day because of traffic. Too many changes of caregiver this month.
+1379,CL0371,2026-09-06,5,My father is happy with the nurse. Thank you.
+1380,CL0371,2026-10-03,3,The new attendant does not know my mother's routine.
+1381,CL0372,2026-01-05,3,Too many changes of caregiver this month.
+1382,CL0372,2026-02-02,4,My father is happy with the nurse. Thank you.
+1383,CL0372,2026-04-01,3,Excellent care after the operation. Nobody came on two days and no one informed us.
+1384,CL0372,2026-08-03,5,"Good service, the attendant is helpful."
+1385,CL0372,2026-09-01,3,The nurse is skilled and polite. We recommend this service. The new attendant does not know my mother's routine.
+1386,CL0373,2026-04-02,4,The caregiver is very caring and kind with my mother.
+1387,CL0373,2026-05-06,4,The nurse is skilled and polite. We recommend this service.
+1388,CL0373,2026-09-03,5,The caregiver is very caring and kind with my mother.
+1389,CL0373,2026-10-05,3,Average experience this month.
+1390,CL0374,2026-05-01,5,The caregiver is very caring and kind with my mother.
+1391,CL0374,2026-07-06,4,The nurse is skilled and polite. We recommend this service.
+1392,CL0374,2026-08-02,4,The nurse is skilled and polite. We recommend this service.
+1393,CL0375,2026-04-07,2,The caregiver went home for Eid and no replacement came. The new attendant does not know my mother's routine.
+1394,CL0375,2026-09-03,5,The caregiver is very caring and kind with my mother.
+1395,CL0375,2026-11-07,4,The nurse is skilled and polite. We recommend this service. The attendant arrived one hour late again.
+1396,CL0375,2026-12-03,4,"Good service, the attendant is helpful."
+1397,CL0376,2026-02-06,5,"Good service, the attendant is helpful."
+1398,CL0376,2026-04-07,5,Excellent care after the operation.
+1399,CL0376,2026-06-01,4,The caregiver went home for Eid and no replacement came.
+1400,CL0376,2026-10-02,5,My father is happy with the nurse. Thank you.
+1401,CL0376,2026-12-05,3,No comments.
+1402,CL0377,2026-01-07,1,The attendant arrived one hour late again. The new attendant does not know my mother's routine.
+1403,CL0377,2026-06-07,2,The caregiver went home for Eid and no replacement came. The attendant arrived one hour late again.
+1404,CL0377,2026-09-07,1,The attendant arrived one hour late again. The new attendant does not know my mother's routine.
+1405,CL0377,2026-11-06,2,The caregiver comes late almost every day because of traffic. Too many changes of caregiver this month.
+1406,CL0378,2026-01-07,4,The new attendant does not know my mother's routine.
+1407,CL0378,2026-06-06,2,Nobody came on two days and no one informed us. Too many changes of caregiver this month.
+1408,CL0378,2026-07-07,4,Excellent care after the operation.
+1409,CL0378,2026-08-02,3,The nurse is skilled and polite. We recommend this service. The caregiver did not come and we had to stay home from work.
+1410,CL0378,2026-10-06,3,The new attendant does not know my mother's routine.
+1411,CL0378,2026-12-02,5,The nurse is skilled and polite. We recommend this service.
+1412,CL0379,2026-02-05,5,Always on time and very professional.
+1413,CL0379,2026-04-01,4,Nobody came on two days and no one informed us.
+1414,CL0379,2026-05-05,5,Always on time and very professional.
+1415,CL0379,2026-09-07,5,My father is happy with the nurse. Thank you.
+1416,CL0379,2026-12-04,2,Too many changes of caregiver this month.
+1417,CL0380,2026-02-06,4,Too many changes of caregiver this month.
+1418,CL0380,2026-05-01,4,Excellent care after the operation.
+1419,CL0380,2026-08-02,5,The caregiver is very caring and kind with my mother.
+1420,CL0380,2026-10-04,1,The caregiver is very caring and kind with my mother. The caregiver did not come and we had to stay home from work. Too many changes of caregiver this month.
+1421,CL0380,2026-11-06,3,The caregiver did not come and we had to stay home from work.
+1422,CL0381,2026-09-06,5,The nurse is skilled and polite. We recommend this service.
+1423,CL0381,2026-12-02,3,No comments.
+1424,CL0382,2026-03-01,5,My father is happy with the nurse. Thank you.
+1425,CL0383,2026-01-03,5,Excellent care after the operation.
+1426,CL0383,2026-03-05,3,Service is okay.
+1427,CL0383,2026-04-03,3,The nurse is skilled and polite. We recommend this service. The attendant arrived one hour late again. The new attendant does not know my mother's routine.
+1428,CL0383,2026-05-02,4,The caregiver is very caring and kind with my mother. Too many changes of caregiver this month.
+1429,CL0383,2026-06-02,5,The caregiver is very caring and kind with my mother.
+1430,CL0383,2026-07-05,3,"Please make sure the nurse comes on time, she is often late. Too many changes of caregiver this month."
+1431,CL0383,2026-08-05,4,Too many changes of caregiver this month.
+1432,CL0383,2026-09-02,2,The attendant arrived one hour late again. Too many changes of caregiver this month.
+1433,CL0384,2026-02-06,5,The caregiver is very caring and kind with my mother.
+1434,CL0384,2026-03-05,4,My father is happy with the nurse. Thank you.
+1435,CL0384,2026-05-03,5,The nurse is skilled and polite. We recommend this service.
+1436,CL0384,2026-08-07,5,The nurse is skilled and polite. We recommend this service.
+1437,CL0385,2026-05-03,5,"Please make sure the nurse comes on time, she is often late."
+1438,CL0385,2026-06-03,5,Always on time and very professional.
+1439,CL0385,2026-08-07,5,Always on time and very professional.
+1440,CL0385,2026-12-05,5,"Good service, the attendant is helpful."
+1441,CL0386,2026-02-01,2,My father is happy with the nurse. Thank you. The new attendant does not know my mother's routine. Billing is confusing and the amount was wrong.
+1442,CL0386,2026-04-06,4,Billing is confusing and the amount was wrong.
+1443,CL0386,2026-08-05,4,Too many changes of caregiver this month.
+1444,CL0387,2026-01-06,5,Excellent care after the operation.
+1445,CL0387,2026-03-04,5,My father is happy with the nurse. Thank you.
+1446,CL0387,2026-08-06,5,The nurse is skilled and polite. We recommend this service.
+1447,CL0387,2026-12-07,4,"Good service, the attendant is helpful. Too many changes of caregiver this month."
+1448,CL0388,2026-03-07,4,The new attendant does not know my mother's routine.
+1449,CL0388,2026-09-02,2,Billing is confusing and the amount was wrong.
+1450,CL0388,2026-12-05,5,Always on time and very professional.
+1451,CL0389,2026-04-04,3,"Please make sure the nurse comes on time, she is often late."
+1452,CL0389,2026-05-01,4,The caregiver is very caring and kind with my mother.
+1453,CL0389,2026-06-02,3,"My father is happy with the nurse. Thank you. Please make sure the nurse comes on time, she is often late."
+1454,CL0389,2026-09-06,4,The new attendant does not know my mother's routine.
+1455,CL0389,2026-12-01,5,Always on time and very professional.
+1456,CL0390,2026-01-05,2,The attendant arrived one hour late again.
+1457,CL0390,2026-03-01,2,The attendant arrived one hour late again. Too many changes of caregiver this month.
+1458,CL0390,2026-07-04,3,The caregiver comes late almost every day because of traffic.
+1459,CL0390,2026-09-05,3,Average experience this month.
+1460,CL0391,2026-03-04,4,The nurse is skilled and polite. We recommend this service.
+1461,CL0391,2026-04-04,3,"Please make sure the nurse comes on time, she is often late."
+1462,CL0391,2026-06-05,3,The caregiver went home for Eid and no replacement came.
+1463,CL0391,2026-07-05,4,"Please make sure the nurse comes on time, she is often late."
+1464,CL0391,2026-09-01,5,The caregiver is very caring and kind with my mother.
+1465,CL0392,2026-04-03,5,Excellent care after the operation.
+1466,CL0392,2026-05-05,5,"Good service, the attendant is helpful."
+1467,CL0392,2026-07-01,4,"Good service, the attendant is helpful."
+1468,CL0393,2026-06-04,3,Nobody came on two days and no one informed us.
+1469,CL0393,2026-10-02,4,The caregiver is very caring and kind with my mother.
+1470,CL0393,2026-12-07,3,The nurse is skilled and polite. We recommend this service. The attendant arrived one hour late again.
+1471,CL0394,2026-01-05,5,Always on time and very professional.
+1472,CL0394,2026-05-03,3,Average experience this month.
+1473,CL0394,2026-09-03,5,Excellent care after the operation.
+1474,CL0394,2026-12-02,5,Excellent care after the operation.
+1475,CL0395,2026-04-02,4,The caregiver is very caring and kind with my mother.
+1476,CL0395,2026-06-05,4,During Eid nobody came for three days.
+1477,CL0395,2026-10-04,5,My father is happy with the nurse. Thank you.
+1478,CL0395,2026-11-04,5,My father is happy with the nurse. Thank you.
+1479,CL0396,2026-06-05,1,During Eid nobody came for three days. The caregiver comes late almost every day because of traffic. The new attendant does not know my mother's routine.
+1480,CL0396,2026-08-04,2,The caregiver comes late almost every day because of traffic. The new attendant does not know my mother's routine.
+1481,CL0396,2026-11-01,5,The caregiver is very caring and kind with my mother.
+1482,CL0396,2026-12-05,2,The caregiver comes late almost every day because of traffic. Too many changes of caregiver this month.
+1483,CL0397,2026-03-06,5,The nurse is skilled and polite. We recommend this service.
+1484,CL0397,2026-07-01,3,The new attendant does not know my mother's routine.
+1485,CL0397,2026-09-03,4,The caregiver did not come and we had to stay home from work.
+1486,CL0398,2026-03-05,3,The attendant arrived one hour late again.
+1487,CL0398,2026-05-02,5,The caregiver is very caring and kind with my mother.
+1488,CL0398,2026-10-02,3,Average experience this month.
+1489,CL0398,2026-12-02,2,Too many changes of caregiver this month. The invoice had wrong hours.
+1490,CL0399,2026-03-05,5,The nurse is skilled and polite. We recommend this service.
+1491,CL0399,2026-04-02,4,The new attendant does not know my mother's routine.
+1492,CL0399,2026-05-01,5,Always on time and very professional.
+1493,CL0399,2026-06-03,5,Excellent care after the operation.
+1494,CL0399,2026-08-05,4,The caregiver is very caring and kind with my mother. Billing is confusing and the amount was wrong.
+1495,CL0399,2026-10-03,3,No comments.
+1496,CL0400,2026-02-07,3,No comments.
+1497,CL0400,2026-09-05,4,"Good service, the attendant is helpful. The new attendant does not know my mother's routine."
+1498,CL0400,2026-12-03,4,The new attendant does not know my mother's routine.
+1499,CL0401,2026-03-01,3,No comments.
+1500,CL0401,2026-05-05,5,The nurse is skilled and polite. We recommend this service.
+1501,CL0401,2026-10-03,5,Always on time and very professional.
+1502,CL0402,2026-03-03,4,The caregiver is very caring and kind with my mother.
+1503,CL0402,2026-04-05,4,"Good service, the attendant is helpful."
+1504,CL0402,2026-05-05,3,No comments.
+1505,CL0402,2026-07-01,3,No comments.
+1506,CL0402,2026-09-02,3,The new attendant does not know my mother's routine.
+1507,CL0402,2026-10-05,4,"Good service, the attendant is helpful."
+1508,CL0402,2026-11-06,4,The nurse is skilled and polite. We recommend this service.
+1509,CL0403,2026-02-01,3,The caregiver is very caring and kind with my mother.
+1510,CL0403,2026-07-02,3,Always on time and very professional.
+1511,CL0404,2026-03-02,3,"Please make sure the nurse comes on time, she is often late."
+1512,CL0404,2026-04-03,3,The attendant arrived one hour late again.
+1513,CL0404,2026-05-02,3,The invoice had wrong hours.
+1514,CL0404,2026-06-07,4,Always on time and very professional. The attendant arrived one hour late again.
+1515,CL0404,2026-08-05,3,The new attendant does not know my mother's routine.
+1516,CL0405,2026-03-01,4,"Good service, the attendant is helpful."
+1517,CL0405,2026-05-06,5,"Good service, the attendant is helpful."
+1518,CL0405,2026-07-01,3,"The nurse is skilled and polite. We recommend this service. Please make sure the nurse comes on time, she is often late."
+1519,CL0405,2026-10-06,3,The new attendant does not know my mother's routine.
+1520,CL0406,2026-03-01,4,The caregiver is very caring and kind with my mother.
+1521,CL0406,2026-07-01,3,The caregiver did not come and we had to stay home from work.
+1522,CL0406,2026-08-03,3,The attendant arrived one hour late again.
+1523,CL0406,2026-10-07,4,Always on time and very professional. The caregiver comes late almost every day because of traffic.
+1524,CL0407,2026-03-05,3,No comments.
+1525,CL0407,2026-10-05,3,The caregiver comes late almost every day because of traffic.
+1526,CL0408,2026-01-01,4,The caregiver is very caring and kind with my mother. The attendant arrived one hour late again.
+1527,CL0409,2026-01-02,4,The invoice had wrong hours.
+1528,CL0409,2026-02-07,4,Too many changes of caregiver this month.
+1529,CL0409,2026-06-07,4,During Eid nobody came for three days.
+1530,CL0410,2026-02-03,4,"Good service, the attendant is helpful."
+1531,CL0410,2026-03-04,3,No comments.
+1532,CL0410,2026-04-01,5,My father is happy with the nurse. Thank you.
+1533,CL0410,2026-08-04,4,The new attendant does not know my mother's routine.
+1534,CL0410,2026-10-04,3,Too many changes of caregiver this month.
+1535,CL0411,2026-03-02,4,The nurse is skilled and polite. We recommend this service.
+1536,CL0411,2026-05-06,4,Nobody came on two days and no one informed us.
+1537,CL0411,2026-12-03,4,"Good service, the attendant is helpful. Too many changes of caregiver this month."
+1538,CL0412,2026-06-07,4,The caregiver went home for Eid and no replacement came.
+1539,CL0412,2026-07-03,3,"The nurse is skilled and polite. We recommend this service. Please make sure the nurse comes on time, she is often late."
+1540,CL0412,2026-11-01,5,Always on time and very professional.
+1541,CL0414,2026-02-01,5,My father is happy with the nurse. Thank you.
+1542,CL0414,2026-05-05,1,"Please make sure the nurse comes on time, she is often late. The new attendant does not know my mother's routine."
+1543,CL0414,2026-06-02,3,Excellent care after the operation. Too many changes of caregiver this month.
+1544,CL0414,2026-08-05,3,The attendant arrived one hour late again.
+1545,CL0414,2026-09-01,3,The new attendant does not know my mother's routine.
+1546,CL0416,2026-01-04,4,The caregiver did not come and we had to stay home from work.
+1547,CL0416,2026-04-03,4,The nurse is skilled and polite. We recommend this service.
+1548,CL0416,2026-07-03,4,Excellent care after the operation.
+1549,CL0416,2026-08-07,4,Excellent care after the operation.
+1550,CL0416,2026-10-02,2,"Please make sure the nurse comes on time, she is often late. Too many changes of caregiver this month."
+1551,CL0417,2026-02-04,4,Always on time and very professional.
+1552,CL0417,2026-04-04,2,Nobody came on two days and no one informed us.
+1553,CL0417,2026-05-02,5,The nurse is skilled and polite. We recommend this service.
+1554,CL0417,2026-06-04,2,The new attendant does not know my mother's routine. The invoice had wrong hours.
+1555,CL0418,2026-01-06,4,My father is happy with the nurse. Thank you.
+1556,CL0418,2026-03-02,3,Average experience this month.
+1557,CL0418,2026-04-07,4,The nurse is skilled and polite. We recommend this service.
+1558,CL0418,2026-05-03,4,Too many changes of caregiver this month.
+1559,CL0418,2026-06-03,3,No comments.
+1560,CL0418,2026-08-04,5,The nurse is skilled and polite. We recommend this service.
+1561,CL0418,2026-10-05,3,Average experience this month.
+1562,CL0418,2026-11-02,2,"The caregiver is very caring and kind with my mother. Please make sure the nurse comes on time, she is often late. Too many changes of caregiver this month."
+1563,CL0418,2026-12-01,4,Excellent care after the operation.
+1564,CL0420,2026-04-01,4,The new attendant does not know my mother's routine.
+1565,CL0420,2026-11-07,4,The caregiver comes late almost every day because of traffic.
+1566,CL0422,2026-01-05,4,The attendant arrived one hour late again.
+1567,CL0422,2026-09-03,5,The caregiver is very caring and kind with my mother.
+1568,CL0423,2026-05-06,5,My father is happy with the nurse. Thank you.
+1569,CL0423,2026-07-07,5,My father is happy with the nurse. Thank you.
+1570,CL0423,2026-09-03,3,The new attendant does not know my mother's routine.
+1571,CL0423,2026-12-02,5,My father is happy with the nurse. Thank you.
+1572,CL0424,2026-12-03,4,The caregiver is very caring and kind with my mother.
+1573,CL0425,2026-04-02,5,The caregiver is very caring and kind with my mother.
+1574,CL0425,2026-10-06,5,Always on time and very professional.
+1575,CL0426,2026-01-07,4,The nurse is skilled and polite. We recommend this service.
+1576,CL0426,2026-04-03,4,Excellent care after the operation.
+1577,CL0426,2026-06-01,5,The caregiver is very caring and kind with my mother.
+1578,CL0426,2026-08-04,2,"My father is happy with the nurse. Thank you. Please make sure the nurse comes on time, she is often late. The invoice had wrong hours."
+1579,CL0427,2026-01-01,4,"Good service, the attendant is helpful."
+1580,CL0427,2026-06-01,2,During Eid nobody came for three days. The new attendant does not know my mother's routine.
+1581,CL0427,2026-08-04,5,"Good service, the attendant is helpful."
+1582,CL0427,2026-09-06,5,"Good service, the attendant is helpful."
+1583,CL0428,2026-02-03,5,Always on time and very professional.
+1584,CL0428,2026-05-02,5,Always on time and very professional.
+1585,CL0429,2026-02-05,3,The caregiver is very caring and kind with my mother. Too many changes of caregiver this month.
+1586,CL0429,2026-06-02,3,The caregiver went home for Eid and no replacement came.
+1587,CL0429,2026-07-04,4,Excellent care after the operation.
+1588,CL0429,2026-12-01,3,Service is okay.
+1589,CL0430,2026-03-03,5,Excellent care after the operation.
+1590,CL0430,2026-09-03,4,Always on time and very professional.
+1591,CL0430,2026-10-07,3,The caregiver comes late almost every day because of traffic.
+1592,CL0430,2026-12-02,4,Too many changes of caregiver this month.
+1593,CL0431,2026-03-02,3,The new attendant does not know my mother's routine.
+1594,CL0431,2026-05-04,3,The invoice had wrong hours.
+1595,CL0431,2026-07-06,5,The caregiver is very caring and kind with my mother.
+1596,CL0431,2026-10-05,5,Excellent care after the operation.
+1597,CL0432,2026-02-06,5,The caregiver is very caring and kind with my mother.
+1598,CL0432,2026-04-01,5,My father is happy with the nurse. Thank you.
+1599,CL0432,2026-05-03,5,The caregiver is very caring and kind with my mother.
+1600,CL0432,2026-08-02,5,The nurse is skilled and polite. We recommend this service.
+1601,CL0432,2026-12-05,4,Billing is confusing and the amount was wrong.
+1602,CL0433,2026-02-07,3,The attendant arrived one hour late again.
+1603,CL0433,2026-04-06,2,The caregiver is very caring and kind with my mother. The caregiver went home for Eid and no replacement came. The caregiver comes late almost every day because of traffic. The new attendant does not know my mother's routine.
+1604,CL0433,2026-05-01,4,"The caregiver is very caring and kind with my mother. Please make sure the nurse comes on time, she is often late."
+1605,CL0433,2026-09-07,3,"Please make sure the nurse comes on time, she is often late. The new attendant does not know my mother's routine."
+1606,CL0433,2026-12-07,4,My father is happy with the nurse. Thank you. The new attendant does not know my mother's routine.
+1607,CL0434,2026-02-07,3,Service is okay.
+1608,CL0435,2026-02-03,3,"Please make sure the nurse comes on time, she is often late."
+1609,CL0435,2026-05-06,4,The nurse is skilled and polite. We recommend this service.
+1610,CL0435,2026-07-02,4,"Please make sure the nurse comes on time, she is often late."
+1611,CL0435,2026-08-01,5,Always on time and very professional.
+1612,CL0435,2026-10-01,5,The attendant arrived one hour late again.
+1613,CL0435,2026-11-05,5,The new attendant does not know my mother's routine.
+1614,CL0435,2026-12-04,3,Average experience this month.
+1615,CL0436,2026-02-04,3,Average experience this month.
+1616,CL0436,2026-06-07,3,Too many changes of caregiver this month.
+1617,CL0436,2026-09-04,3,Too many changes of caregiver this month.
+1618,CL0436,2026-10-02,3,"Good service, the attendant is helpful. Please make sure the nurse comes on time, she is often late."
+1619,CL0436,2026-11-01,4,"Good service, the attendant is helpful."
+1620,CL0437,2026-01-06,4,Excellent care after the operation.
+1621,CL0437,2026-05-04,5,Always on time and very professional.
+1622,CL0437,2026-10-04,4,The caregiver comes late almost every day because of traffic.
+1623,CL0438,2026-03-04,4,The caregiver is very caring and kind with my mother.
+1624,CL0438,2026-06-06,4,The caregiver comes late almost every day because of traffic.
+1625,CL0438,2026-09-03,3,"Please make sure the nurse comes on time, she is often late. The new attendant does not know my mother's routine."
+1626,CL0438,2026-10-02,3,No comments.
+1627,CL0439,2026-03-02,5,The caregiver is very caring and kind with my mother.
+1628,CL0439,2026-05-04,4,Excellent care after the operation.
+1629,CL0439,2026-10-06,5,The caregiver is very caring and kind with my mother.
+1630,CL0440,2026-02-01,5,Always on time and very professional.
+1631,CL0440,2026-03-02,4,The nurse is skilled and polite. We recommend this service.
+1632,CL0440,2026-06-07,5,My father is happy with the nurse. Thank you.
+1633,CL0440,2026-08-01,5,Always on time and very professional.
+1634,CL0442,2026-03-01,3,The invoice had wrong hours.
+1635,CL0442,2026-05-01,4,My father is happy with the nurse. Thank you.
+1636,CL0442,2026-12-07,5,Excellent care after the operation.
+1637,CL0443,2026-05-01,4,The new attendant does not know my mother's routine.
+1638,CL0443,2026-06-01,3,Too many changes of caregiver this month.
+1639,CL0443,2026-08-03,5,"Good service, the attendant is helpful."
+1640,CL0443,2026-09-07,4,My father is happy with the nurse. Thank you.
+1641,CL0444,2026-03-06,5,The nurse is skilled and polite. We recommend this service.
+1642,CL0444,2026-04-04,5,"Good service, the attendant is helpful."
+1643,CL0444,2026-06-06,2,"The caregiver went home for Eid and no replacement came. Please make sure the nurse comes on time, she is often late."
+1644,CL0444,2026-07-06,3,Average experience this month.
+1645,CL0444,2026-09-03,5,My father is happy with the nurse. Thank you.
+1646,CL0444,2026-11-06,3,My father is happy with the nurse. Thank you. The new attendant does not know my mother's routine.
+1647,CL0445,2026-01-02,5,My father is happy with the nurse. Thank you.
+1648,CL0445,2026-03-03,2,The attendant arrived one hour late again. Too many changes of caregiver this month.
+1649,CL0445,2026-04-06,5,Always on time and very professional.
+1650,CL0445,2026-06-06,3,The caregiver went home for Eid and no replacement came.
+1651,CL0445,2026-07-06,4,The caregiver comes late almost every day because of traffic.
+1652,CL0445,2026-09-05,5,The caregiver is very caring and kind with my mother.
+1653,CL0446,2026-02-01,5,My father is happy with the nurse. Thank you.
+1654,CL0446,2026-03-05,5,Excellent care after the operation.
+1655,CL0446,2026-04-03,4,The caregiver went home for Eid and no replacement came.
+1656,CL0446,2026-05-04,5,The caregiver is very caring and kind with my mother.
+1657,CL0446,2026-07-06,3,The nurse is skilled and polite. We recommend this service. The new attendant does not know my mother's routine.
+1658,CL0446,2026-10-06,4,Always on time and very professional. Too many changes of caregiver this month.
+1659,CL0447,2026-02-05,5,Always on time and very professional.
+1660,CL0447,2026-03-01,5,My father is happy with the nurse. Thank you.
+1661,CL0447,2026-06-03,5,Always on time and very professional.
+1662,CL0448,2026-02-03,3,No comments.
+1663,CL0449,2026-01-04,3,Too many changes of caregiver this month.
+1664,CL0449,2026-03-02,5,The caregiver is very caring and kind with my mother.
+1665,CL0449,2026-08-02,4,"Good service, the attendant is helpful."
+1666,CL0449,2026-09-03,4,The attendant arrived one hour late again.
+1667,CL0449,2026-12-03,2,The attendant arrived one hour late again. The new attendant does not know my mother's routine.
+1668,CL0450,2026-02-07,2,The caregiver is very caring and kind with my mother. Billing is confusing and the amount was wrong.
+1669,CL0450,2026-08-01,4,Excellent care after the operation. The new attendant does not know my mother's routine.
+1670,CL0450,2026-09-02,5,The caregiver is very caring and kind with my mother.
+1671,CL0451,2026-02-03,4,The caregiver comes late almost every day because of traffic.
+1672,CL0451,2026-03-04,5,The nurse is skilled and polite. We recommend this service.
+1673,CL0451,2026-12-05,4,"Please make sure the nurse comes on time, she is often late."
+1674,CL0452,2026-03-04,5,The caregiver is very caring and kind with my mother.
+1675,CL0452,2026-08-03,3,My father is happy with the nurse. Thank you. The attendant arrived one hour late again.
+1676,CL0453,2026-02-05,5,The nurse is skilled and polite. We recommend this service.
+1677,CL0453,2026-03-01,5,Excellent care after the operation.
+1678,CL0453,2026-05-02,5,"Good service, the attendant is helpful."
+1679,CL0454,2026-03-05,5,Always on time and very professional.
+1680,CL0454,2026-04-03,5,Always on time and very professional.
+1681,CL0454,2026-10-07,4,"Good service, the attendant is helpful."
+1682,CL0455,2026-04-07,4,The invoice had wrong hours.
+1683,CL0455,2026-07-05,3,No comments.
+1684,CL0455,2026-11-05,3,Average experience this month.
+1685,CL0455,2026-12-03,4,My father is happy with the nurse. Thank you.
+1686,CL0456,2026-01-06,3,Too many changes of caregiver this month.
+1687,CL0456,2026-02-03,4,Nobody came on two days and no one informed us.
+1688,CL0456,2026-04-03,3,During Eid nobody came for three days. The new attendant does not know my mother's routine.
+1689,CL0456,2026-07-02,5,"Please make sure the nurse comes on time, she is often late."
+1690,CL0456,2026-10-07,5,The caregiver is very caring and kind with my mother.
+1691,CL0457,2026-09-03,3,Average experience this month.
+1692,CL0457,2026-10-03,4,"Please make sure the nurse comes on time, she is often late."
+1693,CL0459,2026-02-04,4,"Good service, the attendant is helpful."
+1694,CL0459,2026-06-06,5,Excellent care after the operation. During Eid nobody came for three days.
+1695,CL0459,2026-08-01,3,Service is okay.
+1696,CL0460,2026-02-03,4,The nurse is skilled and polite. We recommend this service.
+1697,CL0460,2026-03-02,5,My father is happy with the nurse. Thank you.
+1698,CL0460,2026-07-05,5,The caregiver is very caring and kind with my mother.
+1699,CL0460,2026-08-02,4,The nurse is skilled and polite. We recommend this service. The attendant arrived one hour late again.
+1700,CL0460,2026-09-02,5,Always on time and very professional.
+1701,CL0460,2026-10-05,5,"Good service, the attendant is helpful."
+1702,CL0460,2026-11-05,4,The caregiver is very caring and kind with my mother.
+1703,CL0460,2026-12-03,3,No comments.
+1704,CL0461,2026-03-01,4,The nurse is skilled and polite. We recommend this service.
+1705,CL0461,2026-05-01,4,My father is happy with the nurse. Thank you.
+1706,CL0461,2026-07-07,5,The caregiver is very caring and kind with my mother.
+1707,CL0461,2026-08-07,5,Excellent care after the operation.
+1708,CL0461,2026-10-05,4,Always on time and very professional.
+1709,CL0461,2026-11-06,5,Always on time and very professional.
+1710,CL0461,2026-12-07,2,"Please make sure the nurse comes on time, she is often late."
+1711,CL0462,2026-01-07,5,Excellent care after the operation.
+1712,CL0462,2026-02-04,5,The caregiver is very caring and kind with my mother.
+1713,CL0462,2026-04-01,4,Excellent care after the operation. The attendant arrived one hour late again.
+1714,CL0462,2026-07-03,4,Excellent care after the operation.
+1715,CL0462,2026-09-03,4,Excellent care after the operation.
+1716,CL0463,2026-01-07,4,The caregiver comes late almost every day because of traffic.
+1717,CL0463,2026-02-01,5,Excellent care after the operation.
+1718,CL0463,2026-07-04,3,Average experience this month.
+1719,CL0463,2026-09-01,5,The caregiver is very caring and kind with my mother.
+1720,CL0463,2026-10-03,3,The nurse is skilled and polite. We recommend this service. Too many changes of caregiver this month. Billing is confusing and the amount was wrong.
+1721,CL0463,2026-11-07,3,"Please make sure the nurse comes on time, she is often late."
+1722,CL0463,2026-12-04,5,The nurse is skilled and polite. We recommend this service.
+1723,CL0464,2026-02-06,3,Nobody came on two days and no one informed us.
+1724,CL0464,2026-04-06,3,Too many changes of caregiver this month.
+1725,CL0464,2026-10-05,4,The new attendant does not know my mother's routine.
+1726,CL0464,2026-12-01,5,The caregiver is very caring and kind with my mother.
+1727,CL0465,2026-06-03,3,During Eid nobody came for three days.
+1728,CL0465,2026-07-02,2,The attendant arrived one hour late again. Too many changes of caregiver this month.
+1729,CL0465,2026-09-01,5,"Good service, the attendant is helpful."
+1730,CL0465,2026-10-04,3,Service is okay.
+1731,CL0466,2026-01-04,4,Always on time and very professional.
+1732,CL0466,2026-03-04,4,The caregiver is very caring and kind with my mother. Nobody came on two days and no one informed us.
+1733,CL0466,2026-04-04,3,"Good service, the attendant is helpful. The new attendant does not know my mother's routine."
+1734,CL0466,2026-07-01,4,The caregiver is very caring and kind with my mother.
+1735,CL0466,2026-08-04,4,My father is happy with the nurse. Thank you.
+1736,CL0466,2026-09-03,3,"Please make sure the nurse comes on time, she is often late."
+1737,CL0466,2026-10-04,5,Always on time and very professional.
+1738,CL0466,2026-11-04,3,Too many changes of caregiver this month.
+1739,CL0467,2026-01-07,2,Too many changes of caregiver this month. The invoice had wrong hours.
+1740,CL0467,2026-08-04,3,The caregiver comes late almost every day because of traffic.
+1741,CL0467,2026-09-04,5,The caregiver is very caring and kind with my mother.
+1742,CL0467,2026-10-02,4,Too many changes of caregiver this month.
+1743,CL0468,2026-01-03,4,The caregiver did not come and we had to stay home from work.
+1744,CL0468,2026-02-06,3,The caregiver comes late almost every day because of traffic.
+1745,CL0468,2026-11-04,3,Nobody came on two days and no one informed us.
+1746,CL0469,2026-02-06,5,Excellent care after the operation.
+1747,CL0469,2026-08-05,5,Excellent care after the operation.
+1748,CL0469,2026-11-05,4,The invoice had wrong hours.
+1749,CL0470,2026-01-07,4,Excellent care after the operation.
+1750,CL0470,2026-02-04,5,Always on time and very professional.
+1751,CL0470,2026-03-07,3,No comments.
+1752,CL0470,2026-05-02,5,Excellent care after the operation.
+1753,CL0470,2026-06-01,5,My father is happy with the nurse. Thank you.
+1754,CL0470,2026-07-05,5,Excellent care after the operation.
+1755,CL0470,2026-08-01,5,"Good service, the attendant is helpful."
+1756,CL0470,2026-10-07,4,The caregiver is very caring and kind with my mother.
+1757,CL0470,2026-12-03,3,The new attendant does not know my mother's routine.
+1758,CL0471,2026-01-02,4,Excellent care after the operation.
+1759,CL0471,2026-03-05,4,Always on time and very professional.
+1760,CL0471,2026-05-04,5,"Good service, the attendant is helpful."
+1761,CL0471,2026-06-03,2,During Eid nobody came for three days. The new attendant does not know my mother's routine.
+1762,CL0471,2026-09-07,3,No comments.
+1763,CL0471,2026-11-07,5,My father is happy with the nurse. Thank you.
+1764,CL0472,2026-03-04,5,"Good service, the attendant is helpful."
+1765,CL0472,2026-06-07,5,My father is happy with the nurse. Thank you.
+1766,CL0472,2026-11-07,5,Excellent care after the operation.
+1767,CL0472,2026-12-05,5,Always on time and very professional.
+1768,CL0473,2026-02-07,4,The nurse is skilled and polite. We recommend this service.
+1769,CL0473,2026-04-07,3,During Eid nobody came for three days.
+1770,CL0473,2026-06-01,4,The attendant arrived one hour late again.
+1771,CL0473,2026-08-05,1,Nobody came on two days and no one informed us. Too many changes of caregiver this month. Billing is confusing and the amount was wrong.
+1772,CL0473,2026-09-04,5,The caregiver is very caring and kind with my mother.
+1773,CL0473,2026-10-01,2,The attendant was absent without notice. The caregiver comes late almost every day because of traffic.
+1774,CL0473,2026-11-06,3,The new attendant does not know my mother's routine.
+1775,CL0474,2026-04-07,3,The caregiver went home for Eid and no replacement came.
+1776,CL0474,2026-05-05,5,The nurse is skilled and polite. We recommend this service.
+1777,CL0475,2026-01-03,4,The new attendant does not know my mother's routine.
+1778,CL0475,2026-02-03,4,"Please make sure the nurse comes on time, she is often late."
+1779,CL0475,2026-05-07,3,The attendant arrived one hour late again.
+1780,CL0475,2026-06-01,2,During Eid nobody came for three days. The attendant arrived one hour late again. The new attendant does not know my mother's routine.
+1781,CL0475,2026-10-03,5,Excellent care after the operation.
+1782,CL0476,2026-06-05,3,The nurse is skilled and polite. We recommend this service. The caregiver went home for Eid and no replacement came.
+1783,CL0476,2026-07-01,5,The caregiver is very caring and kind with my mother.
+1784,CL0476,2026-09-07,3,"Please make sure the nurse comes on time, she is often late."
+1785,CL0476,2026-10-01,2,The caregiver is very caring and kind with my mother. Nobody came on two days and no one informed us. The invoice had wrong hours.
+1786,CL0477,2026-02-06,4,The caregiver is very caring and kind with my mother.
+1787,CL0477,2026-03-06,4,The invoice had wrong hours.
+1788,CL0477,2026-04-04,4,The nurse is skilled and polite. We recommend this service.
+1789,CL0477,2026-06-04,4,Excellent care after the operation. During Eid nobody came for three days.
+1790,CL0477,2026-08-05,5,Always on time and very professional.
+1791,CL0477,2026-09-03,5,My father is happy with the nurse. Thank you.
+1792,CL0478,2026-02-07,4,The nurse is skilled and polite. We recommend this service.
+1793,CL0478,2026-03-02,4,Always on time and very professional.
+1794,CL0478,2026-05-07,5,My father is happy with the nurse. Thank you.
+1795,CL0478,2026-09-07,4,The caregiver did not come and we had to stay home from work.
+1796,CL0478,2026-11-05,4,"Good service, the attendant is helpful."
+1797,CL0479,2026-03-01,4,Excellent care after the operation.
+1798,CL0479,2026-05-07,5,"Good service, the attendant is helpful."
+1799,CL0479,2026-08-05,5,The caregiver is very caring and kind with my mother.
+1800,CL0480,2026-09-04,5,Always on time and very professional.
+1801,CL0480,2026-10-02,5,The nurse is skilled and polite. We recommend this service.
+1802,CL0481,2026-05-04,5,Excellent care after the operation.
+1803,CL0481,2026-07-01,4,The caregiver is very caring and kind with my mother.
+1804,CL0481,2026-08-01,5,The nurse is skilled and polite. We recommend this service.
+1805,CL0481,2026-09-07,4,My father is happy with the nurse. Thank you.
+1806,CL0482,2026-02-07,3,The invoice had wrong hours.
+1807,CL0482,2026-04-01,3,Service is okay.
+1808,CL0482,2026-07-04,5,The nurse is skilled and polite. We recommend this service.
+1809,CL0482,2026-09-05,3,Service is okay.
+1810,CL0483,2026-01-04,4,The caregiver comes late almost every day because of traffic.
+1811,CL0483,2026-02-06,4,"Good service, the attendant is helpful. The attendant arrived one hour late again."
+1812,CL0483,2026-07-03,5,The caregiver is very caring and kind with my mother.
+1813,CL0483,2026-08-06,4,The caregiver is very caring and kind with my mother.
+1814,CL0483,2026-10-06,3,Service is okay.
+1815,CL0483,2026-11-02,3,The attendant arrived one hour late again.
+1816,CL0484,2026-01-02,5,Always on time and very professional.
+1817,CL0484,2026-02-02,4,The caregiver comes late almost every day because of traffic.
+1818,CL0484,2026-04-02,4,The caregiver comes late almost every day because of traffic.
+1819,CL0484,2026-06-01,4,During Eid nobody came for three days.
+1820,CL0484,2026-07-04,3,"Good service, the attendant is helpful. Too many changes of caregiver this month."
+1821,CL0484,2026-08-05,3,Too many changes of caregiver this month.
+1822,CL0484,2026-09-06,3,Excellent care after the operation. The caregiver comes late almost every day because of traffic. Too many changes of caregiver this month.
+1823,CL0485,2026-02-07,5,My father is happy with the nurse. Thank you.
+1824,CL0485,2026-03-07,5,The caregiver is very caring and kind with my mother.
+1825,CL0485,2026-05-01,5,Always on time and very professional.
+1826,CL0485,2026-08-03,5,"Good service, the attendant is helpful."
+1827,CL0485,2026-09-07,3,Excellent care after the operation. Too many changes of caregiver this month.
+1828,CL0485,2026-12-05,4,My father is happy with the nurse. Thank you.
+1829,CL0486,2026-01-03,2,The new attendant does not know my mother's routine. Billing is confusing and the amount was wrong.
+1830,CL0486,2026-03-03,5,The nurse is skilled and polite. We recommend this service.
+1831,CL0486,2026-06-05,3,The caregiver is very caring and kind with my mother. During Eid nobody came for three days. Too many changes of caregiver this month.
+1832,CL0487,2026-03-02,4,The nurse is skilled and polite. We recommend this service.
+1833,CL0487,2026-07-07,5,The caregiver is very caring and kind with my mother.
+1834,CL0487,2026-11-03,3,Service is okay.
+1835,CL0487,2026-12-02,5,Always on time and very professional.
+1836,CL0488,2026-07-03,5,Always on time and very professional.
+1837,CL0488,2026-10-03,4,"Good service, the attendant is helpful."
+1838,CL0489,2026-01-06,5,My father is happy with the nurse. Thank you.
+1839,CL0489,2026-06-06,5,The nurse is skilled and polite. We recommend this service.
+1840,CL0489,2026-09-03,4,"Good service, the attendant is helpful."
+1841,CL0490,2026-03-01,3,The nurse is skilled and polite. We recommend this service.
+1842,CL0490,2026-08-07,3,The invoice had wrong hours.
+1843,CL0490,2026-10-06,5,The nurse is skilled and polite. We recommend this service.
+1844,CL0490,2026-11-02,2,The attendant arrived one hour late again. The invoice had wrong hours.
+1845,CL0491,2026-04-03,2,My father is happy with the nurse. Thank you. The new attendant does not know my mother's routine.
+1846,CL0491,2026-06-01,5,The caregiver is very caring and kind with my mother.
+1847,CL0491,2026-10-03,3,The caregiver comes late almost every day because of traffic.
+1848,CL0492,2026-03-02,5,"Good service, the attendant is helpful."
+1849,CL0492,2026-08-04,3,Average experience this month.
+1850,CL0492,2026-09-05,5,The caregiver is very caring and kind with my mother.
+1851,CL0492,2026-12-06,3,Too many changes of caregiver this month.
+1852,CL0493,2026-01-01,4,Excellent care after the operation.
+1853,CL0493,2026-05-03,3,Service is okay.
+1854,CL0494,2026-01-07,3,Average experience this month.
+1855,CL0494,2026-03-04,2,"Please make sure the nurse comes on time, she is often late. The new attendant does not know my mother's routine."
+1856,CL0494,2026-04-02,5,My father is happy with the nurse. Thank you.
+1857,CL0494,2026-06-06,2,The caregiver went home for Eid and no replacement came.
+1858,CL0494,2026-07-03,5,Always on time and very professional.
+1859,CL0495,2026-02-07,4,Too many changes of caregiver this month.
+1860,CL0495,2026-03-06,2,The attendant arrived one hour late again. The new attendant does not know my mother's routine.
+1861,CL0495,2026-04-06,3,The new attendant does not know my mother's routine.
+1862,CL0495,2026-07-05,4,My father is happy with the nurse. Thank you.
+1863,CL0496,2026-01-01,4,My father is happy with the nurse. Thank you. Nobody came on two days and no one informed us.
+1864,CL0496,2026-05-02,5,The caregiver is very caring and kind with my mother.
+1865,CL0496,2026-09-02,5,Always on time and very professional.
+1866,CL0496,2026-11-05,5,"Good service, the attendant is helpful."
+1867,CL0497,2026-01-04,3,No comments.
+1868,CL0497,2026-08-02,3,Average experience this month.
+1869,CL0497,2026-11-02,5,The nurse is skilled and polite. We recommend this service.
+1870,CL0498,2026-02-03,2,The attendant arrived one hour late again. Too many changes of caregiver this month.
+1871,CL0498,2026-04-07,4,Too many changes of caregiver this month.
+1872,CL0499,2026-01-03,5,My father is happy with the nurse. Thank you.
+1873,CL0499,2026-02-03,3,My father is happy with the nurse. Thank you. The invoice had wrong hours.
+1874,CL0499,2026-04-04,5,"Good service, the attendant is helpful."
+1875,CL0499,2026-05-04,3,No comments.
+1876,CL0499,2026-07-03,4,Always on time and very professional.
+1877,CL0500,2026-02-04,4,The caregiver is very caring and kind with my mother.
+1878,CL0500,2026-09-04,5,Always on time and very professional.
+1879,CL0500,2026-12-05,3,Always on time and very professional. Too many changes of caregiver this month.
+1880,CL0501,2026-06-04,4,During Eid nobody came for three days.
+1881,CL0501,2026-10-03,5,My father is happy with the nurse. Thank you.
+1882,CL0502,2026-01-06,3,Average experience this month.
+1883,CL0502,2026-02-07,2,The new attendant does not know my mother's routine.
+1884,CL0502,2026-03-07,5,My father is happy with the nurse. Thank you.
+1885,CL0502,2026-05-02,3,Too many changes of caregiver this month.
+1886,CL0502,2026-06-03,3,The caregiver comes late almost every day because of traffic. Too many changes of caregiver this month.
+1887,CL0502,2026-07-06,4,The nurse is skilled and polite. We recommend this service.
+1888,CL0502,2026-08-03,5,"Good service, the attendant is helpful."
+1889,CL0503,2026-01-04,5,Excellent care after the operation.
+1890,CL0503,2026-04-05,4,During Eid nobody came for three days.
+1891,CL0503,2026-07-04,4,The attendant arrived one hour late again.
+1892,CL0503,2026-08-04,3,The attendant arrived one hour late again.
+1893,CL0504,2026-01-07,3,The attendant arrived one hour late again.
+1894,CL0504,2026-08-01,5,Excellent care after the operation.
+1895,CL0504,2026-09-07,3,No comments.
+1896,CL0504,2026-10-04,3,Too many changes of caregiver this month.
+1897,CL0504,2026-11-01,5,"Good service, the attendant is helpful."
+1898,CL0505,2026-02-05,3,The caregiver did not come and we had to stay home from work.
+1899,CL0505,2026-04-07,4,The caregiver went home for Eid and no replacement came.
+1900,CL0505,2026-05-07,5,The nurse is skilled and polite. We recommend this service.
+1901,CL0505,2026-09-01,4,My father is happy with the nurse. Thank you.
+1902,CL0506,2026-01-03,4,"Good service, the attendant is helpful."
+1903,CL0507,2026-02-02,4,"Please make sure the nurse comes on time, she is often late."
+1904,CL0507,2026-04-01,5,The caregiver is very caring and kind with my mother.
+1905,CL0507,2026-09-07,4,"Good service, the attendant is helpful."
+1906,CL0508,2026-01-05,4,The attendant arrived one hour late again.
+1907,CL0508,2026-02-07,5,The caregiver is very caring and kind with my mother.
+1908,CL0508,2026-04-06,4,The new attendant does not know my mother's routine.
+1909,CL0508,2026-06-01,5,My father is happy with the nurse. Thank you.
+1910,CL0508,2026-11-04,4,My father is happy with the nurse. Thank you.
+1911,CL0508,2026-12-02,3,"Please make sure the nurse comes on time, she is often late."
+1912,CL0509,2026-02-04,4,"Good service, the attendant is helpful. The new attendant does not know my mother's routine."
+1913,CL0509,2026-05-03,3,"Good service, the attendant is helpful. Nobody came on two days and no one informed us."
+1914,CL0509,2026-07-03,4,The new attendant does not know my mother's routine.
+1915,CL0510,2026-03-07,5,Always on time and very professional.
+1916,CL0510,2026-06-07,3,No comments.
+1917,CL0510,2026-08-07,4,"Please make sure the nurse comes on time, she is often late."
+1918,CL0510,2026-09-05,3,The attendant arrived one hour late again.
+1919,CL0510,2026-10-07,4,My father is happy with the nurse. Thank you.
+1920,CL0511,2026-02-07,5,My father is happy with the nurse. Thank you.
+1921,CL0511,2026-03-04,4,My father is happy with the nurse. Thank you.
+1922,CL0512,2026-01-05,4,The caregiver is very caring and kind with my mother.
+1923,CL0512,2026-02-07,5,Always on time and very professional.
+1924,CL0512,2026-09-03,3,"Please make sure the nurse comes on time, she is often late."
+1925,CL0512,2026-11-05,5,My father is happy with the nurse. Thank you.
+1926,CL0513,2026-02-04,3,The new attendant does not know my mother's routine.
+1927,CL0513,2026-03-02,4,My father is happy with the nurse. Thank you.
+1928,CL0513,2026-07-01,5,My father is happy with the nurse. Thank you.
+1929,CL0513,2026-10-04,5,The nurse is skilled and polite. We recommend this service.
+1930,CL0513,2026-11-01,5,The nurse is skilled and polite. We recommend this service.
+1931,CL0514,2026-01-07,5,The caregiver is very caring and kind with my mother.
+1932,CL0514,2026-05-06,3,My father is happy with the nurse. Thank you. The attendant arrived one hour late again.
+1933,CL0514,2026-06-07,4,Excellent care after the operation. During Eid nobody came for three days.
+1934,CL0514,2026-08-04,3,The nurse is skilled and polite. We recommend this service. The attendant arrived one hour late again.
+1935,CL0514,2026-09-04,5,"Good service, the attendant is helpful."
+1936,CL0515,2026-02-04,4,Excellent care after the operation.
+1937,CL0515,2026-04-01,3,Too many changes of caregiver this month.
+1938,CL0515,2026-05-01,3,Excellent care after the operation. Nobody came on two days and no one informed us.
+1939,CL0515,2026-07-04,3,Always on time and very professional. Too many changes of caregiver this month.
+1940,CL0515,2026-09-05,4,Always on time and very professional.
+1941,CL0516,2026-06-07,3,The caregiver went home for Eid and no replacement came.
+1942,CL0516,2026-07-05,5,"Good service, the attendant is helpful."
+1943,CL0516,2026-11-03,5,Excellent care after the operation.
+1944,CL0517,2026-01-02,3,Average experience this month.
+1945,CL0518,2026-05-01,5,Always on time and very professional.
+1946,CL0518,2026-08-04,4,My father is happy with the nurse. Thank you.
+1947,CL0520,2026-01-07,3,The new attendant does not know my mother's routine.
+1948,CL0520,2026-05-07,5,Always on time and very professional.
+1949,CL0521,2026-01-04,3,Excellent care after the operation. The new attendant does not know my mother's routine.
+1950,CL0521,2026-03-01,5,Excellent care after the operation.
+1951,CL0521,2026-05-06,5,"Good service, the attendant is helpful."
+1952,CL0521,2026-07-07,5,The caregiver is very caring and kind with my mother.
+1953,CL0522,2026-01-04,4,"Good service, the attendant is helpful."
+1954,CL0522,2026-03-07,4,The nurse is skilled and polite. We recommend this service.
+1955,CL0522,2026-09-07,3,No comments.
+1956,CL0523,2026-02-04,3,The nurse is skilled and polite. We recommend this service.
+1957,CL0523,2026-03-04,4,The nurse is skilled and polite. We recommend this service.
+1958,CL0523,2026-07-07,5,My father is happy with the nurse. Thank you.
+1959,CL0523,2026-08-07,5,"Good service, the attendant is helpful."
+1960,CL0523,2026-09-05,3,Average experience this month.
+1961,CL0523,2026-10-06,5,The caregiver is very caring and kind with my mother.
+1962,CL0523,2026-11-03,5,The caregiver is very caring and kind with my mother.
+1963,CL0523,2026-12-04,5,Always on time and very professional.
+1964,CL0524,2026-02-02,3,No comments.
+1965,CL0524,2026-05-03,3,Too many changes of caregiver this month.
+1966,CL0524,2026-08-05,5,The nurse is skilled and polite. We recommend this service.
+1967,CL0524,2026-09-06,3,Nobody came on two days and no one informed us.
+1968,CL0524,2026-12-02,5,Excellent care after the operation.
+1969,CL0525,2026-03-07,5,The caregiver is very caring and kind with my mother.
+1970,CL0525,2026-09-06,3,Service is okay.
+1971,CL0525,2026-11-01,5,"Good service, the attendant is helpful."
+1972,CL0525,2026-12-02,2,Nobody came on two days and no one informed us. The new attendant does not know my mother's routine.
+1973,CL0526,2026-03-07,4,The new attendant does not know my mother's routine.
+1974,CL0526,2026-07-01,5,My father is happy with the nurse. Thank you.
+1975,CL0526,2026-08-02,3,"Good service, the attendant is helpful. The attendant was absent without notice."
+1976,CL0526,2026-09-04,3,The caregiver did not come and we had to stay home from work.
+1977,CL0526,2026-11-07,5,The nurse is skilled and polite. We recommend this service.
+1978,CL0526,2026-12-02,5,My father is happy with the nurse. Thank you.
+1979,CL0528,2026-04-03,3,The caregiver went home for Eid and no replacement came. The new attendant does not know my mother's routine.
+1980,CL0528,2026-07-06,3,No comments.
+1981,CL0528,2026-08-04,5,The nurse is skilled and polite. We recommend this service.
+1982,CL0528,2026-09-04,3,Average experience this month.
+1983,CL0529,2026-07-06,5,Excellent care after the operation.
+1984,CL0530,2026-01-03,5,The caregiver is very caring and kind with my mother.
+1985,CL0530,2026-02-01,3,Too many changes of caregiver this month.
+1986,CL0530,2026-04-02,1,My father is happy with the nurse. Thank you. The caregiver went home for Eid and no replacement came. The new attendant does not know my mother's routine.
+1987,CL0531,2026-04-01,4,My father is happy with the nurse. Thank you.
+1988,CL0531,2026-08-07,3,Too many changes of caregiver this month.
+1989,CL0531,2026-10-03,2,Always on time and very professional. The caregiver comes late almost every day because of traffic. The invoice had wrong hours.
+1990,CL0532,2026-04-01,3,No comments.
+1991,CL0532,2026-09-03,3,Excellent care after the operation. The attendant arrived one hour late again.
+1992,CL0533,2026-01-07,4,Excellent care after the operation.
+1993,CL0533,2026-03-06,4,Too many changes of caregiver this month.
+1994,CL0533,2026-09-07,4,The caregiver comes late almost every day because of traffic.
+1995,CL0534,2026-01-02,4,"Good service, the attendant is helpful."
+1996,CL0534,2026-04-05,3,"Please make sure the nurse comes on time, she is often late."
+1997,CL0534,2026-05-03,5,Excellent care after the operation.
+1998,CL0535,2026-02-01,5,Always on time and very professional.
+1999,CL0535,2026-06-03,5,The nurse is skilled and polite. We recommend this service.
+2000,CL0535,2026-09-05,4,Too many changes of caregiver this month.
+2001,CL0536,2026-01-06,5,The caregiver is very caring and kind with my mother.
+2002,CL0536,2026-02-05,5,Always on time and very professional.
+2003,CL0536,2026-04-05,3,My father is happy with the nurse. Thank you. The new attendant does not know my mother's routine.
+2004,CL0536,2026-05-03,4,Billing is confusing and the amount was wrong.
+2005,CL0536,2026-07-07,4,"Good service, the attendant is helpful."
+2006,CL0536,2026-08-04,4,Too many changes of caregiver this month.
+2007,CL0536,2026-12-06,4,The caregiver is very caring and kind with my mother.
+2008,CL0537,2026-05-01,4,Always on time and very professional.
+2009,CL0537,2026-06-07,3,"Good service, the attendant is helpful. The caregiver went home for Eid and no replacement came."
+2010,CL0537,2026-07-05,4,The nurse is skilled and polite. We recommend this service.
+2011,CL0538,2026-03-01,5,The nurse is skilled and polite. We recommend this service.
+2012,CL0538,2026-07-07,3,Billing is confusing and the amount was wrong.
+2013,CL0538,2026-08-05,3,The invoice had wrong hours.
+2014,CL0538,2026-10-02,5,Always on time and very professional.
+2015,CL0539,2026-06-06,3,"Always on time and very professional. Please make sure the nurse comes on time, she is often late."
+2016,CL0539,2026-07-03,5,The caregiver is very caring and kind with my mother.
+2017,CL0539,2026-08-07,2,The attendant arrived one hour late again. Too many changes of caregiver this month.
+2018,CL0539,2026-10-07,3,The caregiver did not come and we had to stay home from work. Billing is confusing and the amount was wrong.
+2019,CL0539,2026-11-06,4,Always on time and very professional.
+2020,CL0540,2026-02-04,5,Excellent care after the operation.
+2021,CL0540,2026-07-07,5,"Good service, the attendant is helpful."
+2022,CL0540,2026-08-05,5,The nurse is skilled and polite. We recommend this service.
+2023,CL0540,2026-09-06,4,Always on time and very professional.
+2024,CL0541,2026-04-01,5,The caregiver is very caring and kind with my mother.
+2025,CL0541,2026-05-02,5,Excellent care after the operation.
+2026,CL0541,2026-07-03,4,Always on time and very professional.
+2027,CL0541,2026-10-07,4,The caregiver is very caring and kind with my mother.
+2028,CL0541,2026-11-02,5,Excellent care after the operation.
+2029,CL0542,2026-12-02,1,The nurse is skilled and polite. We recommend this service. The caregiver did not come and we had to stay home from work. Billing is confusing and the amount was wrong.
+2030,CL0543,2026-08-02,4,Excellent care after the operation.
+2031,CL0543,2026-12-05,4,Too many changes of caregiver this month.
+2032,CL0544,2026-05-04,4,Excellent care after the operation.
+2033,CL0544,2026-08-07,4,Excellent care after the operation. The attendant arrived one hour late again.
+2034,CL0544,2026-09-06,4,The nurse is skilled and polite. We recommend this service.
+2035,CL0545,2026-04-05,4,"Good service, the attendant is helpful."
+2036,CL0545,2026-05-02,2,The caregiver did not come and we had to stay home from work. The new attendant does not know my mother's routine.
+2037,CL0545,2026-07-06,4,Nobody came on two days and no one informed us.
+2038,CL0546,2026-05-02,3,The new attendant does not know my mother's routine.
+2039,CL0547,2026-08-04,4,My father is happy with the nurse. Thank you.
+2040,CL0547,2026-12-06,5,Always on time and very professional.
+2041,CL0548,2026-07-01,5,Always on time and very professional.
+2042,CL0549,2026-11-02,3,The new attendant does not know my mother's routine.
+2043,CL0549,2026-12-07,2,"Please make sure the nurse comes on time, she is often late. Too many changes of caregiver this month."
+2044,CL0550,2026-11-03,5,My father is happy with the nurse. Thank you.
+2045,CL0551,2026-11-06,3,Too many changes of caregiver this month.
+2046,CL0551,2026-12-06,3,Too many changes of caregiver this month.
+2047,CL0552,2026-08-03,3,The new attendant does not know my mother's routine.
+2048,CL0552,2026-09-04,4,The attendant arrived one hour late again.
+2049,CL0553,2026-04-06,3,Service is okay.
+2050,CL0553,2026-07-05,3,The nurse is skilled and polite. We recommend this service. The attendant arrived one hour late again.
+2051,CL0556,2026-08-05,3,"Excellent care after the operation. Please make sure the nurse comes on time, she is often late."
+2052,CL0556,2026-09-05,5,Always on time and very professional.
+2053,CL0556,2026-12-04,5,The caregiver is very caring and kind with my mother.
+2054,CL0557,2026-02-01,4,The caregiver is very caring and kind with my mother. The attendant arrived one hour late again.
+2055,CL0557,2026-04-03,2,The caregiver did not come and we had to stay home from work. The caregiver comes late almost every day because of traffic.
+2056,CL0557,2026-06-03,2,The caregiver is very caring and kind with my mother. The new attendant does not know my mother's routine.
+2057,CL0557,2026-08-02,5,The nurse is skilled and polite. We recommend this service.
+2058,CL0558,2026-03-06,3,Service is okay.
+2059,CL0558,2026-05-01,4,"Good service, the attendant is helpful."
+2060,CL0559,2026-06-04,5,Always on time and very professional.
+2061,CL0561,2026-12-02,5,"Good service, the attendant is helpful."
+2062,CL0562,2026-10-01,5,"Good service, the attendant is helpful."
+2063,CL0563,2026-03-07,5,The caregiver is very caring and kind with my mother.
+2064,CL0563,2026-08-05,5,"Good service, the attendant is helpful."
+2065,CL0563,2026-10-07,4,The nurse is skilled and polite. We recommend this service.
+2066,CL0563,2026-12-03,5,The nurse is skilled and polite. We recommend this service.
+2067,CL0564,2026-05-03,5,"Good service, the attendant is helpful."
+2068,CL0565,2026-08-02,5,The caregiver is very caring and kind with my mother.
+2069,CL0565,2026-12-03,4,The caregiver is very caring and kind with my mother. Too many changes of caregiver this month.
+2070,CL0567,2026-08-07,5,The caregiver is very caring and kind with my mother.
+2071,CL0567,2026-10-04,4,Always on time and very professional.
+2072,CL0567,2026-11-01,3,Average experience this month.
+2073,CL0567,2026-12-02,4,The nurse is skilled and polite. We recommend this service.
+2074,CL0568,2026-09-06,5,My father is happy with the nurse. Thank you.
+2075,CL0568,2026-11-03,3,No comments.
+2076,CL0569,2026-11-06,5,The caregiver is very caring and kind with my mother.
+2077,CL0570,2026-02-01,5,Excellent care after the operation.
+2078,CL0570,2026-03-01,3,The caregiver is very caring and kind with my mother. The attendant arrived one hour late again.
+2079,CL0570,2026-05-06,5,Excellent care after the operation.
+2080,CL0570,2026-06-05,5,The caregiver is very caring and kind with my mother.
+2081,CL0571,2026-04-03,3,Always on time and very professional. The attendant arrived one hour late again.
+2082,CL0571,2026-05-06,3,The new attendant does not know my mother's routine.
+2083,CL0571,2026-07-03,4,The new attendant does not know my mother's routine.
+2084,CL0571,2026-08-01,2,The caregiver did not come and we had to stay home from work. Too many changes of caregiver this month.
+2085,CL0572,2026-06-04,4,Always on time and very professional.
+2086,CL0572,2026-07-05,5,Excellent care after the operation.
+2087,CL0572,2026-10-05,5,The nurse is skilled and polite. We recommend this service.
+2088,CL0572,2026-11-05,5,Always on time and very professional.
+2089,CL0573,2026-01-01,4,My father is happy with the nurse. Thank you.
+2090,CL0573,2026-04-02,4,During Eid nobody came for three days.
+2091,CL0573,2026-05-02,4,Always on time and very professional.
+2092,CL0573,2026-06-02,4,The nurse is skilled and polite. We recommend this service.
+2093,CL0573,2026-08-01,2,The attendant arrived one hour late again. Too many changes of caregiver this month.
+2094,CL0573,2026-10-02,5,Always on time and very professional.
+2095,CL0574,2026-09-02,4,The caregiver is very caring and kind with my mother.
+2096,CL0575,2026-05-04,5,The caregiver is very caring and kind with my mother.
+2097,CL0575,2026-08-03,3,The attendant arrived one hour late again. The new attendant does not know my mother's routine.
+2098,CL0576,2026-06-06,5,My father is happy with the nurse. Thank you.
+2099,CL0576,2026-07-01,4,Excellent care after the operation.
+2100,CL0576,2026-08-01,3,Average experience this month.
+2101,CL0576,2026-09-01,5,Always on time and very professional.
+2102,CL0576,2026-11-07,5,The caregiver is very caring and kind with my mother.
+2103,CL0576,2026-12-02,3,No comments.
+2104,CL0577,2026-06-07,5,Always on time and very professional.
+2105,CL0577,2026-10-02,4,The caregiver comes late almost every day because of traffic.
+2106,CL0577,2026-11-02,5,Always on time and very professional.
+2107,CL0577,2026-12-03,3,The caregiver is very caring and kind with my mother. Nobody came on two days and no one informed us.
+2108,CL0578,2026-09-03,3,The invoice had wrong hours.
+2109,CL0578,2026-10-06,3,Average experience this month.
+2110,CL0579,2026-12-06,3,Average experience this month.
+2111,CL0580,2026-06-07,3,The caregiver went home for Eid and no replacement came.
+2112,CL0580,2026-09-06,4,The attendant arrived one hour late again.
+2113,CL0580,2026-11-03,4,The caregiver is very caring and kind with my mother.
+2114,CL0581,2026-03-03,4,Always on time and very professional.
+2115,CL0581,2026-07-07,3,Service is okay.
+2116,CL0583,2026-06-06,4,During Eid nobody came for three days.
+2117,CL0583,2026-07-02,5,"Good service, the attendant is helpful."
+2118,CL0584,2026-05-05,3,Average experience this month.
+2119,CL0584,2026-07-03,4,"Good service, the attendant is helpful."
+2120,CL0584,2026-09-04,5,Excellent care after the operation.
+2121,CL0584,2026-12-04,5,"Good service, the attendant is helpful."
+2122,CL0585,2026-05-02,5,"Good service, the attendant is helpful."
+2123,CL0585,2026-09-05,3,The caregiver did not come and we had to stay home from work.
+2124,CL0585,2026-11-04,4,"My father is happy with the nurse. Thank you. Please make sure the nurse comes on time, she is often late."
+2125,CL0585,2026-12-05,4,The attendant arrived one hour late again.
+2126,CL0586,2026-03-03,3,The new attendant does not know my mother's routine.
+2127,CL0586,2026-04-04,3,During Eid nobody came for three days.
+2128,CL0586,2026-09-02,2,Always on time and very professional. The caregiver did not come and we had to stay home from work. Too many changes of caregiver this month.
+2129,CL0587,2026-08-06,5,The caregiver is very caring and kind with my mother.
+2130,CL0588,2026-12-03,3,The attendant was absent without notice.
+2131,CL0589,2026-07-03,2,The attendant arrived one hour late again. The new attendant does not know my mother's routine.
+2132,CL0589,2026-09-05,3,Too many changes of caregiver this month.
+2133,CL0590,2026-02-06,5,My father is happy with the nurse. Thank you.
+2134,CL0590,2026-04-01,2,During Eid nobody came for three days. Too many changes of caregiver this month.
+2135,CL0590,2026-08-05,3,The new attendant does not know my mother's routine.
+2136,CL0590,2026-09-01,3,Average experience this month.
+2137,CL0590,2026-12-01,5,My father is happy with the nurse. Thank you.
+2138,CL0591,2026-01-07,4,The caregiver is very caring and kind with my mother.
+2139,CL0591,2026-03-01,4,The caregiver is very caring and kind with my mother.
+2140,CL0591,2026-05-02,4,The new attendant does not know my mother's routine.
+2141,CL0591,2026-12-05,4,The new attendant does not know my mother's routine.
+2142,CL0592,2026-04-02,5,My father is happy with the nurse. Thank you.
+2143,CL0592,2026-08-05,3,Average experience this month.
+2144,CL0593,2026-02-05,5,My father is happy with the nurse. Thank you.
+2145,CL0593,2026-03-03,5,Always on time and very professional.
+2146,CL0594,2026-07-04,3,Excellent care after the operation. The attendant arrived one hour late again.
+2147,CL0594,2026-11-04,5,My father is happy with the nurse. Thank you.
+2148,CL0595,2026-03-04,5,"Good service, the attendant is helpful."
+2149,CL0595,2026-04-02,4,"Good service, the attendant is helpful. The new attendant does not know my mother's routine."
+2150,CL0595,2026-07-01,4,Always on time and very professional.
+2151,CL0596,2026-12-07,3,The new attendant does not know my mother's routine.
+2152,CL0597,2026-10-07,3,Service is okay.
+2153,CL0597,2026-11-02,5,"Good service, the attendant is helpful."
+2154,CL0598,2026-04-03,3,The invoice had wrong hours.
+2155,CL0598,2026-08-03,2,"Excellent care after the operation. Please make sure the nurse comes on time, she is often late."
+2156,CL0598,2026-11-03,3,The nurse is skilled and polite. We recommend this service. Too many changes of caregiver this month.
+2157,CL0600,2026-12-04,3,Service is okay.
+2158,CL0601,2026-09-01,4,The attendant was absent without notice.
+2159,CL0602,2026-04-01,4,The new attendant does not know my mother's routine.
+2160,CL0602,2026-10-04,4,The nurse is skilled and polite. We recommend this service. Too many changes of caregiver this month.
+2161,CL0602,2026-12-01,3,No comments.
+2162,CL0603,2026-10-05,3,No comments.
+2163,CL0603,2026-12-01,3,The invoice had wrong hours.
+2164,CL0604,2026-05-05,3,The caregiver comes late almost every day because of traffic.
+2165,CL0604,2026-06-04,3,The caregiver went home for Eid and no replacement came.
+2166,CL0605,2026-10-07,3,The new attendant does not know my mother's routine.
+2167,CL0605,2026-11-03,4,Excellent care after the operation.
+2168,CL0606,2026-04-05,3,Average experience this month.
+2169,CL0606,2026-06-03,4,The new attendant does not know my mother's routine.
+2170,CL0606,2026-09-02,2,"Please make sure the nurse comes on time, she is often late. The invoice had wrong hours."
+2171,CL0606,2026-11-01,4,The nurse is skilled and polite. We recommend this service. The new attendant does not know my mother's routine.
+2172,CL0606,2026-12-02,4,The nurse is skilled and polite. We recommend this service. The caregiver comes late almost every day because of traffic.
+2173,CL0607,2026-11-01,5,The caregiver is very caring and kind with my mother.
+2174,CL0609,2026-03-06,4,The caregiver is very caring and kind with my mother.
+2175,CL0609,2026-06-01,4,During Eid nobody came for three days.
+2176,CL0610,2026-05-07,5,My father is happy with the nurse. Thank you.
+2177,CL0610,2026-09-01,3,The nurse is skilled and polite. We recommend this service. The attendant was absent without notice.
+2178,CL0610,2026-10-01,4,The nurse is skilled and polite. We recommend this service. The new attendant does not know my mother's routine.
+2179,CL0610,2026-11-03,4,Billing is confusing and the amount was wrong.
+2180,CL0611,2026-05-06,2,Too many changes of caregiver this month.
+2181,CL0611,2026-07-06,4,The caregiver is very caring and kind with my mother.
+2182,CL0611,2026-11-05,4,"The caregiver is very caring and kind with my mother. Please make sure the nurse comes on time, she is often late."
+2183,CL0611,2026-12-02,5,Always on time and very professional.
+2184,CL0612,2026-02-07,4,"Good service, the attendant is helpful."
+2185,CL0612,2026-04-04,4,The new attendant does not know my mother's routine.
+2186,CL0612,2026-07-05,2,"Please make sure the nurse comes on time, she is often late. Too many changes of caregiver this month."
+2187,CL0612,2026-11-07,4,The new attendant does not know my mother's routine.
+2188,CL0613,2026-06-03,5,"Good service, the attendant is helpful."
+2189,CL0613,2026-08-05,3,Billing is confusing and the amount was wrong.
+2190,CL0613,2026-10-06,5,Excellent care after the operation.
+2191,CL0613,2026-11-07,3,The new attendant does not know my mother's routine.
+2192,CL0614,2026-08-01,4,The caregiver is very caring and kind with my mother.
+2193,CL0615,2026-04-02,5,Excellent care after the operation.
+2194,CL0615,2026-06-04,4,Always on time and very professional.
+2195,CL0616,2026-04-07,3,During Eid nobody came for three days.
+2196,CL0616,2026-06-04,4,My father is happy with the nurse. Thank you.
+2197,CL0616,2026-07-04,3,Excellent care after the operation. Too many changes of caregiver this month.
+2198,CL0616,2026-08-07,3,No comments.
+2199,CL0616,2026-11-01,5,My father is happy with the nurse. Thank you.
+2200,CL0617,2026-02-04,5,The caregiver is very caring and kind with my mother.
+2201,CL0617,2026-05-05,4,The caregiver is very caring and kind with my mother.
+2202,CL0617,2026-12-07,5,My father is happy with the nurse. Thank you.
+2203,CL0618,2026-06-05,4,Excellent care after the operation.
+2204,CL0618,2026-08-03,5,The nurse is skilled and polite. We recommend this service.
+2205,CL0618,2026-12-01,3,Service is okay.
+2206,CL0619,2026-02-07,3,Excellent care after the operation.
+2207,CL0619,2026-05-01,3,Always on time and very professional. Too many changes of caregiver this month.
+2208,CL0619,2026-06-05,4,The nurse is skilled and polite. We recommend this service.
+2209,CL0619,2026-07-02,5,My father is happy with the nurse. Thank you.
+2210,CL0619,2026-08-03,3,My father is happy with the nurse. Thank you. The caregiver comes late almost every day because of traffic.
+2211,CL0620,2026-08-02,5,Always on time and very professional.
+2212,CL0620,2026-11-07,3,"Please make sure the nurse comes on time, she is often late. The new attendant does not know my mother's routine."
+2213,CL0622,2026-02-03,3,Too many changes of caregiver this month.
+2214,CL0622,2026-03-07,5,"Good service, the attendant is helpful."
+2215,CL0622,2026-04-07,5,Always on time and very professional.
+2216,CL0622,2026-08-03,4,"Good service, the attendant is helpful."
+2217,CL0623,2026-03-06,2,"Please make sure the nurse comes on time, she is often late. Too many changes of caregiver this month."
+2218,CL0623,2026-08-03,5,"Good service, the attendant is helpful."
+2219,CL0623,2026-10-01,2,The caregiver is very caring and kind with my mother. The attendant arrived one hour late again. The new attendant does not know my mother's routine.
+2220,CL0624,2026-05-07,5,The nurse is skilled and polite. We recommend this service.
+2221,CL0624,2026-07-03,4,The attendant arrived one hour late again.
+2222,CL0624,2026-08-03,5,My father is happy with the nurse. Thank you.
+2223,CL0624,2026-10-02,3,The new attendant does not know my mother's routine.
+2224,CL0625,2026-08-05,5,"Good service, the attendant is helpful."
+2225,CL0625,2026-09-03,2,The new attendant does not know my mother's routine.
+2226,CL0626,2026-12-06,4,Too many changes of caregiver this month.
+2227,CL0627,2026-05-07,3,No comments.
+2228,CL0627,2026-07-03,4,The nurse is skilled and polite. We recommend this service.
+2229,CL0627,2026-09-02,4,The caregiver is very caring and kind with my mother.
+2230,CL0628,2026-01-07,4,My father is happy with the nurse. Thank you.
+2231,CL0628,2026-03-06,5,The nurse is skilled and polite. We recommend this service.
+2232,CL0628,2026-06-06,4,Too many changes of caregiver this month.
+2233,CL0628,2026-07-03,5,The caregiver is very caring and kind with my mother.
+2234,CL0628,2026-09-06,5,The nurse is skilled and polite. We recommend this service.
+2235,CL0630,2026-06-06,5,The nurse is skilled and polite. We recommend this service.
+2236,CL0630,2026-11-05,3,The caregiver comes late almost every day because of traffic. Too many changes of caregiver this month.
+2237,CL0631,2026-04-03,5,The caregiver is very caring and kind with my mother.
+2238,CL0631,2026-05-03,5,Always on time and very professional.
+2239,CL0631,2026-06-05,3,The caregiver went home for Eid and no replacement came. Billing is confusing and the amount was wrong.
+2240,CL0631,2026-08-01,5,My father is happy with the nurse. Thank you.
+2241,CL0632,2026-12-05,5,"Good service, the attendant is helpful."
+2242,CL0633,2026-08-04,5,Always on time and very professional.
+2243,CL0635,2026-10-06,4,The caregiver is very caring and kind with my mother.
+2244,CL0635,2026-11-07,3,Service is okay.
+2245,CL0636,2026-06-06,5,Always on time and very professional.
+2246,CL0636,2026-10-06,3,Excellent care after the operation. The attendant arrived one hour late again.
+2247,CL0637,2026-07-04,5,The nurse is skilled and polite. We recommend this service.
+2248,CL0638,2026-08-01,5,Excellent care after the operation.
+2249,CL0638,2026-09-04,3,My father is happy with the nurse. Thank you. The attendant was absent without notice.
+2250,CL0638,2026-12-07,2,Nobody came on two days and no one informed us. Too many changes of caregiver this month.
+2251,CL0639,2026-12-01,5,My father is happy with the nurse. Thank you.
+2252,CL0640,2026-12-06,4,The attendant arrived one hour late again.
+2253,CL0642,2026-11-03,4,Always on time and very professional.
+2254,CL0643,2026-10-01,4,"Good service, the attendant is helpful."
+2255,CL0643,2026-11-07,3,"Good service, the attendant is helpful. The caregiver did not come and we had to stay home from work."
+2256,CL0644,2026-10-02,3,Average experience this month.
+2257,CL0645,2026-06-06,4,The caregiver is very caring and kind with my mother.
+2258,CL0645,2026-07-04,4,Always on time and very professional. The caregiver comes late almost every day because of traffic.
+2259,CL0646,2026-10-02,3,Average experience this month.
+2260,CL0647,2026-09-05,3,"Please make sure the nurse comes on time, she is often late."
+2261,CL0648,2026-10-06,5,The nurse is skilled and polite. We recommend this service.
+2262,CL0648,2026-12-03,5,My father is happy with the nurse. Thank you.
+2263,CL0649,2026-06-05,3,Too many changes of caregiver this month.
+2264,CL0650,2026-02-04,5,The caregiver is very caring and kind with my mother.
+2265,CL0650,2026-04-02,4,My father is happy with the nurse. Thank you.
+2266,CL0650,2026-06-06,4,The nurse is skilled and polite. We recommend this service. The caregiver did not come and we had to stay home from work.
+2267,CL0650,2026-07-05,5,Excellent care after the operation.
+2268,CL0650,2026-08-02,4,Excellent care after the operation.
+2269,CL0650,2026-09-05,3,No comments.
+2270,CL0650,2026-12-05,4,The caregiver comes late almost every day because of traffic.
+2271,CL0651,2026-03-01,4,Excellent care after the operation.
+2272,CL0651,2026-04-04,5,Excellent care after the operation.
+2273,CL0651,2026-11-01,3,No comments.
+2274,CL0652,2026-07-06,4,"Please make sure the nurse comes on time, she is often late."
+2275,CL0652,2026-09-05,4,Always on time and very professional. Too many changes of caregiver this month.
+2276,CL0653,2026-05-05,5,The caregiver is very caring and kind with my mother.
+2277,CL0653,2026-07-04,5,The caregiver is very caring and kind with my mother.
+2278,CL0653,2026-08-04,5,Excellent care after the operation.
+2279,CL0653,2026-10-03,4,The caregiver is very caring and kind with my mother.
+2280,CL0654,2026-12-05,4,The caregiver is very caring and kind with my mother.
+2281,CL0655,2026-10-05,4,"Please make sure the nurse comes on time, she is often late."
+2282,CL0655,2026-11-01,3,Billing is confusing and the amount was wrong.
+2283,CL0658,2026-10-05,4,The caregiver is very caring and kind with my mother. Too many changes of caregiver this month.
+2284,CL0660,2026-03-04,4,Always on time and very professional.
+2285,CL0660,2026-05-03,5,"Good service, the attendant is helpful."
+2286,CL0660,2026-08-06,4,"Good service, the attendant is helpful."
+2287,CL0661,2026-08-01,5,My father is happy with the nurse. Thank you.
+2288,CL0661,2026-09-06,5,"Good service, the attendant is helpful."
+2289,CL0661,2026-10-07,3,The caregiver comes late almost every day because of traffic.
+2290,CL0662,2026-07-04,3,The invoice had wrong hours.
+2291,CL0662,2026-11-02,4,My father is happy with the nurse. Thank you.
+2292,CL0662,2026-12-04,5,Always on time and very professional.
+2293,CL0663,2026-05-04,4,"Good service, the attendant is helpful."
+2294,CL0663,2026-06-07,4,Excellent care after the operation.
+2295,CL0663,2026-08-06,4,The new attendant does not know my mother's routine.
+2296,CL0663,2026-09-03,3,The nurse is skilled and polite. We recommend this service. The caregiver comes late almost every day because of traffic.
+2297,CL0663,2026-10-05,5,The caregiver is very caring and kind with my mother.
+2298,CL0663,2026-11-03,4,The nurse is skilled and polite. We recommend this service.
+2299,CL0664,2026-03-04,2,The attendant arrived one hour late again. The new attendant does not know my mother's routine.
+2300,CL0664,2026-05-01,3,The caregiver comes late almost every day because of traffic.
+2301,CL0664,2026-06-04,3,No comments.
+2302,CL0664,2026-09-03,3,The caregiver comes late almost every day because of traffic. The new attendant does not know my mother's routine.
+2303,CL0664,2026-11-07,2,"The caregiver is very caring and kind with my mother. Please make sure the nurse comes on time, she is often late. Too many changes of caregiver this month."
+2304,CL0664,2026-12-05,3,"Excellent care after the operation. Please make sure the nurse comes on time, she is often late."
+2305,CL0666,2026-09-02,5,Excellent care after the operation.
+2306,CL0666,2026-10-06,5,Always on time and very professional.
+2307,CL0667,2026-04-05,3,Too many changes of caregiver this month.
+2308,CL0667,2026-05-07,5,The nurse is skilled and polite. We recommend this service.
+2309,CL0669,2026-12-02,4,The nurse is skilled and polite. We recommend this service. The new attendant does not know my mother's routine.
+2310,CL0670,2026-12-05,3,The attendant arrived one hour late again.
+2311,CL0671,2026-08-04,3,The invoice had wrong hours.
+2312,CL0671,2026-11-07,2,"The caregiver is very caring and kind with my mother. Please make sure the nurse comes on time, she is often late. The new attendant does not know my mother's routine."
+2313,CL0671,2026-12-03,4,Always on time and very professional.
+2314,CL0673,2026-07-01,3,No comments.
+2315,CL0673,2026-08-01,4,The caregiver comes late almost every day because of traffic.
+2316,CL0674,2026-05-02,5,The nurse is skilled and polite. We recommend this service.
+2317,CL0674,2026-08-06,5,My father is happy with the nurse. Thank you.
+2318,CL0677,2026-02-01,5,Excellent care after the operation.
+2319,CL0677,2026-03-05,5,My father is happy with the nurse. Thank you.
+2320,CL0677,2026-05-02,3,The new attendant does not know my mother's routine.
+2321,CL0677,2026-07-03,3,Service is okay.
+2322,CL0677,2026-09-05,4,The caregiver is very caring and kind with my mother.
+2323,CL0678,2026-12-01,4,"Good service, the attendant is helpful."
+2324,CL0679,2026-08-03,3,Excellent care after the operation.
+2325,CL0679,2026-09-01,5,Always on time and very professional.
+2326,CL0679,2026-11-03,4,The new attendant does not know my mother's routine.
+2327,CL0680,2026-11-02,4,Excellent care after the operation.
+2328,CL0680,2026-12-07,5,Always on time and very professional.
+2329,CL0681,2026-08-03,5,"Good service, the attendant is helpful."
+2330,CL0681,2026-09-02,5,Excellent care after the operation.
+2331,CL0682,2026-12-01,3,Too many changes of caregiver this month.
+2332,CL0683,2026-11-03,5,My father is happy with the nurse. Thank you.
+2333,CL0683,2026-12-05,5,Excellent care after the operation.
+2334,CL0684,2026-03-02,5,"Good service, the attendant is helpful."
+2335,CL0685,2026-06-06,5,"Good service, the attendant is helpful."
+2336,CL0685,2026-09-04,5,The caregiver is very caring and kind with my mother.
+2337,CL0685,2026-10-06,3,Service is okay.
+2338,CL0685,2026-11-04,4,Always on time and very professional.
+2339,CL0686,2026-12-06,5,My father is happy with the nurse. Thank you.
+2340,CL0687,2026-05-04,5,The nurse is skilled and polite. We recommend this service. The attendant arrived one hour late again.
+2341,CL0687,2026-11-01,3,Average experience this month.
+2342,CL0687,2026-12-02,3,"Please make sure the nurse comes on time, she is often late. Too many changes of caregiver this month."
+2343,CL0688,2026-06-05,5,Always on time and very professional.
+2344,CL0688,2026-09-06,4,"Please make sure the nurse comes on time, she is often late."
+2345,CL0689,2026-04-01,4,"Good service, the attendant is helpful."
+2346,CL0689,2026-06-07,3,No comments.
+2347,CL0689,2026-08-01,4,The caregiver is very caring and kind with my mother.
+2348,CL0690,2026-10-04,4,The new attendant does not know my mother's routine.
+2349,CL0690,2026-11-01,4,The nurse is skilled and polite. We recommend this service.
+2350,CL0691,2026-08-02,5,The caregiver is very caring and kind with my mother.
+2351,CL0691,2026-09-05,3,Excellent care after the operation. The attendant arrived one hour late again.
+2352,CL0691,2026-10-02,5,"Good service, the attendant is helpful."
+2353,CL0691,2026-12-07,4,The invoice had wrong hours.
+2354,CL0692,2026-08-03,4,Excellent care after the operation.
+2355,CL0692,2026-09-07,5,The caregiver is very caring and kind with my mother.
+2356,CL0693,2026-12-04,4,Always on time and very professional.
+2357,CL0694,2026-01-03,5,Excellent care after the operation.
+2358,CL0694,2026-03-01,5,Excellent care after the operation.
+2359,CL0694,2026-04-07,5,Always on time and very professional.
+2360,CL0694,2026-07-04,3,Billing is confusing and the amount was wrong.
+2361,CL0694,2026-09-06,5,Excellent care after the operation.
+2362,CL0695,2026-04-02,3,Average experience this month.
+2363,CL0695,2026-05-07,4,My father is happy with the nurse. Thank you.
+2364,CL0695,2026-07-02,4,The nurse is skilled and polite. We recommend this service.
+2365,CL0695,2026-12-06,5,Excellent care after the operation.
+2366,CL0696,2026-05-06,5,Always on time and very professional.
+2367,CL0696,2026-06-04,1,Excellent care after the operation. The caregiver went home for Eid and no replacement came. The attendant arrived one hour late again. Too many changes of caregiver this month.
+2368,CL0696,2026-08-03,3,Service is okay.
+2369,CL0696,2026-10-06,4,The caregiver is very caring and kind with my mother. The caregiver did not come and we had to stay home from work.
+2370,CL0696,2026-11-03,2,The caregiver comes late almost every day because of traffic. The new attendant does not know my mother's routine.
+2371,CL0697,2026-07-04,5,My father is happy with the nurse. Thank you.
+2372,CL0698,2026-08-02,4,My father is happy with the nurse. Thank you.
+2373,CL0698,2026-09-03,5,The nurse is skilled and polite. We recommend this service.
+2374,CL0700,2026-09-01,2,The caregiver is very caring and kind with my mother. The attendant arrived one hour late again. Too many changes of caregiver this month.
+2375,CL0700,2026-10-05,4,The caregiver comes late almost every day because of traffic.
+2376,CL0701,2026-02-05,4,The nurse is skilled and polite. We recommend this service.
+2377,CL0701,2026-04-02,5,Always on time and very professional.
+2378,CL0701,2026-07-01,5,The caregiver is very caring and kind with my mother.
+2379,CL0701,2026-08-03,4,The nurse is skilled and polite. We recommend this service.
+2380,CL0702,2026-11-04,5,My father is happy with the nurse. Thank you.
+2381,CL0703,2026-05-05,3,No comments.
+2382,CL0703,2026-11-06,3,The caregiver is very caring and kind with my mother. The caregiver comes late almost every day because of traffic. The new attendant does not know my mother's routine.
+2383,CL0704,2026-12-02,2,The attendant was absent without notice.
+2384,CL0705,2026-10-05,5,The caregiver is very caring and kind with my mother.
+2385,CL0705,2026-12-02,4,"Good service, the attendant is helpful."
+2386,CL0706,2026-09-06,3,"Please make sure the nurse comes on time, she is often late."
+2387,CL0706,2026-10-04,5,My father is happy with the nurse. Thank you.
+2388,CL0706,2026-12-06,4,Always on time and very professional.
+2389,CL0708,2026-11-07,5,Excellent care after the operation.
+2390,CL0711,2026-11-03,5,My father is happy with the nurse. Thank you.
+2391,CL0712,2026-10-05,4,The nurse is skilled and polite. We recommend this service.
+2392,CL0712,2026-11-04,4,The new attendant does not know my mother's routine.
+2393,CL0714,2026-10-02,5,"Good service, the attendant is helpful."
+2394,CL0715,2026-11-03,3,Service is okay.
+2395,CL0716,2026-05-04,4,My father is happy with the nurse. Thank you.
+2396,CL0716,2026-07-02,3,Service is okay.
+2397,CL0716,2026-08-05,4,Always on time and very professional.
+2398,CL0716,2026-09-02,3,Average experience this month.
+2399,CL0717,2026-09-03,5,Always on time and very professional.
+2400,CL0719,2026-01-01,3,The caregiver comes late almost every day because of traffic.
+2401,CL0719,2026-06-02,2,During Eid nobody came for three days. The new attendant does not know my mother's routine.
+2402,CL0719,2026-07-03,2,The caregiver comes late almost every day because of traffic. Too many changes of caregiver this month.
+2403,CL0719,2026-08-05,3,The attendant arrived one hour late again. Too many changes of caregiver this month.
+2404,CL0719,2026-10-01,4,The caregiver comes late almost every day because of traffic.
+2405,CL0719,2026-11-07,4,"Good service, the attendant is helpful."
+2406,CL0720,2026-06-01,3,Too many changes of caregiver this month.
+2407,CL0720,2026-11-04,3,Nobody came on two days and no one informed us.

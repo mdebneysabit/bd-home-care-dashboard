@@ -1,0 +1,4 @@
+care_type,n,correlation_r,slope_bdt_per_hour,intercept_bdt,r_squared
+Home nursing,1964,0.986,335.6,-289.0,0.971
+Post-hospital care,1128,0.981,271.3,464.0,0.961
+Elderly attendant care,3823,0.985,210.5,-169.0,0.97

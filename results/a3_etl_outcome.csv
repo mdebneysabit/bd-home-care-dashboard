@@ -1,0 +1,7 @@
+outcome,rows
+Loaded into clients,720
+Merged (duplicate registration),27
+Rejected: City outside service area,4
+Rejected: Missing city,4
+Rejected: Missing payer,4
+Rejected: Weekly hours out of range,4

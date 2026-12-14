@@ -1,0 +1,4 @@
+forecast_month,forecast_hours,trend_hours_per_month,r_squared
+2026-12,52876.0,210.0,0.215
+2027-01,53086.0,210.0,0.215
+2027-02,53296.0,210.0,0.215

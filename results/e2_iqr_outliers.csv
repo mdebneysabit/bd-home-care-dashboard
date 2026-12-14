@@ -1,0 +1,4 @@
+care_type,lower_fence,upper_fence,invoices,high_outliers,low_outliers,max_invoice
+Elderly attendant care,-17662.0,53421.0,3823,0,0,49156.0
+Home nursing,-31393.0,90422.0,1964,0,0,81878.0
+Post-hospital care,-18177.0,66472.0,1128,3,0,69465.0

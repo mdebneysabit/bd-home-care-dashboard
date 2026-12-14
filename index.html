@@ -1,0 +1,583 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bangladesh Home-Care BI Dashboard (synthetic data)</title>
+<meta name="description" content="Business intelligence project: SQL, data warehouse and dashboard for a fictional home-care agency in Dhaka, Chattogram, Sylhet and Khulna. Synthetic data.">
+<style>
+:root {
+  color-scheme: light;
+  --bg: #f4f5f7; --surface: #ffffff; --text: #191919; --text2: #666666; --border: #e2e4e8;
+  --grid: #ececec; --axis: #c4c4c4; --accent: #1757ac; --chip: #eef3fb;
+  --s1: #257de0; --s2: #f47230; --s3: #00b894; --s4: #f2a600;
+  --pos: #257de0; --neu: #b4b4b4; --neg: #ec4647;
+  --good: #0aac23; --warn: #fbb315; --crit: #dc3c3d;
+}
+@media (prefers-color-scheme: dark) {
+  :root:where(:not([data-theme="light"])) {
+    color-scheme: dark;
+    --bg: #101010; --surface: #191919; --text: #efefef; --text2: #9c9c9c; --border: #2c2c2c;
+    --grid: #282828; --axis: #474747; --accent: #84b9f3; --chip: #1d2633;
+    --s1: #338ced; --s2: #e76624; --s3: #00a888; --s4: #d28e05;
+    --pos: #338ced; --neu: #666666; --neg: #eb6263;
+  }
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #101010; --surface: #191919; --text: #efefef; --text2: #9c9c9c; --border: #2c2c2c;
+  --grid: #282828; --axis: #474747; --accent: #84b9f3; --chip: #1d2633;
+  --s1: #338ced; --s2: #e76624; --s3: #00a888; --s4: #d28e05;
+  --pos: #338ced; --neu: #666666; --neg: #eb6263;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 14px/1.45 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+a { color: var(--accent); }
+.wrap { max-width: 1240px; margin: 0 auto; padding: 20px 20px 40px; }
+header.top { display: flex; flex-wrap: wrap; gap: 12px 24px; align-items: flex-end; justify-content: space-between; margin-bottom: 14px; }
+h1 { font-size: 24px; margin: 0 0 2px; letter-spacing: -0.01em; }
+h2.sec { font-size: 13px; text-transform: uppercase; letter-spacing: .06em; color: var(--text2); margin: 22px 0 10px; }
+.subtitle { color: var(--text2); margin: 0; }
+.badge { display: inline-block; font-size: 12px; font-weight: 600; padding: 2px 8px; border-radius: 999px; background: var(--chip); color: var(--accent); margin-left: 6px; vertical-align: 3px; }
+.toplinks { display: flex; gap: 14px; align-items: center; font-size: 13px; }
+button, select { font: inherit; color: var(--text); background: var(--surface); border: 1px solid var(--border); border-radius: 8px; padding: 6px 10px; }
+button { cursor: pointer; }
+button:hover { border-color: var(--axis); }
+.filters { position: sticky; top: 0; z-index: 5; display: flex; flex-wrap: wrap; gap: 10px 16px; align-items: center; background: var(--bg); padding: 10px 0; border-bottom: 1px solid var(--border); margin-bottom: 16px; }
+.filters label { display: flex; gap: 6px; align-items: center; color: var(--text2); font-size: 13px; }
+.filters .note { margin-left: auto; color: var(--text2); font-size: 12px; }
+.kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; margin-bottom: 16px; }
+.kpi { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 12px 14px; }
+.kpi .k { color: var(--text2); font-size: 12px; }
+.kpi .v { font-size: 25px; font-weight: 650; letter-spacing: -0.02em; margin-top: 2px; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.kpi .s { color: var(--text2); font-size: 12px; font-variant-numeric: tabular-nums; }
+.findings { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 14px 18px; margin-bottom: 6px; }
+.findings h2 { font-size: 15px; margin: 0 0 6px; }
+.findings ol { margin: 0; padding-left: 20px; }
+.findings li { margin: 3px 0; }
+.findings .muted { color: var(--text2); font-size: 12px; margin: 6px 0 0; }
+.grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+@media (max-width: 860px) { .grid { grid-template-columns: 1fr; } }
+.card { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 14px 16px 10px; min-width: 0; }
+.card .head { display: flex; gap: 10px; align-items: flex-start; justify-content: space-between; }
+.card h3 { font-size: 15px; margin: 0; }
+.card .sub { color: var(--text2); font-size: 12px; margin: 2px 0 6px; }
+.card .tbl { font-size: 12px; padding: 3px 9px; flex: none; }
+.legend { display: flex; flex-wrap: wrap; gap: 4px 14px; font-size: 12px; color: var(--text2); min-height: 18px; }
+.legend i { display: inline-block; width: 10px; height: 10px; border-radius: 3px; margin-right: 5px; vertical-align: -1px; }
+.legend .dash { width: 16px; height: 0; border-top: 2px dashed var(--s1); border-radius: 0; vertical-align: 3px; }
+.plot { min-height: 120px; }
+.plot svg { display: block; width: 100%; height: auto; overflow: visible; }
+svg .grid { stroke: var(--grid); stroke-width: 1; }
+svg .base { stroke: var(--axis); stroke-width: 1; }
+svg .ax { fill: var(--text2); font-size: 11px; }
+svg .cat { fill: var(--text); font-size: 12px; }
+svg .val { fill: var(--text); font-size: 11px; font-weight: 600; font-variant-numeric: tabular-nums; }
+svg .note { fill: var(--text2); font-size: 10.5px; }
+svg .line { fill: none; stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; }
+svg .fline { fill: none; stroke-width: 2; stroke-dasharray: 5 4; }
+svg .dot { stroke: var(--surface); stroke-width: 2; }
+svg .xhair { stroke: var(--text2); stroke-width: 1; stroke-dasharray: 3 3; }
+svg .hit { fill: transparent; cursor: crosshair; }
+svg .barhit { fill: transparent; }
+svg g.bar:hover .mark, svg .mark:hover { opacity: 0.85; }
+svg .cell { stroke: var(--surface); stroke-width: 2; }
+table.data { width: 100%; border-collapse: collapse; font-size: 12.5px; font-variant-numeric: tabular-nums; }
+table.data th, table.data td { padding: 5px 8px; border-bottom: 1px solid var(--border); text-align: right; }
+table.data th:first-child, table.data td:first-child { text-align: left; }
+table.data th { color: var(--text2); font-weight: 600; }
+.status { display: inline-flex; gap: 5px; align-items: center; white-space: nowrap; }
+.status b { display: inline-grid; place-items: center; width: 15px; height: 15px; border-radius: 50%; color: #fff; font-size: 10px; }
+.empty { color: var(--text2); padding: 30px 0; text-align: center; }
+.snap { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+@media (max-width: 860px) { .snap { grid-template-columns: 1fr; } }
+#tip { position: fixed; z-index: 20; pointer-events: none; background: var(--surface); color: var(--text); border: 1px solid var(--border); border-radius: 8px; padding: 7px 10px; font-size: 12.5px; box-shadow: 0 4px 16px rgba(0,0,0,.16); max-width: 290px; font-variant-numeric: tabular-nums; }
+#tip i { display: inline-block; width: 9px; height: 9px; border-radius: 2px; margin-right: 5px; }
+footer { color: var(--text2); font-size: 12.5px; margin-top: 22px; border-top: 1px solid var(--border); padding-top: 12px; }
+footer p { margin: 4px 0; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <div>
+      <h1>Bangladesh Home-Care BI Dashboard <span class="badge">Synthetic data</span></h1>
+      <p class="subtitle">A fictional home-care agency in Dhaka, Chattogram, Sylhet and Khulna &middot; visits, punctuality, billing, family feedback and caregivers &middot; December 2025 to November 2026 &middot; amounts in taka (Tk)</p>
+    </div>
+    <div class="toplinks">
+      <a href="https://github.com/mdebneysabit/bd-home-care-dashboard/blob/main/sql/04_analysis.sql">SQL queries</a>
+      <a href="https://github.com/mdebneysabit/bd-home-care-dashboard">Code</a>
+      <button id="theme" type="button" aria-label="Switch light or dark theme">Dark mode</button>
+    </div>
+  </header>
+
+  <div class="filters" role="group" aria-label="Filters">
+    <label>City <select id="f-city"></select></label>
+    <label>Payer type <select id="f-payer"></select></label>
+    <label>From <select id="f-from"></select></label>
+    <label>To <select id="f-to"></select></label>
+    <button id="f-reset" type="button">Reset</button>
+    <span class="note">Filters apply to every number and chart unless a card says otherwise.</span>
+  </div>
+
+  <section class="kpis" id="kpis" aria-label="Key numbers"></section>
+
+  <section class="findings" aria-label="Key findings">
+    <h2>What the SQL analysis found (full year, all cities)</h2>
+    <ol>
+      <li><b>Eid empties the schedule:</b> 13.5% of visits are missed during the Eid holiday windows against 2.5% on working days, as caregivers travel home. Chattogram misses the most visits overall (4.8% against 2.3&ndash;2.5% elsewhere).</li>
+      <li><b>Dhaka traffic makes caregivers late:</b> 16.9% of check-ins are over 15 minutes late against 8.6&ndash;9.1% in other cities, rising to 19.9% in the monsoon. Late arrivals cut care time, and Dhaka has the most clients getting under 85% of their agreed hours (14.4%).</li>
+      <li><b>Unverified app check-ins get invoices rejected:</b> 2.9% rejection when every check-in is GPS-verified, 10.6% with one unverified, 19.0% with two or more. Sylhet and Khulna, where mobile data is patchy, have the most unverified check-ins; fixing them all would recover about Tk 61 lakh a year.</li>
+      <li><b>Insurers pay slowest and reject most:</b> 49.6 days and 11.6% rejected, against 8.8 days and 3.9% for families paying themselves.</li>
+      <li><b>Sylhet and Khulna lose half their caregivers a year</b> (52% and 51% turnover against 25&ndash;28% in Dhaka and Chattogram).</li>
+      <li><b>Families notice:</b> 24.5% of feedback comments are negative; punctuality is the top complaint in Dhaka. The word-list sentiment score agrees with the star rating (r = 0.65).</li>
+    </ol>
+    <p class="muted">Every row is synthetic, generated by <code>data/generate.py</code> with these patterns planted on purpose; the SQL finds and measures them. Eid dates are approximate. No real agency, client or caregiver is shown.</p>
+  </section>
+
+  <h2 class="sec">Operations</h2>
+  <section class="grid" aria-label="Operations charts">
+    <article class="card" id="c-hours">
+      <div class="head"><div><h3>Care hours delivered per month</h3><p class="sub">Check-in to check-out on completed visits; dashed line is a linear-trend forecast for the next 3 months</p></div><button class="tbl" type="button">Table</button></div>
+      <div class="legend"></div><div class="plot"></div>
+    </article>
+    <article class="card" id="c-missed">
+      <div class="head"><div><h3>Missed-visit rate per month</h3><p class="sub">Visits the caregiver did not attend, as a share of scheduled visits</p></div><button class="tbl" type="button">Table</button></div>
+      <div class="legend"></div><div class="plot"></div>
+    </article>
+    <article class="card" id="c-missed-city">
+      <div class="head"><div><h3>Missed visits by city: Eid holidays vs other days</h3><p class="sub">Share of scheduled visits missed</p></div><button class="tbl" type="button">Table</button></div>
+      <div class="legend"></div><div class="plot"></div>
+    </article>
+    <article class="card" id="c-heat">
+      <div class="head"><div><h3>Late check-ins by city and Bangla season</h3><p class="sub">Completed visits where the check-in was over 15 minutes late; darker is worse</p></div><button class="tbl" type="button">Table</button></div>
+      <div class="legend"></div><div class="plot"></div>
+    </article>
+  </section>
+
+  <h2 class="sec">Billing and collection</h2>
+  <section class="grid" aria-label="Billing charts">
+    <article class="card" id="c-money">
+      <div class="head"><div><h3>Where each billed taka went, by payer type</h3><p class="sub">Share of the billed amount, by service month</p></div><button class="tbl" type="button">Table</button></div>
+      <div class="legend"></div><div class="plot"></div>
+    </article>
+    <article class="card" id="c-checkin">
+      <div class="head"><div><h3>Invoice rejection rate by unverified check-ins</h3><p class="sub">Monthly invoices grouped by how many of that month's check-ins failed GPS verification</p></div><button class="tbl" type="button">Table</button></div>
+      <div class="legend"></div><div class="plot"></div>
+    </article>
+    <article class="card" id="c-reasons">
+      <div class="head"><div><h3>Rejected invoices by reason</h3><p class="sub">Number of rejected invoices; hover for the taka at stake</p></div><button class="tbl" type="button">Table</button></div>
+      <div class="legend"></div><div class="plot"></div>
+    </article>
+    <article class="card" id="c-turnover">
+      <div class="head"><div><h3>Caregiver turnover by city</h3><p class="sub">Leavers during the year &divide; average headcount. Full year; only the city filter applies.</p></div><button class="tbl" type="button">Table</button></div>
+      <div class="legend"></div><div class="plot"></div>
+    </article>
+  </section>
+
+  <h2 class="sec">Family feedback (text analytics)</h2>
+  <section class="grid" aria-label="Feedback charts">
+    <article class="card" id="c-sentiment">
+      <div class="head"><div><h3>Feedback sentiment by city</h3><p class="sub">Each comment scored with a word list (positive minus negative words)</p></div><button class="tbl" type="button">Table</button></div>
+      <div class="legend"></div><div class="plot"></div>
+    </article>
+    <article class="card" id="c-themes">
+      <div class="head"><div><h3>Complaint themes in feedback</h3><p class="sub">Comments that mention each theme (keyword rules); one comment can mention several</p></div><button class="tbl" type="button">Table</button></div>
+      <div class="legend"></div><div class="plot"></div>
+    </article>
+  </section>
+
+  <h2 class="sec">Year-end reports</h2>
+  <section class="card" aria-label="Year-end tables">
+    <div class="head"><div><h3>KPI scorecard by city</h3><p class="sub">Full year against targets: missed &le; 3%, late &le; 10%, unverified &le; 3%, rejected &le; 5%. Filters do not apply.</p></div></div>
+    <div id="t-score"></div>
+    <div class="snap" style="margin-top:14px">
+      <div><p class="sub"><b>Client segments (RFM: recency, frequency, money paid)</b></p><div id="t-seg"></div></div>
+      <div><p class="sub"><b>Unpaid invoices by age</b> (pending on 10 December 2026)</p><div id="t-ar"></div>
+           <p class="sub" style="margin-top:12px"><b>Clients getting under 85% of agreed weekly hours</b> (full weeks only)</p><div id="t-under"></div></div>
+    </div>
+  </section>
+
+  <footer>
+    <p><b>How it was built:</b> messy registration data cleaned by a SQL ETL step (27 duplicates merged, 16 bad rows rejected) &rarr; PostgreSQL 16 operational tables (95,756 visits, 6,915 invoices, 2,407 feedback comments) &rarr; a star-schema data warehouse with a Bangladesh calendar dimension (Fri&ndash;Sat weekend, July&ndash;June fiscal year, six Bangla seasons, Eid and public holidays) &rarr; 31 analysis queries (statistics, OLAP roll-up and cube, RFM segmentation, text analytics, forecasting, what-if, k-anonymity) &rarr; 5 dashboard queries that pre-aggregate by month, city and payer type &rarr; this page, which re-adds those rows in your browser when a filter changes. Charts are hand-written SVG with no libraries.</p>
+    <p>Tk = Bangladeshi taka &middot; L = lakh (100,000) &middot; Cr = crore (10,000,000). Data are synthetic and for a university Business Intelligence (CSE 438) assignment. Built by Md Ebney Sabit &middot; <a href="https://mdebneysabit.github.io">mdebneysabit.github.io</a></p>
+  </footer>
+</div>
+<div id="tip" hidden></div>
+
+<script src="dashboard-data.js"></script>
+<script>
+"use strict";
+const D = window.DASHBOARD_DATA;
+const rowsOf = cube => D[cube].rows.map(r => Object.fromEntries(D[cube].columns.map((c, i) => [c, r[i]])));
+const V = rowsOf("cube_visits"), I = rowsOf("cube_invoices"), RJ = rowsOf("cube_rejections"), CK = rowsOf("cube_checkins"), FB = rowsOf("cube_feedback");
+const TURN = rowsOf("turnover"), FC = rowsOf("forecast");
+const MONTHS = [...new Set(V.map(r => r.month))].sort();
+const CITIES = ["Dhaka", "Chattogram", "Sylhet", "Khulna"];
+const PAYERS = ["Self-pay", "Corporate plan", "Health insurance"];
+const SEASONS = [["Sheet", "Sheet (winter)"], ["Basanta", "Basanta (spring)"], ["Grisma", "Grisma (summer)"], ["Barsha", "Barsha (monsoon)"], ["Sarat", "Sarat (autumn)"], ["Hemanta", "Hemanta (late autumn)"]];
+const EID_MONTHS = { "2026-03": "Eid ul-Fitr", "2026-05": "Eid ul-Adha" };
+const MN = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+const MNL = ["January","February","March","April","May","June","July","August","September","October","November","December"];
+
+const $ = s => document.querySelector(s);
+const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const sum = (a, k) => a.reduce((t, r) => t + (+r[k] || 0), 0);
+const int = n => Math.round(n).toLocaleString("en-US");
+const pct = (n, d = 1) => (isFinite(n) ? n.toFixed(d) : "–") + "%";
+const money = n => n >= 1e7 ? "Tk " + (n / 1e7).toFixed(2) + " Cr" : n >= 1e5 ? "Tk " + (n / 1e5).toFixed(1) + " L" : "Tk " + int(n);
+const monthShort = (m, withYear) => { const [y, mo] = m.split("-"); return MN[+mo - 1] + (withYear || mo === "01" ? " ’" + y.slice(2) : ""); };
+const monthLong = m => { const [y, mo] = m.split("-"); return MNL[+mo - 1] + " " + y; };
+const addMonths = (m, k) => { const [y, mo] = m.split("-").map(Number); const t = y * 12 + mo - 1 + k; return `${Math.floor(t / 12)}-${String(t % 12 + 1).padStart(2, "0")}`; };
+const sw = v => `<i style="background:var(${v})"></i>`;
+
+// ---------- filters ----------
+const F = { city: "All", payer: "All", from: MONTHS[0], to: MONTHS[MONTHS.length - 1] };
+function fillSelect(el, opts, val) { el.innerHTML = opts.map(([v, l]) => `<option value="${esc(v)}">${esc(l)}</option>`).join(""); el.value = val; }
+fillSelect($("#f-city"), [["All", "All cities"], ...CITIES.map(s => [s, s])], F.city);
+fillSelect($("#f-payer"), [["All", "All payers"], ...PAYERS.map(p => [p, p])], F.payer);
+fillSelect($("#f-from"), MONTHS.map(m => [m, monthShort(m, true)]), F.from);
+fillSelect($("#f-to"), MONTHS.map(m => [m, monthShort(m, true)]), F.to);
+for (const [id, key] of [["#f-city", "city"], ["#f-payer", "payer"], ["#f-from", "from"], ["#f-to", "to"]]) {
+  $(id).addEventListener("change", e => {
+    F[key] = e.target.value;
+    if (F.from > F.to) { if (key === "from") F.to = F.from; else F.from = F.to; $("#f-from").value = F.from; $("#f-to").value = F.to; }
+    render();
+  });
+}
+$("#f-reset").addEventListener("click", () => {
+  Object.assign(F, { city: "All", payer: "All", from: MONTHS[0], to: MONTHS[MONTHS.length - 1] });
+  $("#f-city").value = F.city; $("#f-payer").value = F.payer; $("#f-from").value = F.from; $("#f-to").value = F.to;
+  render();
+});
+const match = r => (F.city === "All" || r.city === F.city) && (F.payer === "All" || r.payer_type === F.payer) && r.month >= F.from && r.month <= F.to;
+
+// ---------- theme ----------
+function currentDark() { const t = document.documentElement.dataset.theme; return t ? t === "dark" : matchMedia("(prefers-color-scheme: dark)").matches; }
+function syncThemeButton() { $("#theme").textContent = currentDark() ? "Light mode" : "Dark mode"; }
+$("#theme").addEventListener("click", () => { document.documentElement.dataset.theme = currentDark() ? "light" : "dark"; syncThemeButton(); render(); });
+syncThemeButton();
+
+// ---------- tooltip ----------
+const tip = $("#tip");
+function showTip(html, e) {
+  tip.innerHTML = html; tip.hidden = false;
+  const r = tip.getBoundingClientRect(), pad = 14;
+  let x = e.clientX + pad, y = e.clientY + pad;
+  if (x + r.width > innerWidth - 8) x = e.clientX - r.width - pad;
+  if (y + r.height > innerHeight - 8) y = e.clientY - r.height - pad;
+  tip.style.left = x + "px"; tip.style.top = y + "px";
+}
+const hideTip = () => { tip.hidden = true; };
+function wireTips(svg, tips) {
+  svg.addEventListener("pointermove", e => { const t = e.target.closest("[data-tip]"); if (t) showTip(tips[+t.dataset.tip], e); else hideTip(); });
+  svg.addEventListener("pointerleave", hideTip);
+}
+
+// ---------- chart helpers ----------
+function niceTicks(max, n = 4) {
+  if (!(max > 0)) max = 1;
+  const raw = max / n, p = 10 ** Math.floor(Math.log10(raw)), f = raw / p;
+  const step = (f <= 1 ? 1 : f <= 2 ? 2 : f <= 2.5 ? 2.5 : f <= 5 ? 5 : 10) * p;
+  const out = []; for (let v = 0; v <= max + step * 0.999; v += step) out.push(+v.toFixed(10));
+  return out;
+}
+const vbar = (x, y, w, h, r = 4) => { r = Math.min(r, w / 2, h); return `M${x},${y + h}V${y + r}Q${x},${y} ${x + r},${y}H${x + w - r}Q${x + w},${y} ${x + w},${y + r}V${y + h}Z`; };
+const hbar = (x, y, w, h, r = 4) => { r = Math.min(r, h / 2, w); return `M${x},${y}H${x + w - r}Q${x + w},${y} ${x + w},${y + r}V${y + h - r}Q${x + w},${y + h} ${x + w - r},${y + h}H${x}Z`; };
+const width = host => Math.max(280, Math.floor(host.clientWidth));
+const svgOpen = (W, H, aria) => `<svg viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-label="${esc(aria)}">`;
+
+// line chart; optional s.forecast (values after the last label) and s.notes ({index: text})
+function lineChart(host, s) {
+  const W = width(host), H = 230, m = { t: 24, r: 18, b: 28, l: 52 };
+  const fc = s.forecast || [], n = s.values.length, N = n + fc.length;
+  const labels = s.labels.concat(fc.map((_, k) => addMonths(s.labels[n - 1], k + 1)));
+  const iw = W - m.l - m.r, ih = H - m.t - m.b;
+  const ticks = niceTicks(Math.max(...s.values, ...fc) * 1.08), top = ticks[ticks.length - 1];
+  const x = i => m.l + (N === 1 ? iw / 2 : i * iw / (N - 1)), y = v => m.t + ih - v / top * ih;
+  const val = i => i < n ? s.values[i] : fc[i - n];
+  let g = "";
+  for (const t of ticks) g += `<line x1="${m.l}" x2="${W - m.r}" y1="${y(t)}" y2="${y(t)}" class="${t === 0 ? "base" : "grid"}"/><text x="${m.l - 8}" y="${y(t)}" dy="0.32em" class="ax" text-anchor="end">${s.axisFmt(t)}</text>`;
+  const every = N > Math.floor(iw / 46) ? 2 : 1;
+  labels.forEach((l, i) => { if (i % every === 0) g += `<text x="${x(i)}" y="${H - 8}" class="ax" text-anchor="middle">${monthShort(l, i === 0)}</text>`; });
+  if (fc.length) g += `<path class="fline" style="stroke:var(--s1)" d="M${x(n - 1)},${y(val(n - 1))}${fc.map((v, k) => `L${x(n + k)},${y(v)}`).join("")}"/>`;
+  g += `<path class="line" style="stroke:var(--s1)" d="${s.values.map((v, i) => (i ? "L" : "M") + x(i).toFixed(1) + "," + y(v).toFixed(1)).join("")}"/>`;
+  for (const [i, text] of Object.entries(s.notes || {})) g += `<circle class="dot" r="4" cx="${x(+i)}" cy="${y(val(+i))}" style="fill:var(--s1)"/><text class="note" x="${x(+i)}" y="${y(val(+i)) - 9}" text-anchor="middle">${esc(text)}</text>`;
+  const li = n - 1;
+  g += `<circle class="dot" r="4.5" cx="${x(li)}" cy="${y(s.values[li])}" style="fill:var(--s1)"/>`;
+  if (!(s.notes && s.notes[li])) g += `<text class="val" x="${x(li)}" y="${y(s.values[li]) - 10}" text-anchor="${fc.length ? "middle" : n === 1 ? "middle" : "end"}">${s.fmt(s.values[li])}</text>`;
+  g += `<g id="hv" visibility="hidden"><line class="xhair" y1="${m.t}" y2="${m.t + ih}"/><circle class="dot" r="5" style="fill:var(--s1)"/></g>`;
+  g += `<rect class="hit" x="${m.l - 12}" y="${m.t}" width="${iw + 24}" height="${ih}"/>`;
+  host.innerHTML = svgOpen(W, H, s.aria) + g + "</svg>";
+  const svg = host.firstChild, hv = svg.querySelector("#hv"), xl = hv.firstChild, dot = hv.lastChild, hit = svg.querySelector(".hit");
+  hit.addEventListener("pointermove", e => {
+    const r = svg.getBoundingClientRect(), px = (e.clientX - r.left) * W / r.width;
+    const i = N === 1 ? 0 : Math.max(0, Math.min(N - 1, Math.round((px - m.l) / (iw / (N - 1)))));
+    xl.setAttribute("x1", x(i)); xl.setAttribute("x2", x(i)); dot.setAttribute("cx", x(i)); dot.setAttribute("cy", y(val(i)));
+    hv.setAttribute("visibility", "visible");
+    const head = `<b>${monthLong(labels[i])}</b>${i >= n ? " (forecast)" : ""}`;
+    showTip(`${head}<br>${esc(i >= n ? "Forecast hours" : s.name)}: <b>${s.fmt(val(i))}</b>${i < n && s.extra ? "<br>" + s.extra(i) : ""}${i >= n ? "<br>Linear trend fitted to the months shown" : ""}`, e);
+  });
+  hit.addEventListener("pointerleave", () => { hv.setAttribute("visibility", "hidden"); hideTip(); });
+}
+
+function groupedBars(host, s) {
+  const W = width(host), H = 230, m = { t: 16, r: 10, b: 28, l: 46 };
+  const iw = W - m.l - m.r, ih = H - m.t - m.b, ns = s.series.length, nc = s.cats.length;
+  const ticks = niceTicks(Math.max(...s.series.flatMap(x => x.values)) * 1.1), top = ticks[ticks.length - 1];
+  const y = v => m.t + ih - v / top * ih, band = iw / nc;
+  const gw = Math.min(band * 0.7, 34 * ns + 2 * (ns - 1)), bw = (gw - 2 * (ns - 1)) / ns;
+  let g = "", tips = [];
+  for (const t of ticks) g += `<line x1="${m.l}" x2="${W - m.r}" y1="${y(t)}" y2="${y(t)}" class="${t === 0 ? "base" : "grid"}"/><text x="${m.l - 8}" y="${y(t)}" dy="0.32em" class="ax" text-anchor="end">${s.axisFmt(t)}</text>`;
+  s.cats.forEach((c, ci) => {
+    const gx = m.l + ci * band + (band - gw) / 2;
+    s.series.forEach((se, si) => {
+      const v = se.values[ci], bx = gx + si * (bw + 2), by = y(v), bh = m.t + ih - by;
+      tips.push(`<b>${esc(c)}</b>${ns > 1 ? ` &middot; ${sw(se.color)}${esc(se.name)}` : ""}<br>${esc(s.measure)}: <b>${s.fmt(v)}</b>${s.extra ? "<br>" + s.extra(ci, si) : ""}`);
+      g += `<g class="bar"><rect class="barhit" data-tip="${tips.length - 1}" x="${bx - 1}" y="${m.t}" width="${bw + 2}" height="${ih}"/><path class="mark" data-tip="${tips.length - 1}" d="${vbar(bx, by, bw, Math.max(bh, 0.5))}" style="fill:var(${se.color})"/></g>`;
+      g += `<text class="val" x="${bx + bw / 2}" y="${by - 5}" text-anchor="middle">${s.fmt(v)}</text>`;
+    });
+    g += `<text class="cat" x="${gx + gw / 2}" y="${H - 8}" text-anchor="middle">${esc(c)}</text>`;
+  });
+  host.innerHTML = svgOpen(W, H, s.aria) + g + "</svg>";
+  wireTips(host.firstChild, tips);
+}
+
+function hBars(host, s) {
+  const W = width(host), row = 30, m = { t: 6, r: 60, b: 8, l: s.labelW || 150 };
+  const H = m.t + m.b + row * s.cats.length, iw = W - m.l - m.r, max = Math.max(...s.values) || 1;
+  let g = `<line class="base" x1="${m.l}" x2="${m.l}" y1="${m.t}" y2="${H - m.b}"/>`, tips = [];
+  s.cats.forEach((c, i) => {
+    const y0 = m.t + i * row, bh = 14, by = y0 + (row - bh) / 2, w = Math.max(1, s.values[i] / max * iw);
+    tips.push(`<b>${esc(c)}</b><br>${esc(s.measure)}: <b>${s.fmt(s.values[i])}</b>${s.extra ? "<br>" + s.extra(i) : ""}`);
+    g += `<text class="cat" x="${m.l - 8}" y="${y0 + row / 2}" dy="0.32em" text-anchor="end">${esc(c)}</text>`;
+    g += `<rect class="barhit" data-tip="${i}" x="0" y="${y0}" width="${W}" height="${row}"/><path class="mark" data-tip="${i}" d="${hbar(m.l + 1, by, w, bh)}" style="fill:var(--s1)"/>`;
+    g += `<text class="val" x="${m.l + 1 + w + 6}" y="${y0 + row / 2}" dy="0.32em">${s.fmt(s.values[i])}</text>`;
+  });
+  host.innerHTML = svgOpen(W, H, s.aria) + g + "</svg>";
+  wireTips(host.firstChild, tips);
+}
+
+// 100% stacked horizontal bars. s.fmtVal formats a segment's value; s.ofWhat names the total.
+function stackBars(host, s) {
+  const W = width(host), row = 40, m = { t: 6, r: 14, b: 26, l: s.labelW || 112 };
+  const H = m.t + m.b + row * s.cats.length, iw = W - m.l - m.r;
+  let g = "", tips = [];
+  for (const t of [0, 25, 50, 75, 100]) { const x = m.l + t / 100 * iw; g += `<line class="${t ? "grid" : "base"}" x1="${x}" x2="${x}" y1="${m.t}" y2="${H - m.b}"/><text class="ax" x="${x}" y="${H - 8}" text-anchor="middle">${t}%</text>`; }
+  s.cats.forEach((c, ci) => {
+    const vals = s.values[ci], total = vals.reduce((a, b) => a + b, 0) || 1, y0 = m.t + ci * row, bh = 18, by = y0 + (row - bh) / 2;
+    const lastNZ = vals.reduce((L, v, i) => v > 0 ? i : L, -1);
+    let x = m.l;
+    g += `<text class="cat" x="${m.l - 8}" y="${y0 + row / 2}" dy="0.32em" text-anchor="end">${esc(c)}</text>`;
+    vals.forEach((v, si) => {
+      if (v <= 0) return;
+      const full = v / total * iw, w = si === lastNZ ? full : Math.max(0.5, full - 2);
+      tips.push(`<b>${esc(c)}</b> &middot; ${sw(s.segs[si].color)}${esc(s.segs[si].name)}<br><b>${s.fmtVal(v)}</b> &middot; ${pct(v / total * 100)} of ${esc(s.ofWhat)}`);
+      g += `<path class="mark" data-tip="${tips.length - 1}" d="${si === lastNZ ? hbar(x, by, w, bh) : `M${x},${by}h${w}v${bh}h${-w}Z`}" style="fill:var(${s.segs[si].color})"/>`;
+      if (si === 0 && full > 44) g += `<text class="val" x="${x + 6}" y="${y0 + row / 2}" dy="0.32em" style="fill:#fff">${pct(v / total * 100, 0)}</text>`;
+      x += full;
+    });
+  });
+  host.innerHTML = svgOpen(W, H, s.aria) + g + "</svg>";
+  wireTips(host.firstChild, tips);
+}
+
+// heatmap with a one-hue sequential ramp (light = low, dark = high)
+const RAMP = ["#cce3fd", "#b6d5f8", "#9dc8f7", "#84b9f3", "#6aabf1", "#519ced", "#338ced", "#257de0", "#2370cd", "#1b64be", "#1757ac", "#0f4a96", "#0e3d7e"];
+function heatmap(host, s) {
+  const W = width(host), m = { t: 22, r: 8, b: 30, l: 90 }, nr = s.rows.length, nc = s.cols.length;
+  const ch = 34, H = m.t + m.b + nr * ch, cw = (W - m.l - m.r) / nc;
+  const all = s.values.flat().filter(v => isFinite(v)), lo = Math.min(...all), hi = Math.max(...all);
+  const step = v => Math.round((v - lo) / ((hi - lo) || 1) * (RAMP.length - 1));
+  let g = "", tips = [];
+  s.cols.forEach((c, j) => g += `<text class="ax" x="${m.l + j * cw + cw / 2}" y="${m.t - 8}" text-anchor="middle">${esc(c)}</text>`);
+  s.rows.forEach((r, i) => {
+    g += `<text class="cat" x="${m.l - 8}" y="${m.t + i * ch + ch / 2}" dy="0.32em" text-anchor="end">${esc(r)}</text>`;
+    s.cols.forEach((c, j) => {
+      const v = s.values[i][j], k = isFinite(v) ? step(v) : -1;
+      tips.push(`<b>${esc(r)}</b> &middot; ${esc(s.colLong[j])}<br>${esc(s.measure)}: <b>${isFinite(v) ? pct(v) : "no visits"}</b>${s.extra ? "<br>" + s.extra(i, j) : ""}`);
+      g += `<rect class="cell" data-tip="${tips.length - 1}" x="${m.l + j * cw}" y="${m.t + i * ch}" width="${cw}" height="${ch}" rx="4" fill="${k < 0 ? "var(--grid)" : RAMP[k]}"/>`;
+      if (k >= 0) g += `<text class="val" data-tip="${tips.length - 1}" x="${m.l + j * cw + cw / 2}" y="${m.t + i * ch + ch / 2}" dy="0.32em" text-anchor="middle" style="fill:${k >= 6 ? "#fff" : "#191919"}">${pct(v)}</text>`;
+    });
+  });
+  const lw = Math.min(180, W - m.l - m.r), lx = W - m.r - lw - 44, ly = H - 16;
+  RAMP.forEach((c, k) => g += `<rect x="${lx + k * lw / RAMP.length}" y="${ly}" width="${lw / RAMP.length + 0.5}" height="7" fill="${c}"/>`);
+  g += `<text class="ax" x="${lx - 6}" y="${ly + 6}" text-anchor="end">${pct(lo)}</text><text class="ax" x="${lx + lw + 4}" y="${ly + 6}">${pct(hi)}</text>`;
+  host.innerHTML = svgOpen(W, H, s.aria) + g + "</svg>";
+  wireTips(host.firstChild, tips);
+}
+
+function table(host, head, rows, raw = false) {
+  host.innerHTML = `<table class="data"><thead><tr>${head.map(h => `<th>${esc(h)}</th>`).join("")}</tr></thead><tbody>${rows.map(r => `<tr>${r.map(c => `<td>${raw ? c : esc(c)}</td>`).join("")}</tr>`).join("")}</tbody></table>`;
+}
+
+function draw(id, spec) {
+  const card = document.getElementById(id), host = card.querySelector(".plot"), lg = card.querySelector(".legend");
+  lg.innerHTML = (spec.legend || []).map(([c, n]) => c === "dash" ? `<span><i class="dash"></i>${esc(n)}</span>` : `<span>${sw(c)}${esc(n)}</span>`).join("");
+  if (!spec.ok) { host.innerHTML = `<p class="empty">No data for this filter.</p>`; return; }
+  if (card.classList.contains("as-table")) { lg.innerHTML = ""; table(host, spec.head, spec.rows); }
+  else spec.chart(host);
+}
+document.querySelectorAll(".card .tbl").forEach(b => b.addEventListener("click", () => {
+  const card = b.closest(".card"); card.classList.toggle("as-table");
+  b.textContent = card.classList.contains("as-table") ? "Chart" : "Table"; render();
+}));
+
+function linearForecast(values, k = 3) {
+  const n = values.length; if (n < 4) return [];
+  const mx = (n - 1) / 2, my = values.reduce((a, b) => a + b, 0) / n;
+  let sxy = 0, sxx = 0; values.forEach((v, i) => { sxy += (i - mx) * (v - my); sxx += (i - mx) ** 2; });
+  const b = sxy / sxx, a = my - b * mx;
+  return Array.from({ length: k }, (_, j) => a + b * (n + j));
+}
+
+// ---------- render ----------
+function render() {
+  hideTip();
+  const fv = V.filter(match), fi = I.filter(match), fr = RJ.filter(match), fk = CK.filter(match), ff = FB.filter(match);
+  const months = MONTHS.filter(m => m >= F.from && m <= F.to);
+  const scheduled = sum(fv, "scheduled"), completed = sum(fv, "completed"), missed = sum(fv, "missed");
+  const invoices = sum(fi, "invoices"), rejected = sum(fi, "rejected"), paid = sum(fi, "paid");
+  const billed = sum(fi, "billed"), collected = sum(fi, "collected");
+
+  const kpis = [
+    ["Visits scheduled", int(scheduled), `${months.length} month${months.length > 1 ? "s" : ""}`],
+    ["Completion rate", pct(completed / scheduled * 100), `${int(completed)} completed`],
+    ["Missed-visit rate", pct(missed / scheduled * 100, 2), `${int(missed)} missed`],
+    ["Care hours delivered", int(sum(fv, "hours")), "check-in to check-out"],
+    ["Late check-ins", pct(sum(fv, "late") / completed * 100), "over 15 minutes late"],
+    ["Billed", money(billed), `${int(invoices)} invoices`],
+    ["Collected", money(collected), `${pct(collected / billed * 100)} of billed`],
+    ["Rejection rate", pct(rejected / invoices * 100), `${int(rejected)} rejected invoices`],
+    ["Days to payment", paid ? (sum(fi, "days_to_pay_sum") / paid).toFixed(1) : "–", "average, paid invoices"],
+    ["Family rating", sum(ff, "comments") ? (sum(ff, "rating_sum") / sum(ff, "comments")).toFixed(2) + " / 5" : "–", `${int(sum(ff, "comments"))} comments`],
+  ];
+  $("#kpis").innerHTML = kpis.map(([k, v, s]) => `<div class="kpi"><div class="k">${k}</div><div class="v">${v}</div><div class="s">${s}</div></div>`).join("");
+
+  // monthly lines
+  const byM = months.map(m => fv.filter(r => r.month === m));
+  const hours = byM.map(a => sum(a, "hours")), mrate = byM.map(a => sum(a, "missed") / (sum(a, "scheduled") || 1) * 100);
+  const fc = linearForecast(hours);
+  draw("c-hours", {
+    ok: fv.length > 0, legend: fc.length ? [["--s1", "Actual"], ["dash", "Trend forecast"]] : [],
+    head: ["Month", "Hours delivered", "Visits completed"],
+    rows: months.map((m, i) => [monthLong(m), int(hours[i]), int(sum(byM[i], "completed"))])
+      .concat(fc.map((v, k) => [monthLong(addMonths(months[months.length - 1], k + 1)) + " (forecast)", int(v), ""])),
+    chart: h => lineChart(h, { labels: months, values: hours, forecast: fc, fmt: int, axisFmt: v => v >= 1000 ? v / 1000 + "k" : v, name: "Hours delivered",
+      aria: "Line chart of care hours delivered per month with a 3-month trend forecast", extra: i => `${int(sum(byM[i], "completed"))} visits completed` }),
+  });
+  const notes = {}; months.forEach((m, i) => { if (EID_MONTHS[m]) notes[i] = EID_MONTHS[m]; });
+  draw("c-missed", {
+    ok: fv.length > 0, head: ["Month", "Scheduled", "Missed", "Missed rate"],
+    rows: months.map((m, i) => [monthLong(m), int(sum(byM[i], "scheduled")), int(sum(byM[i], "missed")), pct(mrate[i], 2)]),
+    chart: h => lineChart(h, { labels: months, values: mrate, notes, fmt: v => pct(v, 2), axisFmt: v => v + "%", name: "Missed-visit rate",
+      aria: "Line chart of missed-visit rate per month, with the Eid months labelled", extra: i => `${int(sum(byM[i], "missed"))} of ${int(sum(byM[i], "scheduled"))} visits` }),
+  });
+
+  // missed by city, Eid vs other days
+  const cities = F.city === "All" ? CITIES : [F.city];
+  const PER = [["Other", "Other days", "--s1"], ["Eid", "Eid holidays", "--s2"]];
+  const cell = (c, p) => fv.filter(r => r.city === c && r.period === p);
+  const mc = PER.map(([p]) => cities.map(c => { const a = cell(c, p); return sum(a, "missed") / (sum(a, "scheduled") || 1) * 100; }));
+  draw("c-missed-city", {
+    ok: fv.length > 0, legend: PER.map(([, n, c]) => [c, n]),
+    head: ["City", "Other days missed", "Eid holidays missed"], rows: cities.map((c, i) => [c, pct(mc[0][i], 2), sum(cell(c, "Eid"), "scheduled") ? pct(mc[1][i], 2) : "no Eid days in range"]),
+    chart: h => groupedBars(h, { cats: cities, series: PER.map(([, n, c], si) => ({ name: n, color: c, values: mc[si] })),
+      fmt: v => pct(v, 1), axisFmt: v => v + "%", measure: "Missed rate", aria: "Grouped bar chart of missed-visit rate by city, Eid holidays and other days",
+      extra: (ci, si) => { const a = cell(cities[ci], PER[si][0]); return `${int(sum(a, "missed"))} of ${int(sum(a, "scheduled"))} visits`; } }),
+  });
+
+  // heatmap: late % by city x season
+  const hv = cities.map(c => SEASONS.map(([s]) => { const a = fv.filter(r => r.city === c && r.season === s); const comp = sum(a, "completed"); return comp ? sum(a, "late") / comp * 100 : NaN; }));
+  draw("c-heat", {
+    ok: fv.length > 0, head: ["City", ...SEASONS.map(s => s[1])], rows: cities.map((c, i) => [c, ...hv[i].map(v => isFinite(v) ? pct(v) : "–")]),
+    chart: h => heatmap(h, { rows: cities, cols: SEASONS.map(s => s[0]), colLong: SEASONS.map(s => s[1]), values: hv, measure: "Late check-ins",
+      aria: "Heatmap of late check-in rate by city and Bangla season",
+      extra: (i, j) => { const a = fv.filter(r => r.city === cities[i] && r.season === SEASONS[j][0]); return `${int(sum(a, "late"))} of ${int(sum(a, "completed"))} completed visits`; } }),
+  });
+
+  // money by payer
+  const payers = F.payer === "All" ? PAYERS : [F.payer];
+  const SEGS = [{ name: "Collected", color: "--s1" }, { name: "Pending", color: "--s2" }, { name: "Rejected", color: "--s3" }, { name: "Short-paid", color: "--s4" }];
+  const mr = payers.map(p => {
+    const a = fi.filter(r => r.payer_type === p), b = sum(a, "billed"), col = sum(a, "collected"), pen = sum(a, "pending"), rej = sum(a, "rejected_bdt");
+    return { b, vals: [col, pen, rej, Math.max(0, b - col - pen - rej)] };
+  });
+  draw("c-money", {
+    ok: fi.length > 0, legend: SEGS.map(s => [s.color, s.name]),
+    head: ["Payer type", "Billed", "Collected", "Pending", "Rejected", "Short-paid"],
+    rows: payers.map((p, i) => [p, money(mr[i].b), ...mr[i].vals.map(v => `${money(v)} (${pct(v / (mr[i].b || 1) * 100)})`)]),
+    chart: h => stackBars(h, { cats: payers, segs: SEGS, values: mr.map(r => r.vals), fmtVal: money, ofWhat: "billed", labelW: 120,
+      aria: "Stacked bar chart of the billed amount split into collected, pending, rejected and short-paid, by payer type" }),
+  });
+
+  // check-ins vs rejection
+  const G = [["0", "All verified"], ["1", "1 unverified"], ["2+", "2 or more"]];
+  const ck = G.map(([k]) => { const a = fk.filter(r => r.unverified === k); return { n: sum(a, "invoices"), r: sum(a, "rejected") }; });
+  draw("c-checkin", {
+    ok: fk.length > 0, head: ["Unverified check-ins in the month", "Invoices", "Rejected", "Rejection rate"],
+    rows: G.map(([, n], i) => [n, int(ck[i].n), int(ck[i].r), pct(ck[i].r / (ck[i].n || 1) * 100)]),
+    chart: h => groupedBars(h, { cats: G.map(g => g[1]), series: [{ name: "Rejection rate", color: "--s1", values: ck.map(e => e.r / (e.n || 1) * 100) }],
+      fmt: v => pct(v, 1), axisFmt: v => v + "%", measure: "Rejection rate", aria: "Bar chart of invoice rejection rate by number of unverified check-ins",
+      extra: ci => `${int(ck[ci].r)} of ${int(ck[ci].n)} invoices rejected` }),
+  });
+
+  // rejection reasons
+  const reasons = [...new Set(fr.map(r => r.reason))].map(rs => { const a = fr.filter(r => r.reason === rs); return { rs, n: sum(a, "rejected"), bdt: sum(a, "rejected_bdt") }; }).sort((a, b) => b.n - a.n);
+  const tot = reasons.reduce((t, r) => t + r.n, 0);
+  draw("c-reasons", {
+    ok: reasons.length > 0, head: ["Reason", "Rejected invoices", "Share", "Amount rejected"],
+    rows: reasons.map(r => [r.rs, int(r.n), pct(r.n / tot * 100), money(r.bdt)]),
+    chart: h => hBars(h, { cats: reasons.map(r => r.rs), values: reasons.map(r => r.n), fmt: int, measure: "Rejected invoices", labelW: 172,
+      aria: "Bar chart of rejected invoices by reason", extra: i => `${pct(reasons[i].n / tot * 100)} of rejections &middot; ${money(reasons[i].bdt)}` }),
+  });
+
+  // turnover
+  const tr = TURN.filter(r => F.city === "All" || r.city === F.city).sort((a, b) => b.annual_turnover_pct - a.annual_turnover_pct);
+  draw("c-turnover", {
+    ok: tr.length > 0, head: ["City", "Headcount at start", "Hires", "Leavers", "Headcount at end", "Turnover"],
+    rows: tr.map(r => [r.city, r.headcount_start, r.hires, r.leavers, r.headcount_end, pct(r.annual_turnover_pct)]),
+    chart: h => hBars(h, { cats: tr.map(r => r.city), values: tr.map(r => r.annual_turnover_pct), fmt: v => pct(v), measure: "Annual turnover", labelW: 90,
+      aria: "Bar chart of caregiver turnover by city", extra: i => `${tr[i].leavers} leavers, ${tr[i].hires} hires; ${tr[i].headcount_start} → ${tr[i].headcount_end} caregivers` }),
+  });
+
+  // sentiment
+  const SS = [{ name: "Positive", color: "--pos" }, { name: "Neutral", color: "--neu" }, { name: "Negative", color: "--neg" }];
+  const sv = cities.map(c => { const a = ff.filter(r => r.city === c); return [sum(a, "positive"), sum(a, "neutral"), sum(a, "negative")]; });
+  draw("c-sentiment", {
+    ok: ff.length > 0, legend: SS.map(s => [s.color, s.name]),
+    head: ["City", "Comments", "Positive", "Neutral", "Negative", "Average rating"],
+    rows: cities.map((c, i) => { const a = ff.filter(r => r.city === c), n = sum(a, "comments") || 1; return [c, int(sum(a, "comments")), pct(sv[i][0] / n * 100), pct(sv[i][1] / n * 100), pct(sv[i][2] / n * 100), (sum(a, "rating_sum") / n).toFixed(2)]; }),
+    chart: h => stackBars(h, { cats: cities, segs: SS, values: sv, fmtVal: v => int(v) + " comments", ofWhat: "comments", labelW: 90,
+      aria: "Stacked bar chart of positive, neutral and negative feedback by city" }),
+  });
+
+  // themes
+  const TH = [["t_punctuality", "Punctuality (late, traffic)"], ["t_continuity", "Too many caregiver changes"], ["t_absence", "Caregiver absent"], ["t_billing", "Billing problems"]];
+  const tv = TH.map(([k]) => sum(ff, k)), nc = sum(ff, "comments");
+  draw("c-themes", {
+    ok: ff.length > 0, head: ["Theme", "Comments mentioning it", "Share of comments"],
+    rows: TH.map(([, n], i) => [n, int(tv[i]), pct(tv[i] / (nc || 1) * 100)]).concat([["Praise (caring, kind, skilled...)", int(sum(ff, "t_praise")), pct(sum(ff, "t_praise") / (nc || 1) * 100)]]),
+    chart: h => hBars(h, { cats: TH.map(t => t[1]), values: tv, fmt: int, measure: "Comments", labelW: 182,
+      aria: "Bar chart of complaint themes in family feedback", extra: i => `${pct(tv[i] / (nc || 1) * 100)} of ${int(nc)} comments` }),
+  });
+}
+
+// static year-end tables
+(function () {
+  const ICON = { "On target": ["✓", "var(--good)"], "Watch": ["!", "var(--warn)"], "Off target": ["✕", "var(--crit)"] };
+  const st = s => `<span class="status"><b style="background:${ICON[s][1]}">${ICON[s][0]}</b>${s}</span>`;
+  const sc = rowsOf("scorecard");
+  table($("#t-score"), ["City", "Missed", "", "Late check-ins", "", "Unverified", "", "Rejected", ""],
+    sc.map(r => [esc(r.city), pct(r.missed_pct, 2), st(r.missed_status), pct(r.late_pct), st(r.late_status), pct(r.unverified_pct), st(r.checkin_status), pct(r.rejected_pct), st(r.rejection_status)]), true);
+  table($("#t-seg"), ["Segment", "Clients", "Avg visits", "Avg paid", "Revenue share"],
+    rowsOf("segments").map(r => [r.segment.replace(/^\d /, ""), r.clients, int(r.avg_visits), money(r.avg_paid_bdt), pct(r.share_of_revenue_pct)]));
+  table($("#t-ar"), ["Age", "Pending invoices", "Amount"], rowsOf("aging").map(r => [r.age_bucket, int(r.pending_invoices), money(r.pending_bdt)]));
+  table($("#t-under"), ["City", "Clients", "Under-served", "Share"], rowsOf("underserved").map(r => [r.city, r.clients, r.under_served, pct(r.under_served_pct)]));
+})();
+
+render();
+let rt; new ResizeObserver(() => { clearTimeout(rt); rt = setTimeout(render, 120); }).observe($(".grid"));
+</script>
+</body>
+</html>

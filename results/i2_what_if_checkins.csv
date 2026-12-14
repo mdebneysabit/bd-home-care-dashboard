@@ -1,0 +1,6 @@
+scenario,rejection_rate_in_affected_pct,revenue_recovered_bdt,recovered_lakh
+0% of affected months fixed,12.5,0.0,0.0
+25% of affected months fixed,10.1,1536777.0,15.37
+50% of affected months fixed,7.7,3073554.0,30.74
+75% of affected months fixed,5.3,4610331.0,46.1
+100% of affected months fixed,2.9,6147108.0,61.47

@@ -1,0 +1,5 @@
+payer_id,payer_name,payer_type
+1,Family (self-pay),Self-pay
+2,Family abroad (remittance-paid),Self-pay
+3,Corporate employee health plan,Corporate plan
+4,Private health insurance,Health insurance

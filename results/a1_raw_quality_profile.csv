@@ -1,0 +1,2 @@
+raw_rows,distinct_clients,duplicate_rows,city_spellings,missing_city,missing_payer,bad_weekly_hours,messy_care_type
+763,736,27,17,4,4,4,69

@@ -1,0 +1,2 @@
+clients_served,caregivers_active,visits_scheduled,completion_rate_pct,missed_rate_pct,hours_delivered,late_check_in_pct,billed_bdt,collected_bdt,rejection_rate_pct,avg_days_to_pay
+720,458,95756,94.5,3.09,618133.0,12.5,158222915.0,133093214.0,6.4,19.4

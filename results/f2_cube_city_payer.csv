@@ -1,0 +1,21 @@
+city,payer_type,billed_lakh,rejected_pct
+Chattogram,Corporate plan,95.1,9.4
+Chattogram,Health insurance,78.2,12.8
+Chattogram,Self-pay,258.3,3.5
+Chattogram,All payers,431.6,6.6
+Dhaka,Corporate plan,151.9,8.6
+Dhaka,Health insurance,144.6,9.4
+Dhaka,Self-pay,473.2,3.3
+Dhaka,All payers,769.8,5.5
+Khulna,Corporate plan,37.1,11.7
+Khulna,Health insurance,15.6,16.1
+Khulna,Self-pay,154.4,5.2
+Khulna,All payers,207.2,7.9
+Sylhet,Corporate plan,39.9,10.4
+Sylhet,Health insurance,21.8,14.3
+Sylhet,Self-pay,111.9,5.0
+Sylhet,All payers,173.7,7.4
+All cities,Corporate plan,324.0,9.5
+All cities,Health insurance,260.3,11.6
+All cities,Self-pay,997.9,3.9
+All cities,All payers,1582.2,6.4

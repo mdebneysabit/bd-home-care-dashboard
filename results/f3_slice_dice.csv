@@ -1,0 +1,7 @@
+care_type,season,completed_visits,late_pct,avg_minutes_late
+Elderly attendant care,Dry season,15595,15.5,52.0
+Elderly attendant care,Monsoon (Jun-Sep),8037,20.1,53.0
+Home nursing,Dry season,7413,14.7,54.0
+Home nursing,Monsoon (Jun-Sep),3914,19.4,54.0
+Post-hospital care,Dry season,4158,16.2,53.0
+Post-hospital care,Monsoon (Jun-Sep),2202,20.0,52.0

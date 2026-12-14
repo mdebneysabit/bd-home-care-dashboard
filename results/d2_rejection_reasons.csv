@@ -1,0 +1,7 @@
+rejection_reason,rejected_invoices,rejected_bdt,share_pct
+Check-in not verified,226,5318954.0,51.0
+Duplicate invoice,71,1614669.0,16.0
+Coverage lapsed,40,942305.0,9.0
+Policy limit exceeded,38,870302.0,8.6
+Family disputed hours,35,879598.0,7.9
+Missing doctor's referral,33,649964.0,7.4

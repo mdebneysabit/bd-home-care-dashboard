@@ -1,0 +1,1875 @@
+{
+ "a1_raw_quality_profile": {
+  "title": "Data-quality profile of the raw registration data (before ETL)",
+  "section": "A. Data quality and ETL (Lessons 3, 7)",
+  "columns": [
+   "raw_rows",
+   "distinct_clients",
+   "duplicate_rows",
+   "city_spellings",
+   "missing_city",
+   "missing_payer",
+   "bad_weekly_hours",
+   "messy_care_type"
+  ],
+  "rows": [
+   [
+    763,
+    736,
+    27,
+    17,
+    4,
+    4,
+    4,
+    69
+   ]
+  ],
+  "ms": 0.9
+ },
+ "a2_city_standardisation": {
+  "title": "How the ETL mapped raw city spellings to standard names",
+  "section": "A. Data quality and ETL (Lessons 3, 7)",
+  "columns": [
+   "raw_spelling",
+   "standard_city",
+   "raw_rows"
+  ],
+  "rows": [
+   [
+    "\"Chattogram\"",
+    "Chattogram",
+    58
+   ],
+   [
+    "\"chattogram \"",
+    "Chattogram",
+    53
+   ],
+   [
+    "\"Chittagong\"",
+    "Chattogram",
+    46
+   ],
+   [
+    "\"CTG\"",
+    "Chattogram",
+    39
+   ],
+   [
+    "\"DHAKA\"",
+    "Dhaka",
+    75
+   ],
+   [
+    "\" Dhaka \"",
+    "Dhaka",
+    70
+   ],
+   [
+    "\"Dhaka\"",
+    "Dhaka",
+    70
+   ],
+   [
+    "\"Dhaka City\"",
+    "Dhaka",
+    69
+   ],
+   [
+    "\"dhaka\"",
+    "Dhaka",
+    56
+   ],
+   [
+    "\" KHULNA\"",
+    "Khulna",
+    50
+   ],
+   [
+    "\"khulna\"",
+    "Khulna",
+    34
+   ],
+   [
+    "\"Khulna\"",
+    "Khulna",
+    31
+   ],
+   [
+    "\"sylhet\"",
+    "Sylhet",
+    45
+   ],
+   [
+    "\"SYLHET \"",
+    "Sylhet",
+    30
+   ],
+   [
+    "\"Sylhet\"",
+    "Sylhet",
+    21
+   ],
+   [
+    "\"Dhaka\"",
+    "(rejected)",
+    8
+   ],
+   [
+    "(missing)",
+    "(rejected)",
+    4
+   ],
+   [
+    "\"Rajshahi\"",
+    "(rejected)",
+    2
+   ],
+   [
+    "\"Cumilla\"",
+    "(rejected)",
+    2
+   ]
+  ],
+  "ms": 0.7
+ },
+ "a3_etl_outcome": {
+  "title": "ETL outcome: rows loaded, merged as duplicates and rejected (with reason)",
+  "section": "A. Data quality and ETL (Lessons 3, 7)",
+  "columns": [
+   "outcome",
+   "rows"
+  ],
+  "rows": [
+   [
+    "Loaded into clients",
+    720
+   ],
+   [
+    "Merged (duplicate registration)",
+    27
+   ],
+   [
+    "Rejected: City outside service area",
+    4
+   ],
+   [
+    "Rejected: Missing city",
+    4
+   ],
+   [
+    "Rejected: Missing payer",
+    4
+   ],
+   [
+    "Rejected: Weekly hours out of range",
+    4
+   ]
+  ],
+  "ms": 0.3
+ },
+ "b1_kpis": {
+  "title": "Headline KPIs for the year",
+  "section": "B. KPIs and performance measurement (Lesson 9)",
+  "columns": [
+   "clients_served",
+   "caregivers_active",
+   "visits_scheduled",
+   "completion_rate_pct",
+   "missed_rate_pct",
+   "hours_delivered",
+   "late_check_in_pct",
+   "billed_bdt",
+   "collected_bdt",
+   "rejection_rate_pct",
+   "avg_days_to_pay"
+  ],
+  "rows": [
+   [
+    720,
+    458,
+    95756,
+    94.5,
+    3.09,
+    618133.0,
+    12.5,
+    158222915.0,
+    133093214.0,
+    6.4,
+    19.4
+   ]
+  ],
+  "ms": 35.0
+ },
+ "b2_kpi_scorecard": {
+  "title": "KPI scorecard by city against targets",
+  "section": "B. KPIs and performance measurement (Lesson 9)",
+  "columns": [
+   "city",
+   "missed_pct",
+   "missed_status",
+   "late_pct",
+   "late_status",
+   "unverified_pct",
+   "checkin_status",
+   "rejected_pct",
+   "rejection_status"
+  ],
+  "rows": [
+   [
+    "Chattogram",
+    4.81,
+    "Off target",
+    8.6,
+    "On target",
+    2.9,
+    "On target",
+    6.6,
+    "Watch"
+   ],
+   [
+    "Dhaka",
+    2.49,
+    "On target",
+    16.9,
+    "Off target",
+    2.5,
+    "On target",
+    5.5,
+    "Watch"
+   ],
+   [
+    "Khulna",
+    2.28,
+    "On target",
+    9.1,
+    "On target",
+    5.9,
+    "Off target",
+    7.9,
+    "Watch"
+   ],
+   [
+    "Sylhet",
+    2.41,
+    "On target",
+    8.6,
+    "On target",
+    6.3,
+    "Off target",
+    7.4,
+    "Watch"
+   ]
+  ],
+  "ms": 14.5
+ },
+ "b3_monthly_trend": {
+  "title": "Monthly hours with month-over-month change and 3-month rolling average",
+  "section": "B. KPIs and performance measurement (Lesson 9)",
+  "columns": [
+   "month",
+   "scheduled",
+   "missed_rate_pct",
+   "hours",
+   "hours_mom_pct",
+   "hours_3m_avg"
+  ],
+  "rows": [
+   [
+    "2025-12",
+    7802,
+    3.19,
+    50863.0,
+    null,
+    50863.0
+   ],
+   [
+    "2026-01",
+    7849,
+    2.71,
+    51245.0,
+    0.8,
+    51054.0
+   ],
+   [
+    "2026-02",
+    7191,
+    2.31,
+    47051.0,
+    -8.2,
+    49720.0
+   ],
+   [
+    "2026-03",
+    8054,
+    4.99,
+    51116.0,
+    8.6,
+    49804.0
+   ],
+   [
+    "2026-04",
+    7991,
+    2.48,
+    51929.0,
+    1.6,
+    50032.0
+   ],
+   [
+    "2026-05",
+    8294,
+    5.2,
+    52455.0,
+    1.0,
+    51833.0
+   ],
+   [
+    "2026-06",
+    8017,
+    2.51,
+    51785.0,
+    -1.3,
+    52056.0
+   ],
+   [
+    "2026-07",
+    8272,
+    2.84,
+    53140.0,
+    2.6,
+    52460.0
+   ],
+   [
+    "2026-08",
+    8275,
+    2.95,
+    53258.0,
+    0.2,
+    52728.0
+   ],
+   [
+    "2026-09",
+    7955,
+    2.6,
+    51532.0,
+    -3.2,
+    52643.0
+   ],
+   [
+    "2026-10",
+    8195,
+    2.55,
+    52805.0,
+    2.5,
+    52532.0
+   ],
+   [
+    "2026-11",
+    7861,
+    2.63,
+    50953.0,
+    -3.5,
+    51763.0
+   ]
+  ],
+  "ms": 21.0
+ },
+ "c1_holiday_effect": {
+  "title": "Missed-visit rate by type of day (Bangladesh calendar)",
+  "section": "C. Operations analysis (descriptive analytics)",
+  "columns": [
+   "day_type",
+   "visits",
+   "missed",
+   "missed_rate_pct"
+  ],
+  "rows": [
+   [
+    "1 Eid holidays",
+    3687,
+    499,
+    13.53
+   ],
+   [
+    "2 Other public holidays",
+    1510,
+    64,
+    4.24
+   ],
+   [
+    "3 Weekend (Fri-Sat)",
+    25419,
+    765,
+    3.01
+   ],
+   [
+    "4 Working day",
+    65140,
+    1634,
+    2.51
+   ]
+  ],
+  "ms": 13.2
+ },
+ "c2_missed_by_city": {
+  "title": "Missed-visit rate by city: Eid holidays vs other days",
+  "section": "C. Operations analysis (descriptive analytics)",
+  "columns": [
+   "city",
+   "visits",
+   "missed_rate_pct",
+   "other_days_pct",
+   "eid_days_pct"
+  ],
+  "rows": [
+   [
+    "Chattogram",
+    26576,
+    4.81,
+    4.37,
+    15.88
+   ],
+   [
+    "Dhaka",
+    43483,
+    2.49,
+    2.07,
+    13.1
+   ],
+   [
+    "Sylhet",
+    11270,
+    2.41,
+    2.04,
+    11.49
+   ],
+   [
+    "Khulna",
+    14427,
+    2.28,
+    1.88,
+    12.21
+   ]
+  ],
+  "ms": 14.9
+ },
+ "c3_late_by_city": {
+  "title": "Late check-ins (more than 15 minutes) by city: monsoon vs rest of year, working days vs weekend",
+  "section": "C. Operations analysis (descriptive analytics)",
+  "columns": [
+   "city",
+   "late_pct",
+   "monsoon_pct",
+   "rest_of_year_pct",
+   "working_day_pct",
+   "weekend_pct"
+  ],
+  "rows": [
+   [
+    "Dhaka",
+    16.9,
+    19.9,
+    15.4,
+    17.5,
+    15.3
+   ],
+   [
+    "Khulna",
+    9.1,
+    13.4,
+    6.9,
+    10.1,
+    6.8
+   ],
+   [
+    "Chattogram",
+    8.6,
+    12.2,
+    6.7,
+    9.3,
+    6.8
+   ],
+   [
+    "Sylhet",
+    8.6,
+    11.8,
+    7.0,
+    9.5,
+    6.6
+   ]
+  ],
+  "ms": 32.2
+ },
+ "c4_caregiver_turnover": {
+  "title": "Caregiver turnover by city over the year",
+  "section": "C. Operations analysis (descriptive analytics)",
+  "columns": [
+   "city",
+   "headcount_start",
+   "hires",
+   "leavers",
+   "headcount_end",
+   "annual_turnover_pct"
+  ],
+  "rows": [
+   [
+    "Sylhet",
+    48,
+    15,
+    23,
+    40,
+    52.3
+   ],
+   [
+    "Khulna",
+    50,
+    13,
+    23,
+    40,
+    51.1
+   ],
+   [
+    "Chattogram",
+    107,
+    22,
+    29,
+    100,
+    28.0
+   ],
+   [
+    "Dhaka",
+    176,
+    30,
+    43,
+    162,
+    25.4
+   ]
+  ],
+  "ms": 0.5
+ },
+ "c5_caregiver_reliability": {
+  "title": "Caregivers with the most missed visits (at least 100 visits), ranked",
+  "section": "C. Operations analysis (descriptive analytics)",
+  "columns": [
+   "caregiver_id",
+   "city",
+   "visits",
+   "missed",
+   "missed_rate_pct",
+   "rank_overall",
+   "rank_in_city"
+  ],
+  "rows": [
+   [
+    "CG0238",
+    "Chattogram",
+    128,
+    14,
+    10.9,
+    1,
+    1
+   ],
+   [
+    "CG0053",
+    "Chattogram",
+    157,
+    12,
+    7.6,
+    2,
+    2
+   ],
+   [
+    "CG0205",
+    "Chattogram",
+    367,
+    27,
+    7.4,
+    3,
+    3
+   ],
+   [
+    "CG0313",
+    "Dhaka",
+    125,
+    9,
+    7.2,
+    4,
+    1
+   ],
+   [
+    "CG0240",
+    "Chattogram",
+    202,
+    14,
+    6.9,
+    5,
+    4
+   ],
+   [
+    "CG0070",
+    "Chattogram",
+    725,
+    49,
+    6.8,
+    6,
+    5
+   ],
+   [
+    "CG0163",
+    "Chattogram",
+    198,
+    13,
+    6.6,
+    7,
+    6
+   ],
+   [
+    "CG0343",
+    "Chattogram",
+    428,
+    28,
+    6.5,
+    8,
+    7
+   ],
+   [
+    "CG0168",
+    "Chattogram",
+    186,
+    12,
+    6.5,
+    9,
+    8
+   ],
+   [
+    "CG0138",
+    "Chattogram",
+    164,
+    10,
+    6.1,
+    10,
+    9
+   ]
+  ],
+  "ms": 21.7
+ },
+ "c6_under_served_clients": {
+  "title": "Clients receiving less than 85% of their agreed weekly hours",
+  "section": "C. Operations analysis (descriptive analytics)",
+  "columns": [
+   "city",
+   "clients",
+   "under_served",
+   "under_served_pct"
+  ],
+  "rows": [
+   [
+    "Dhaka",
+    326,
+    47,
+    14.4
+   ],
+   [
+    "Chattogram",
+    185,
+    23,
+    12.4
+   ],
+   [
+    "Sylhet",
+    92,
+    6,
+    6.5
+   ],
+   [
+    "Khulna",
+    114,
+    5,
+    4.4
+   ]
+  ],
+  "ms": 72.0
+ },
+ "d1_invoices_by_payer": {
+  "title": "Invoice outcomes and collection by payer type",
+  "section": "D. Revenue cycle (billing and collection)",
+  "columns": [
+   "payer_type",
+   "invoices",
+   "billed_bdt",
+   "collected_bdt",
+   "rejection_rate_pct",
+   "avg_days_to_pay",
+   "pending_bdt"
+  ],
+  "rows": [
+   [
+    "Self-pay",
+    4264,
+    99792028.0,
+    88847941.0,
+    3.9,
+    8.8,
+    6347338.0
+   ],
+   [
+    "Corporate plan",
+    1472,
+    32403544.0,
+    25540998.0,
+    9.5,
+    32.0,
+    3556778.0
+   ],
+   [
+    "Health insurance",
+    1179,
+    26027343.0,
+    18704274.0,
+    11.6,
+    49.6,
+    4091367.0
+   ]
+  ],
+  "ms": 2.3
+ },
+ "d2_rejection_reasons": {
+  "title": "Why invoices are rejected",
+  "section": "D. Revenue cycle (billing and collection)",
+  "columns": [
+   "rejection_reason",
+   "rejected_invoices",
+   "rejected_bdt",
+   "share_pct"
+  ],
+  "rows": [
+   [
+    "Check-in not verified",
+    226,
+    5318954.0,
+    51.0
+   ],
+   [
+    "Duplicate invoice",
+    71,
+    1614669.0,
+    16.0
+   ],
+   [
+    "Coverage lapsed",
+    40,
+    942305.0,
+    9.0
+   ],
+   [
+    "Policy limit exceeded",
+    38,
+    870302.0,
+    8.6
+   ],
+   [
+    "Family disputed hours",
+    35,
+    879598.0,
+    7.9
+   ],
+   [
+    "Missing doctor's referral",
+    33,
+    649964.0,
+    7.4
+   ]
+  ],
+  "ms": 0.6
+ },
+ "d3_checkin_vs_rejection": {
+  "title": "Do unverified app check-ins lead to rejected invoices?",
+  "section": "D. Revenue cycle (billing and collection)",
+  "columns": [
+   "checkin_group",
+   "invoices",
+   "rejection_rate_pct"
+  ],
+  "rows": [
+   [
+    "All check-ins verified",
+    4375,
+    2.9
+   ],
+   [
+    "1 unverified check-in",
+    1960,
+    10.6
+   ],
+   [
+    "2 or more unverified",
+    580,
+    19.0
+   ]
+  ],
+  "ms": 30.2
+ },
+ "d4_receivables_aging": {
+  "title": "Receivables aging (pending invoices, as of 2026-12-10)",
+  "section": "D. Revenue cycle (billing and collection)",
+  "columns": [
+   "age_bucket",
+   "pending_invoices",
+   "pending_bdt"
+  ],
+  "rows": [
+   [
+    "0-30 days",
+    495,
+    11314047.0
+   ],
+   [
+    "31-60 days",
+    108,
+    2467881.0
+   ],
+   [
+    "61-90 days",
+    10,
+    213555.0
+   ]
+  ],
+  "ms": 0.7
+ },
+ "e1_descriptive_stats": {
+  "title": "Descriptive statistics of the monthly invoice amount (BDT) by city",
+  "section": "E. Statistical modelling (Lessons 5-6)",
+  "columns": [
+   "city",
+   "n",
+   "mean",
+   "median",
+   "mode_nearest_1000",
+   "sd",
+   "cv_pct",
+   "q1",
+   "q3",
+   "iqr",
+   "pearson_skew"
+  ],
+  "rows": [
+   [
+    "Dhaka",
+    3115,
+    24711.0,
+    20038.0,
+    11000.0,
+    16562.0,
+    67.0,
+    11739.0,
+    32934.0,
+    21195.0,
+    0.85
+   ],
+   [
+    "Chattogram",
+    1817,
+    23754.0,
+    18356.0,
+    9000.0,
+    16985.0,
+    71.5,
+    10252.0,
+    32414.0,
+    22161.0,
+    0.95
+   ],
+   [
+    "Khulna",
+    1062,
+    19510.0,
+    14138.0,
+    9000.0,
+    13746.0,
+    70.5,
+    8936.0,
+    27415.0,
+    18479.0,
+    1.17
+   ],
+   [
+    "Sylhet",
+    921,
+    18857.0,
+    16562.0,
+    6000.0,
+    12707.0,
+    67.4,
+    9111.0,
+    25559.0,
+    16448.0,
+    0.54
+   ]
+  ],
+  "ms": 4.4
+ },
+ "e2_iqr_outliers": {
+  "title": "Outlier invoices by care type (Tukey fences: below Q1 - 1.5 IQR or above Q3 + 1.5 IQR)",
+  "section": "E. Statistical modelling (Lessons 5-6)",
+  "columns": [
+   "care_type",
+   "lower_fence",
+   "upper_fence",
+   "invoices",
+   "high_outliers",
+   "low_outliers",
+   "max_invoice"
+  ],
+  "rows": [
+   [
+    "Elderly attendant care",
+    -17662.0,
+    53421.0,
+    3823,
+    0,
+    0,
+    49156.0
+   ],
+   [
+    "Home nursing",
+    -31393.0,
+    90422.0,
+    1964,
+    0,
+    0,
+    81878.0
+   ],
+   [
+    "Post-hospital care",
+    -18177.0,
+    66472.0,
+    1128,
+    3,
+    0,
+    69465.0
+   ]
+  ],
+  "ms": 6.2
+ },
+ "e3_price_regression": {
+  "title": "Simple linear regression: invoice amount on billed hours, by care type",
+  "section": "E. Statistical modelling (Lessons 5-6)",
+  "columns": [
+   "care_type",
+   "n",
+   "correlation_r",
+   "slope_bdt_per_hour",
+   "intercept_bdt",
+   "r_squared"
+  ],
+  "rows": [
+   [
+    "Home nursing",
+    1964,
+    0.986,
+    335.6,
+    -289.0,
+    0.971
+   ],
+   [
+    "Post-hospital care",
+    1128,
+    0.981,
+    271.3,
+    464.0,
+    0.961
+   ],
+   [
+    "Elderly attendant care",
+    3823,
+    0.985,
+    210.5,
+    -169.0,
+    0.97
+   ]
+  ],
+  "ms": 2.3
+ },
+ "e4_continuity_correlation": {
+  "title": "Continuity of care: caregivers per client-month vs missed visits",
+  "section": "E. Statistical modelling (Lessons 5-6)",
+  "columns": [
+   "scope",
+   "client_months",
+   "r_caregivers_vs_missed",
+   "extra_missed_per_extra_caregiver",
+   "avg_missed_1_2_caregivers",
+   "avg_missed_4plus_caregivers"
+  ],
+  "rows": [
+   [
+    "All client-months",
+    6850,
+    0.117,
+    0.055,
+    0.36,
+    0.53
+   ]
+  ],
+  "ms": 49.3
+ },
+ "f1_rollup_fiscal": {
+  "title": "Roll-up: hours and billing by Bangladesh fiscal year > fiscal quarter > month (with subtotals)",
+  "section": "F. Data warehouse and OLAP (Lessons 7-8)",
+  "columns": [
+   "fiscal_year",
+   "fiscal_quarter",
+   "month",
+   "hours",
+   "missed_pct"
+  ],
+  "rows": [
+   [
+    "FY2025-26",
+    "FQ2",
+    "2025-12",
+    50863.0,
+    3.19
+   ],
+   [
+    "FY2025-26",
+    "FQ2",
+    "(subtotal)",
+    50863.0,
+    3.19
+   ],
+   [
+    "FY2025-26",
+    "FQ3",
+    "2026-01",
+    51245.0,
+    2.71
+   ],
+   [
+    "FY2025-26",
+    "FQ3",
+    "2026-02",
+    47051.0,
+    2.31
+   ],
+   [
+    "FY2025-26",
+    "FQ3",
+    "2026-03",
+    51116.0,
+    4.99
+   ],
+   [
+    "FY2025-26",
+    "FQ3",
+    "(subtotal)",
+    149412.0,
+    3.38
+   ],
+   [
+    "FY2025-26",
+    "FQ4",
+    "2026-04",
+    51929.0,
+    2.48
+   ],
+   [
+    "FY2025-26",
+    "FQ4",
+    "2026-05",
+    52455.0,
+    5.2
+   ],
+   [
+    "FY2025-26",
+    "FQ4",
+    "2026-06",
+    51785.0,
+    2.51
+   ],
+   [
+    "FY2025-26",
+    "FQ4",
+    "(subtotal)",
+    156169.0,
+    3.42
+   ],
+   [
+    "FY2025-26",
+    "(all)",
+    "(subtotal)",
+    356444.0,
+    3.37
+   ],
+   [
+    "FY2026-27",
+    "FQ1",
+    "2026-07",
+    53140.0,
+    2.84
+   ],
+   [
+    "FY2026-27",
+    "FQ1",
+    "2026-08",
+    53258.0,
+    2.95
+   ],
+   [
+    "FY2026-27",
+    "FQ1",
+    "2026-09",
+    51532.0,
+    2.6
+   ],
+   [
+    "FY2026-27",
+    "FQ1",
+    "(subtotal)",
+    157930.0,
+    2.8
+   ],
+   [
+    "FY2026-27",
+    "FQ2",
+    "2026-10",
+    52805.0,
+    2.55
+   ],
+   [
+    "FY2026-27",
+    "FQ2",
+    "2026-11",
+    50953.0,
+    2.63
+   ],
+   [
+    "FY2026-27",
+    "FQ2",
+    "(subtotal)",
+    103758.0,
+    2.59
+   ],
+   [
+    "FY2026-27",
+    "(all)",
+    "(subtotal)",
+    261688.0,
+    2.72
+   ],
+   [
+    "All years",
+    "(all)",
+    "(subtotal)",
+    618133.0,
+    3.09
+   ]
+  ],
+  "ms": 45.6
+ },
+ "f2_cube_city_payer": {
+  "title": "Cube: billed amount (BDT lakh) by city x payer type with every subtotal",
+  "section": "F. Data warehouse and OLAP (Lessons 7-8)",
+  "columns": [
+   "city",
+   "payer_type",
+   "billed_lakh",
+   "rejected_pct"
+  ],
+  "rows": [
+   [
+    "Chattogram",
+    "Corporate plan",
+    95.1,
+    9.4
+   ],
+   [
+    "Chattogram",
+    "Health insurance",
+    78.2,
+    12.8
+   ],
+   [
+    "Chattogram",
+    "Self-pay",
+    258.3,
+    3.5
+   ],
+   [
+    "Chattogram",
+    "All payers",
+    431.6,
+    6.6
+   ],
+   [
+    "Dhaka",
+    "Corporate plan",
+    151.9,
+    8.6
+   ],
+   [
+    "Dhaka",
+    "Health insurance",
+    144.6,
+    9.4
+   ],
+   [
+    "Dhaka",
+    "Self-pay",
+    473.2,
+    3.3
+   ],
+   [
+    "Dhaka",
+    "All payers",
+    769.8,
+    5.5
+   ],
+   [
+    "Khulna",
+    "Corporate plan",
+    37.1,
+    11.7
+   ],
+   [
+    "Khulna",
+    "Health insurance",
+    15.6,
+    16.1
+   ],
+   [
+    "Khulna",
+    "Self-pay",
+    154.4,
+    5.2
+   ],
+   [
+    "Khulna",
+    "All payers",
+    207.2,
+    7.9
+   ],
+   [
+    "Sylhet",
+    "Corporate plan",
+    39.9,
+    10.4
+   ],
+   [
+    "Sylhet",
+    "Health insurance",
+    21.8,
+    14.3
+   ],
+   [
+    "Sylhet",
+    "Self-pay",
+    111.9,
+    5.0
+   ],
+   [
+    "Sylhet",
+    "All payers",
+    173.7,
+    7.4
+   ],
+   [
+    "All cities",
+    "Corporate plan",
+    324.0,
+    9.5
+   ],
+   [
+    "All cities",
+    "Health insurance",
+    260.3,
+    11.6
+   ],
+   [
+    "All cities",
+    "Self-pay",
+    997.9,
+    3.9
+   ],
+   [
+    "All cities",
+    "All payers",
+    1582.2,
+    6.4
+   ]
+  ],
+  "ms": 3.5
+ },
+ "f3_slice_dice": {
+  "title": "Slice (Dhaka) and dice (monsoon vs dry season, by care type): late check-ins",
+  "section": "F. Data warehouse and OLAP (Lessons 7-8)",
+  "columns": [
+   "care_type",
+   "season",
+   "completed_visits",
+   "late_pct",
+   "avg_minutes_late"
+  ],
+  "rows": [
+   [
+    "Elderly attendant care",
+    "Dry season",
+    15595,
+    15.5,
+    52.0
+   ],
+   [
+    "Elderly attendant care",
+    "Monsoon (Jun-Sep)",
+    8037,
+    20.1,
+    53.0
+   ],
+   [
+    "Home nursing",
+    "Dry season",
+    7413,
+    14.7,
+    54.0
+   ],
+   [
+    "Home nursing",
+    "Monsoon (Jun-Sep)",
+    3914,
+    19.4,
+    54.0
+   ],
+   [
+    "Post-hospital care",
+    "Dry season",
+    4158,
+    16.2,
+    53.0
+   ],
+   [
+    "Post-hospital care",
+    "Monsoon (Jun-Sep)",
+    2202,
+    20.0,
+    52.0
+   ]
+  ],
+  "ms": 12.9
+ },
+ "f4_pivot_seasons": {
+  "title": "Pivot: late check-in % by city (rows) and the six Bangla seasons (columns)",
+  "section": "F. Data warehouse and OLAP (Lessons 7-8)",
+  "columns": [
+   "city",
+   "sheet_winter",
+   "basanta_spring",
+   "grisma_summer",
+   "barsha_monsoon",
+   "sarat_autumn",
+   "hemanta_late_autumn"
+  ],
+  "rows": [
+   [
+    "Chattogram",
+    7.0,
+    6.6,
+    7.7,
+    12.4,
+    10.6,
+    6.7
+   ],
+   [
+    "Dhaka",
+    15.5,
+    15.1,
+    16.4,
+    19.4,
+    19.0,
+    16.0
+   ],
+   [
+    "Khulna",
+    7.6,
+    6.2,
+    8.8,
+    14.0,
+    11.3,
+    6.4
+   ],
+   [
+    "Sylhet",
+    7.1,
+    6.8,
+    7.8,
+    12.1,
+    10.2,
+    7.5
+   ]
+  ],
+  "ms": 22.4
+ },
+ "g1_rfm_segments": {
+  "title": "RFM client segmentation (Recency, Frequency, Monetary) with NTILE quintiles",
+  "section": "G. Data mining: segmentation (Lessons 13-14)",
+  "columns": [
+   "segment",
+   "clients",
+   "avg_recency_days",
+   "avg_visits",
+   "avg_paid_bdt",
+   "share_of_revenue_pct"
+  ],
+  "rows": [
+   [
+    "1 Champions",
+    122,
+    0.0,
+    203.0,
+    378756.0,
+    34.7
+   ],
+   [
+    "2 Loyal",
+    223,
+    1.0,
+    158.0,
+    194141.0,
+    32.5
+   ],
+   [
+    "3 New or light users",
+    66,
+    0.0,
+    71.0,
+    77945.0,
+    3.9
+   ],
+   [
+    "4 At risk (were active)",
+    87,
+    54.0,
+    144.0,
+    232441.0,
+    15.2
+   ],
+   [
+    "5 Lost or inactive",
+    222,
+    95.0,
+    59.0,
+    82094.0,
+    13.7
+   ]
+  ],
+  "ms": 22.3
+ },
+ "h1_top_terms": {
+  "title": "Most frequent words in feedback (tokenised, stop words removed)",
+  "section": "H. Text analytics on family feedback (Lessons 15-16)",
+  "columns": [
+   "word",
+   "frequency",
+   "comments"
+  ],
+  "rows": [
+   [
+    "caregiver",
+    785,
+    716
+   ],
+   [
+    "attendant",
+    642,
+    601
+   ],
+   [
+    "nurse",
+    614,
+    604
+   ],
+   [
+    "service",
+    551,
+    551
+   ],
+   [
+    "mother",
+    546,
+    533
+   ],
+   [
+    "late",
+    398,
+    398
+   ],
+   [
+    "time",
+    367,
+    363
+   ],
+   [
+    "kind",
+    291,
+    291
+   ],
+   [
+    "caring",
+    291,
+    291
+   ],
+   [
+    "new",
+    255,
+    255
+   ],
+   [
+    "routine",
+    255,
+    255
+   ],
+   [
+    "changes",
+    254,
+    254
+   ],
+   [
+    "excellent",
+    252,
+    252
+   ],
+   [
+    "operation",
+    252,
+    252
+   ],
+   [
+    "care",
+    252,
+    252
+   ]
+  ],
+  "ms": 14.2
+ },
+ "h2_sentiment_by_city": {
+  "title": "Lexicon-based sentiment by city, checked against the star rating",
+  "section": "H. Text analytics on family feedback (Lessons 15-16)",
+  "columns": [
+   "city",
+   "comments",
+   "positive_pct",
+   "neutral_pct",
+   "negative_pct",
+   "avg_rating",
+   "r_sentiment_vs_rating"
+  ],
+  "rows": [
+   [
+    "Chattogram",
+    646,
+    56.0,
+    18.9,
+    25.1,
+    3.81,
+    0.62
+   ],
+   [
+    "Dhaka",
+    1081,
+    56.9,
+    14.3,
+    28.8,
+    3.8,
+    0.65
+   ],
+   [
+    "Khulna",
+    366,
+    64.8,
+    16.7,
+    18.6,
+    4.0,
+    0.67
+   ],
+   [
+    "Sylhet",
+    314,
+    67.2,
+    17.2,
+    15.6,
+    4.07,
+    0.64
+   ],
+   [
+    "All cities",
+    2407,
+    59.2,
+    16.3,
+    24.5,
+    3.87,
+    0.65
+   ]
+  ],
+  "ms": 6.6
+ },
+ "h3_complaint_themes": {
+  "title": "Complaint themes found with keyword rules, by city",
+  "section": "H. Text analytics on family feedback (Lessons 15-16)",
+  "columns": [
+   "city",
+   "comments",
+   "punctuality",
+   "absence",
+   "eid_related",
+   "continuity",
+   "billing"
+  ],
+  "rows": [
+   [
+    "Dhaka",
+    1081,
+    387,
+    83,
+    49,
+    225,
+    41
+   ],
+   [
+    "Chattogram",
+    646,
+    105,
+    103,
+    42,
+    167,
+    29
+   ],
+   [
+    "Khulna",
+    366,
+    66,
+    25,
+    16,
+    63,
+    18
+   ],
+   [
+    "Sylhet",
+    314,
+    57,
+    17,
+    12,
+    54,
+    11
+   ],
+   [
+    "All cities",
+    2407,
+    615,
+    228,
+    119,
+    509,
+    99
+   ]
+  ],
+  "ms": 11.2
+ },
+ "i1_trend_forecast": {
+  "title": "Linear-trend forecast of care hours for the next 3 months (least squares on month index)",
+  "section": "I. Predictive and prescriptive analytics (Lessons 2, 17-19)",
+  "columns": [
+   "forecast_month",
+   "forecast_hours",
+   "trend_hours_per_month",
+   "r_squared"
+  ],
+  "rows": [
+   [
+    "2026-12",
+    52876.0,
+    210.0,
+    0.215
+   ],
+   [
+    "2027-01",
+    53086.0,
+    210.0,
+    0.215
+   ],
+   [
+    "2027-02",
+    53296.0,
+    210.0,
+    0.215
+   ]
+  ],
+  "ms": 17.4
+ },
+ "i2_what_if_checkins": {
+  "title": "What-if: revenue recovered if unverified check-ins were cut (sensitivity table)",
+  "section": "I. Predictive and prescriptive analytics (Lessons 2, 17-19)",
+  "columns": [
+   "scenario",
+   "rejection_rate_in_affected_pct",
+   "revenue_recovered_bdt",
+   "recovered_lakh"
+  ],
+  "rows": [
+   [
+    "0% of affected months fixed",
+    12.5,
+    0.0,
+    0.0
+   ],
+   [
+    "25% of affected months fixed",
+    10.1,
+    1536777.0,
+    15.37
+   ],
+   [
+    "50% of affected months fixed",
+    7.7,
+    3073554.0,
+    30.74
+   ],
+   [
+    "75% of affected months fixed",
+    5.3,
+    4610331.0,
+    46.1
+   ],
+   [
+    "100% of affected months fixed",
+    2.9,
+    6147108.0,
+    61.47
+   ]
+  ],
+  "ms": 29.8
+ },
+ "j1_k_anonymity": {
+  "title": "k-anonymity check before publishing: groups of fewer than 5 clients could identify someone",
+  "section": "J. Privacy and responsible BI (Lesson 23)",
+  "columns": [
+   "city",
+   "care_type",
+   "payer_type",
+   "clients",
+   "action"
+  ],
+  "rows": [
+   [
+    "Khulna",
+    "Post-hospital care",
+    "Health insurance",
+    2,
+    "Suppress or merge before publishing"
+   ],
+   [
+    "Sylhet",
+    "Post-hospital care",
+    "Health insurance",
+    2,
+    "Suppress or merge before publishing"
+   ],
+   [
+    "Sylhet",
+    "Home nursing",
+    "Health insurance",
+    2,
+    "Suppress or merge before publishing"
+   ],
+   [
+    "Chattogram",
+    "Post-hospital care",
+    "Corporate plan",
+    3,
+    "Suppress or merge before publishing"
+   ],
+   [
+    "Khulna",
+    "Post-hospital care",
+    "Corporate plan",
+    4,
+    "Suppress or merge before publishing"
+   ],
+   [
+    "Khulna",
+    "Home nursing",
+    "Health insurance",
+    5,
+    "Safe to publish"
+   ],
+   [
+    "Khulna",
+    "Home nursing",
+    "Corporate plan",
+    5,
+    "Safe to publish"
+   ],
+   [
+    "Sylhet",
+    "Post-hospital care",
+    "Corporate plan",
+    5,
+    "Safe to publish"
+   ],
+   [
+    "Sylhet",
+    "Home nursing",
+    "Corporate plan",
+    6,
+    "Safe to publish"
+   ],
+   [
+    "Dhaka",
+    "Post-hospital care",
+    "Health insurance",
+    8,
+    "Safe to publish"
+   ],
+   [
+    "Khulna",
+    "Elderly attendant care",
+    "Health insurance",
+    8,
+    "Safe to publish"
+   ],
+   [
+    "Sylhet",
+    "Elderly attendant care",
+    "Health insurance",
+    8,
+    "Safe to publish"
+   ],
+   [
+    "Chattogram",
+    "Post-hospital care",
+    "Health insurance",
+    9,
+    "Safe to publish"
+   ],
+   [
+    "Chattogram",
+    "Home nursing",
+    "Health insurance",
+    9,
+    "Safe to publish"
+   ],
+   [
+    "Sylhet",
+    "Post-hospital care",
+    "Self-pay",
+    9,
+    "Safe to publish"
+   ],
+   [
+    "Sylhet",
+    "Elderly attendant care",
+    "Corporate plan",
+    9,
+    "Safe to publish"
+   ]
+  ],
+  "ms": 0.4
+ }
+}
